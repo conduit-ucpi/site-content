@@ -55,6 +55,12 @@ A link is one of:
 - a full web address starting `https://`
 - an email address: `mailto:info@stabledrop.me`
 
+## House rules
+
+What may be said on a page, and how, is in [CLAUDE.md](CLAUDE.md): facts, how Stabledrop is
+described, writing, search and links. It is written for people and for an AI assistant editing on
+their behalf, which reads it automatically.
+
 ## Checks
 
 Every pull request is checked automatically, and the site refuses to build from a file that
