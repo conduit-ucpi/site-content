@@ -1,0 +1,48 @@
+name: Check the pages
+
+# Runs the app's own content checks against the pages in this repository, so a mistake shows on
+# the pull request and not at the next site build. The site build runs the same checks again and
+# is the gate that counts: this workflow is a courtesy to the editor.
+#
+# It is given nothing: no secret, and a read-only token. It checks out the app's main branch,
+# puts this repository where the app expects its content (content/), and runs two test files.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: The app
+        uses: actions/checkout@v4
+        with:
+          repository: conduit-ucpi/webapp
+          persist-credentials: false
+
+      - name: These pages, where the app reads them
+        uses: actions/checkout@v4
+        with:
+          path: content
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+          cache: npm
+
+      # --ignore-scripts: nothing from a package runs during install; the checks only read files.
+      - run: npm ci --ignore-scripts
+
+      - name: Check every page
+        run: npx jest __tests__/config/landingPages.test.ts __tests__/pages/content-route.test.ts

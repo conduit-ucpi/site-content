@@ -1,0 +1,91 @@
+# Stabledrop site content
+
+The words on the content pages of [stabledrop.me](https://stabledrop.me): pricing, security, the
+comparisons, the guides and the pages for each kind of customer.
+
+This repository holds **text only**. The layout, header, footer and everything a signed-in user
+does live in the app ([conduit-ucpi/webapp](https://github.com/conduit-ucpi/webapp)), which draws
+each file here with one shared template.
+
+## One file is one page
+
+A page's address is where its file sits:
+
+| File | Address |
+|---|---|
+| `pages/pricing.json` | `stabledrop.me/pricing` |
+| `pages/for/merchants.json` | `stabledrop.me/for/merchants` |
+| `pages/for/merchants/stop-chargebacks.json` | `stabledrop.me/for/merchants/stop-chargebacks` |
+
+To add a page, add a file. To move a page, move its file (and fix the links to it). File and
+folder names are lower-case letters, digits and hyphens.
+
+## What a page file holds
+
+Copy an existing page to start. Every field is required except a section's `table`.
+
+| Field | What it is |
+|---|---|
+| `search` | The search this page is written to answer. No two pages share one. |
+| `seo.title` | The title in a search result. 65 characters at most. |
+| `seo.description` | The summary in a search result. 165 characters at most. |
+| `seo.keywords` | Comma-separated search terms. |
+| `breadcrumbs` | The trail above the heading. Starts at Home (`/`) and ends on this page. |
+| `eyebrow` | The small label above the heading. |
+| `heading` | The page's main heading. |
+| `lead` | The opening paragraph. |
+| `sections` | The body. Each has an `id` (its anchor), a `heading`, a `body` and optionally a `table` with `head` and `rows`. |
+| `faq` | Questions and answers. Each has an `id`, a `q` and an `a`. |
+| `actions` | The buttons at the foot of the page: a `label` and an `href`. At least one. |
+| `related` | Addresses of other pages in this repository to suggest, such as `/pricing`. |
+| `updated` | The date the page last changed, written `2026-12-02`. |
+
+### Formatting
+
+`lead`, section bodies, table cells and FAQ answers take a small Markdown: paragraphs (a blank
+line between them), lists, `**bold**`, `` `code` `` and `[links](/pricing)`.
+
+Nothing else is possible, on purpose. There is no HTML, no script, no styling and no embedding.
+
+### Links
+
+A link is one of:
+
+- a page of the site, by its address: `/pricing`, `/faq#fees`
+- a full web address starting `https://`
+- an email address: `mailto:info@stabledrop.me`
+
+## Checks
+
+Every pull request is checked automatically, and the site refuses to build from a file that
+fails. The check names the file and the field. It fails when:
+
+- a file is not valid JSON, lacks a field, or has a field a page does not have;
+- a link is not one of the three kinds above, or leads to a page that does not exist;
+- a file sits at an address the app already uses (`/create`, `/dashboard`, …);
+- two pages share an address, a search, a title or a description;
+- a title or description is too long, or a page has fewer than 250 words of its own;
+- two pages say the same thing in the same words (a copy with one noun swapped);
+- a page names a page differently from that page's own breadcrumb or the site menu;
+- the wording breaks a house rule:
+  - Stabledrop is never called "escrow" (comparing with escrow is fine);
+  - it is "Third Voter", never "arbiter", "arbitrator" or "tiebreaker";
+  - no promise of anonymity: not "no KYC", "anonymous" or "trustless".
+
+## Publishing
+
+A merged change goes live with the next release of the site. A lane that publishes content on
+its own, with a preview link on every pull request, is planned
+([the plan](https://github.com/conduit-ucpi/webapp/blob/main/CONTENT_REPO_PLAN.md)).
+
+A new page is listed in the sitemap automatically. It is not added to the site menu, which is
+part of the app: link to it from a related page, and ask for a menu entry if it needs one.
+
+## Running the checks yourself
+
+Developers, with a checkout of the app beside this one:
+
+```
+cd webapp
+CONTENT_DIR=../site-content npm run check-content
+```
