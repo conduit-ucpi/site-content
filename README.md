@@ -77,7 +77,8 @@ fails. The check names the file and the field. It fails when:
 1. Open a pull request with your change. The check runs on it.
 2. Once it is approved and merged, the site notices within about ten minutes and prepares a
    new version from it.
-3. The owner approves the publish, and the change is live on stabledrop.me a minute or two later.
+3. It is published to stabledrop.me a few minutes later. Nobody approves that step: the review
+   on the pull request is the approval, so a merged change is a live change.
 
 Nothing else is released with it: a content change never ships app changes.
 
