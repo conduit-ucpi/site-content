@@ -74,12 +74,18 @@ fails. The check names the file and the field. It fails when:
 
 ## Publishing
 
-A merged change goes live with the next release of the site. A lane that publishes content on
-its own, with a preview link on every pull request, is planned
-([the plan](https://github.com/conduit-ucpi/webapp/blob/main/CONTENT_REPO_PLAN.md)).
+1. Open a pull request with your change. The check runs on it.
+2. Once it is approved and merged, the site notices within about ten minutes and prepares a
+   new version from it.
+3. The owner approves the publish, and the change is live on stabledrop.me a minute or two later.
+
+Nothing else is released with it: a content change never ships app changes.
 
 A new page is listed in the sitemap automatically. It is not added to the site menu, which is
 part of the app: link to it from a related page, and ask for a menu entry if it needs one.
+
+How the lane works, and how to roll a change back, is in
+[the plan](https://github.com/conduit-ucpi/webapp/blob/main/CONTENT_REPO_PLAN.md) (step 3).
 
 ## Running the checks yourself
 
