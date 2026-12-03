@@ -1,2 +1,9 @@
-# Every change needs the owner's approval to begin with (CONTENT_REPO_PLAN.md in conduit-ucpi/webapp).
+# Who must approve a change. The last matching line wins.
+#
+# Everything, including this file, the checks and the house rules: the owner only.
 * @charliepank
+
+# The pages: either of these may approve the other's change (nobody can approve their own).
+# A merged change is published within minutes with no second look, so an approval here is the
+# only gate (CONTENT_REPO_PLAN.md in conduit-ucpi/webapp).
+/pages/ @charliepank @lizadrop
