@@ -89,7 +89,7 @@
   "actions": [
     {
       "label": "Open the integration guide",
-      "href": "/integrate"
+      "href": "/plugins"
     },
     {
       "label": "Try a demo checkout",

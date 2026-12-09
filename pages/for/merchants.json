@@ -114,7 +114,7 @@
   "actions": [
     {
       "label": "Add a checkout",
-      "href": "/integrate"
+      "href": "/plugins"
     },
     {
       "label": "See the demos",

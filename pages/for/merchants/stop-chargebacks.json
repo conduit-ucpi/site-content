@@ -103,7 +103,7 @@
   "actions": [
     {
       "label": "Add a checkout",
-      "href": "/integrate"
+      "href": "/plugins"
     },
     {
       "label": "How buyer protection works",
