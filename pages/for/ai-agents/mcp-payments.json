@@ -86,7 +86,7 @@
     {
       "id": "is-there-an-mcp-server-for-crypto-payments",
       "q": "Is there an MCP server for crypto payments?",
-      "a": "Yes. Stabledrop is one: a remote MCP server for stablecoin payments on Base, with a waiting period in which the buyer can dispute. It is listed in the official MCP registry."
+      "a": "Yes. Stabledrop is one: a remote MCP server for stablecoin payments on Base, with a waiting period in which the buyer can dispute. It is listed in the official MCP registry and [on Glama](https://glama.ai/mcp/connectors/me.stabledrop/escrow-payments), where you can browse its tools."
     },
     {
       "id": "which-clients",
