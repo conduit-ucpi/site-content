@@ -51,7 +51,7 @@
     {
       "id": "what-is-included",
       "heading": "What the 1% includes",
-      "body": "- **The payment contract.** Funds wait on Base until the payout date, and the buyer can dispute before then.\n- **Network fees.** We pay the gas for creating, funding and releasing the payment.\n- **Wallets.** Anyone who signs in with email or Google gets a wallet they own, and can export its key.\n- **Disputes.** Raising one costs nothing, and there is no chargeback fee.\n- **Checkout, payment requests, the API and the MCP server.** All the ways to take or make a payment cost the same 1%.\n\nA real payment of $0.001 is free, so you can test the whole flow before using it for anything that matters."
+      "body": "- **The payment contract.** Funds wait on Base until the payout date, and the buyer can dispute before then.\n- **Network fees.** We pay the gas for creating, funding and releasing the payment.\n- **Sign-in.** Sign in with email or Google. Your account is set up by Privy, a separate sign-in provider, not by Stabledrop. Only you control it, and you can export its key.\n- **Disputes.** Raising one costs nothing, and there is no chargeback fee.\n- **Checkout, payment requests, the API and the MCP server.** All the ways to take or make a payment cost the same 1%.\n\nA real payment of $0.001 is free, so you can test the whole flow before using it for anything that matters."
     },
     {
       "id": "compared-with-cards",
@@ -215,5 +215,5 @@
     "/security",
     "/for/ai-agents"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-11"
 }
