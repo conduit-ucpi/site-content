@@ -1,0 +1,105 @@
+{
+  "seo": {
+    "title": "Stabledrop: Stablecoin Payments With Buyer Protection, 1%",
+    "description": "Pay or get paid in stablecoins, with the money held in a contract until the date you agree. The buyer can dispute before it; no chargebacks after. 1% fee.",
+    "keywords": "open source escrow, crypto escrow, blockchain escrow, USDC escrow, secure crypto payments, buyer protection, smart contract escrow, Base network escrow, MCP server, AI agent payments, agentic payments"
+  },
+  "tryLabel": "Try Stabledrop",
+  "hero": {
+    "headline": "Payments,",
+    "headlineAccent": "held until the date you agree",
+    "sub": "Designed to be fair for both buyer and seller to deal safely, no trust required. The money is held until a date you both agree: the seller knows it is committed, and the buyer has time to check what they paid for.",
+    "demo": {
+      "label": "Live demo",
+      "href": "/checkout-example.html"
+    },
+    "videoCaption": "Watch the checkout your customers see"
+  },
+  "why": {
+    "eyebrow": "Why it’s different",
+    "heading": "Protection without anyone holding your money.",
+    "reasons": [
+      {
+        "title": "Nobody holds the money",
+        "text": "Funds sit in a public contract that can pay the buyer or the seller and no one else.",
+        "href": "/security",
+        "link": "How it is secured"
+      },
+      {
+        "title": "The buyer is protected",
+        "text": "Until the payout date the buyer can dispute, which freezes the funds where they are.",
+        "href": "/how-it-works/buyer-protection",
+        "link": "How buyer protection works"
+      },
+      {
+        "title": "The seller cannot be charged back",
+        "text": "Once the payout date passes, the payment is final. There is no chargeback and no fee for a dispute.",
+        "href": "/for/merchants/stop-chargebacks",
+        "link": "Payments with no chargebacks"
+      },
+      {
+        "title": "No single person decides",
+        "text": "A frozen payment moves when any two of the buyer, the seller and the Third Voter agree a split.",
+        "href": "/how-it-works/dispute-resolution",
+        "link": "How disputes are resolved"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "price": "1%",
+    "text": "Per payment, with a $0.30 minimum. No setup, monthly or chargeback fees, and no network fees to pay.",
+    "links": [
+      {
+        "label": "See the full pricing",
+        "href": "/pricing"
+      },
+      {
+        "label": "Try the checkout",
+        "href": "/demos"
+      },
+      {
+        "label": "Questions",
+        "href": "/faq"
+      }
+    ],
+    "heading": "Make your first protected payment.",
+    "sub": "Sign in with an email address. A $0.001 test payment is free."
+  },
+  "audiences": {
+    "eyebrow": "Who it’s for",
+    "heading": "Now pick the one that sounds like you.",
+    "items": [
+      {
+        "label": "For merchants",
+        "href": "/for/merchants",
+        "text": "Take stablecoin payments on your store. No application, no reserve, no chargebacks."
+      },
+      {
+        "label": "For freelancers",
+        "href": "/for/freelancers",
+        "text": "See the client's money committed before you start, and get paid on the agreed date."
+      },
+      {
+        "label": "For private deals",
+        "href": "/for/p2p",
+        "text": "Buy from or sell to someone you have never met, without either of you going first."
+      },
+      {
+        "label": "For business",
+        "href": "/for/b2b",
+        "text": "Pay a supplier or bill a customer across borders, with the payment held until the date."
+      },
+      {
+        "label": "For AI agents",
+        "href": "/for/ai-agents",
+        "text": "Let an agent pay for you, and keep the right to dispute what it bought."
+      },
+      {
+        "label": "For developers",
+        "href": "/for/developers",
+        "text": "A checkout script, a payments API and an MCP server. Your product never holds the funds."
+      }
+    ]
+  }
+}

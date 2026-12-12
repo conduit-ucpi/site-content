@@ -44,5 +44,7 @@ jobs:
       # --ignore-scripts: nothing from a package runs during install; the checks only read files.
       - run: npm ci --ignore-scripts
 
-      - name: Check every page
-        run: npx jest __tests__/config/landingPages.test.ts __tests__/pages/content-route.test.ts
+      - name: Check every page and the site-wide files
+        # The app's own list of content checks (its package.json), so a check added there runs
+        # here without this file changing. It also hands the site/ files to the app first.
+        run: npm run check-content
