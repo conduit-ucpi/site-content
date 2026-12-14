@@ -1,0 +1,105 @@
+{
+  "search": "pagos b2b con stablecoins",
+  "seo": {
+    "title": "Pagos B2B con stablecoins y protección de entrega | Stabledrop",
+    "description": "Paga o cobra a otra empresa en stablecoins, con el pago retenido hasta una fecha acordada. Para anticipos, proveedores y facturas internacionales. Comisión de 1%.",
+    "keywords": "pagos b2b con stablecoins, pagos con stablecoins para empresas, pagos b2b en cripto, pagos en usdc para empresas"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para empresas",
+      "href": "/for/b2b"
+    }
+  ],
+  "eyebrow": "Para empresas",
+  "heading": "Pagos B2B con stablecoins, retenidos hasta la fecha que ambos acordaron",
+  "lead": "Las empresas usan stablecoins para pagarse entre sí porque el dinero se mueve en segundos, cualquier día, entre dos países cualesquiera. Lo que le falta a una transferencia simple es lo que el comercio siempre ha necesitado: la seguridad de que los bienes seguirán al pago, o de que el pago seguirá a los bienes. Stabledrop lo agrega. Una empresa paga a un contrato, la otra puede ver que los fondos están comprometidos, y el contrato los libera en una fecha acordada, salvo que quien paga abra una disputa. La comisión es de 1%.",
+  "sections": [
+    {
+      "id": "where-it-fits",
+      "heading": "Dónde encaja en los pagos entre empresas",
+      "body": "No es un sistema de tesorería ni un reemplazo de tu banco. Es para los pagos en los que el obstáculo es la confianza.",
+      "table": {
+        "head": [
+          "Situación",
+          "Lo que suele pasar",
+          "Con un pago protegido"
+        ],
+        "rows": [
+          [
+            "Un anticipo a un proveedor nuevo",
+            "El comprador transfiere el dinero y espera que todo salga bien",
+            "El proveedor ve el anticipo comprometido; el comprador puede abrir una disputa hasta la fecha"
+          ],
+          [
+            "Un primer pedido de un cliente nuevo",
+            "El vendedor pide el pago por adelantado, y pierde algunos pedidos",
+            "El cliente paga por adelantado sin entregar el dinero"
+          ],
+          [
+            "Una factura internacional",
+            "Días en el sistema bancario, comisiones en ambos extremos",
+            "Segundos, el mismo costo entre dos países cualesquiera"
+          ],
+          [
+            "Plazos de pago largos",
+            "El vendedor espera de 30 a 90 días",
+            "El pago queda fondeado el primer día y se puede [convertir en efectivo antes](/for/b2b/early-invoice-settlement)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-a-business-payment-runs",
+      "heading": "Cómo transcurre un pago entre empresas",
+      "body": "El vendedor emite una solicitud de pago por el monto de la factura, dirigida al correo del comprador, con una fecha de cobro que coincide con los plazos acordados. El comprador la fondea desde una billetera de la empresa. Ambas partes la ven como fondeada. En la fecha de cobro, el vendedor cobra.\n\nNada cambia en tu facturación. Indica el número de factura en la descripción del pago, y cada pago deja un registro público de su hora y su monto para tu contabilidad."
+    },
+    {
+      "id": "questions-finance-teams-ask",
+      "heading": "Preguntas que hacen los equipos de finanzas",
+      "body": "- **¿Quién tiene la custodia?** Nadie. El contrato mantiene los fondos y solo puede pagarles a las dos partes.\n- **¿El valor es estable?** USDC y USDT están diseñados para mantener cada uno el valor de un dólar estadounidense.\n- **¿Cómo se registra?** Como un monto en dólares al momento del pago. Convertirlo después a dinero bancario es un evento aparte.\n- **¿Y las aprobaciones?** La billetera que paga es una que controla tu empresa; la aprobación interna es la que tú exijas antes de que alguien firme.\n- **¿Cuánto cuesta?** 1% con un mínimo de $0.30, y sin comisiones de red."
+    },
+    {
+      "id": "more-for-business",
+      "heading": "Más para empresas",
+      "body": "- [Pagos a proveedores](/for/b2b/supplier-payments): pagarle a un fabricante o proveedor en el extranjero.\n- [Cobro anticipado de facturas](/for/b2b/early-invoice-settlement): obtener efectivo ahora por un pago que vence más adelante.\n- [API de pagos](/for/developers/payments-api): crear pagos desde tus propios sistemas."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-a-business-pay-in-stablecoins",
+      "q": "¿Puede una empresa pagarle a otra en stablecoins?",
+      "a": "Sí. Ambas necesitan una billetera, que se obtiene al iniciar sesión, y una forma de comprar o vender la stablecoin a través de un exchange."
+    },
+    {
+      "id": "is-there-a-limit",
+      "q": "¿Hay un límite para el tamaño de un pago?",
+      "a": "La comisión es de 1% sin tope, así que para pagos muy grandes compárala con tus alternativas. Consúltanos sobre pagos de alto valor en [info@stabledrop.me](mailto:info@stabledrop.me)."
+    },
+    {
+      "id": "what-if-the-goods-are-wrong",
+      "q": "¿Qué pasa si los bienes no son lo que se pidió?",
+      "a": "Abre una disputa antes de la fecha de cobro. Los fondos quedan congelados hasta que las dos empresas acuerden un reparto o un Tercer Votante lo resuelva."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/for/b2b/supplier-payments",
+    "/for/b2b/early-invoice-settlement",
+    "/for/developers/payments-api"
+  ],
+  "updated": "2026-12-14"
+}

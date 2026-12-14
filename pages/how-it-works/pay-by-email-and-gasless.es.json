@@ -1,0 +1,90 @@
+{
+  "search": "enviar cripto a un correo electrónico",
+  "seo": {
+    "title": "Envía cripto a un correo, sin comisión de gas | Stabledrop",
+    "description": "Págale a alguien con stablecoins usando solo su correo. No necesita una billetera previa, tú no necesitas ETH para el gas, y el pago puede tener un plazo de disputa.",
+    "keywords": "enviar cripto a un correo electrónico, enviar usdc por correo, pagar por correo con cripto, transacciones usdc sin gas, enviar cripto sin dirección de billetera"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Paga por correo, sin gas",
+      "href": "/how-it-works/pay-by-email-and-gasless"
+    }
+  ],
+  "eyebrow": "Cómo funciona",
+  "heading": "Envía cripto a una dirección de correo, sin comisión de gas",
+  "lead": "Con Stabledrop puedes pagarle a alguien con stablecoins conociendo solo su dirección de correo. No necesita tener una billetera de antemano: la dirección de correo lleva a una billetera que le pertenece, creada la primera vez que inicia sesión. Tú tampoco necesitas ETH, porque nosotros pagamos la comisión de red. Esta página explica cómo funcionan las dos cosas y qué debes revisar.",
+  "sections": [
+    {
+      "id": "how-email-becomes-a-wallet",
+      "heading": "Cómo una dirección de correo se convierte en una billetera",
+      "body": "Donde un pago pregunta a quién se le paga, o quién puede disputar, una dirección de correo sirve en lugar de una dirección de billetera. Stabledrop la convierte en la billetera que pertenece a esa persona.\n\nSi ya inició sesión antes, esa billetera ya existe. Si nunca lo hizo, se le reserva una, y la misma dirección de correo siempre lleva a la misma billetera. Cuando inicia sesión con esa dirección, con un código enviado a ella o con Google, la billetera y todo lo que se le haya pagado son suyos. Puede enviar los fondos a otro lugar, o exportar la clave de la billetera y usarla en otra parte."
+    },
+    {
+      "id": "why-it-matters",
+      "heading": "Por qué importa",
+      "body": "Una dirección de billetera son cuarenta y dos caracteres que no le dicen nada a una persona. Pedirle una a un cliente nuevo o a un freelancer es el punto donde muchos pagos en cripto se traban, o salen mal cuando se escribe mal un carácter.\n\nUna dirección de correo es algo que todos tienen y pueden revisar de un vistazo. También significa que puedes pagarle a alguien antes de que haya hecho configuración alguna. El dinero lo está esperando cuando inicie sesión por primera vez."
+    },
+    {
+      "id": "gasless",
+      "heading": "Qué significa \"sin gas\" aquí",
+      "body": "Cada acción en una blockchain cuesta una pequeña comisión de red, llamada gas, que se paga en la moneda propia de esa red. En Base esa moneda es ETH. Normalmente una persona que solo tiene USDC no puede moverlo hasta que también haya comprado algo de ETH.\n\nStabledrop elimina el problema pagando el gas. Apruebas un pago firmándolo en tu propio dispositivo, lo que no cuesta nada, y nosotros lo enviamos y pagamos la comisión. Crear un pago, ponerle los fondos, abrir una disputa y recibir el cobro funcionan todos así. Tú solo manejas la stablecoin."
+    },
+    {
+      "id": "what-to-check",
+      "heading": "Qué revisar antes de pagarle a una dirección de correo",
+      "body": "- **Escribe la dirección correctamente.** Un pago a la dirección de correo equivocada le pertenece a quien sea dueño de esa dirección.\n- **Usa una dirección que la persona controle y vaya a conservar.** Una dirección de trabajo a la que después pierda el acceso es una mala elección.\n- **Avísale que viene.** Un correo inesperado sobre un pago en cripto parece una estafa.\n- **Elige si el pago debe esperar.** Una fecha de cobro te da un plazo para disputar; sin ella el pago es definitivo."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-you-send-crypto-to-an-email-address",
+      "q": "¿Se puede enviar cripto a una dirección de correo?",
+      "a": "Sí, a través de un servicio que vincula la dirección con una billetera. Con Stabledrop el destinatario inicia sesión con esa dirección de correo para acceder a una billetera que le pertenece."
+    },
+    {
+      "id": "does-the-recipient-need-a-wallet",
+      "q": "¿El destinatario necesita antes una billetera?",
+      "a": "No. Iniciar sesión con la dirección de correo le da una."
+    },
+    {
+      "id": "who-holds-the-keys",
+      "q": "¿Quién controla la billetera que hay detrás de una dirección de correo?",
+      "a": "La persona que puede iniciar sesión con esa dirección. Puede exportar su clave en cualquier momento."
+    },
+    {
+      "id": "does-it-work-through-the-api",
+      "q": "¿Pagarle a una dirección de correo funciona a través de la API y para agentes?",
+      "a": "Sí. Funciona en el sitio, a través de la API y a través de las herramientas MCP que usa un agente."
+    },
+    {
+      "id": "do-i-need-eth",
+      "q": "¿Necesito ETH para pagar?",
+      "a": "No. Las comisiones de red se pagan por ti."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicita un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/how-it-works/buyer-protection",
+    "/for/ai-agents/mcp-payments",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

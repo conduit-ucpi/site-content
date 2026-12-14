@@ -1,0 +1,124 @@
+{
+  "search": "escrow usdc",
+  "seo": {
+    "title": "Alternativa al escrow en USDC con plazo de disputa | Stabledrop",
+    "description": "Paga en USDC y conserva el derecho a disputar. Los fondos esperan en un contrato público en Base hasta la fecha de cobro. Comisión del 1%, sin gas y sin custodia.",
+    "keywords": "escrow usdc, servicio de escrow en usdc, escrow con stablecoins, protección de pagos en usdc, alternativa al escrow en usdc"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Escrow en USDC",
+      "href": "/compare/usdc-escrow"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Una alternativa al escrow en USDC: paga en USDC y disputa antes de la fecha de cobro",
+  "lead": "Una transferencia de USDC es definitiva en el segundo en que llega, y por eso la gente busca escrow en USDC. Stabledrop le da a un pago en USDC un período de espera sin que nadie tenga el dinero en su poder. El comprador paga USDC a un contrato en Base, el vendedor cobra automáticamente en la fecha que acordaron y el comprador puede abrir una disputa antes de esa fecha. La comisión es del 1% y no necesitas ETH para el gas.",
+  "sections": [
+    {
+      "id": "why-usdc-needs-it",
+      "heading": "Por qué un pago en USDC necesita protección",
+      "body": "USDC es un dólar que se mueve en segundos, hacia cualquier persona, a cualquier hora. Lo que le falta es un camino de vuelta. No hay un banco al que llamar ni existe el contracargo. Si le pagas a un desconocido y no llega nada, el dinero es suyo.\n\nLos vendedores tienen el mismo problema, pero al revés. No pueden saber si un comprador que promete USDC realmente los tiene, así que dudan en enviar primero.\n\nUn pago que espera resuelve las dos cosas. El vendedor ve que los USDC están comprometidos. El comprador sabe que no llegarán al vendedor antes de la fecha de cobro."
+    },
+    {
+      "id": "a-worked-example",
+      "heading": "Un ejemplo paso a paso",
+      "body": "Un comprador en Alemania le paga $1,500 a un desarrollador en Argentina por un software que se entrega en diez días.\n\n1. El desarrollador solicita $1,500 con una fecha de cobro a doce días y el correo electrónico del comprador.\n2. El comprador inicia sesión, lee las condiciones y paga 1,500 USDC. La comisión es de $15, así que el contrato retiene $1,485 para el desarrollador.\n3. El desarrollador ve que el pago tiene fondos y empieza a trabajar.\n4. El día diez el software llega y funciona. El comprador no hace nada.\n5. El día doce el contrato le paga $1,485 al desarrollador.\n\nSi el software no hubiera llegado, el comprador abriría una disputa antes del día doce, y los USDC quedarían congelados hasta que los dos, o uno de ellos y el Tercer Votante, acordaran cómo repartirlos."
+    },
+    {
+      "id": "compared",
+      "heading": "Comparado con otras formas de proteger un pago en USDC",
+      "body": "Hay varias formas de proteger un pago en USDC. Se diferencian en a quién tienes que confiarle el dinero.",
+      "table": {
+        "head": [
+          "Opción",
+          "Quién tiene los USDC",
+          "Qué considerar"
+        ],
+        "rows": [
+          [
+            "Enviarlos y esperar lo mejor",
+            "El vendedor, de inmediato",
+            "Ninguna protección"
+          ],
+          [
+            "Una empresa de escrow con custodia",
+            "La empresa",
+            "Comisiones que suelen estar entre el 2 y el 10% con mínimos, y dependes de la empresa"
+          ],
+          [
+            "Un intermediario en un grupo de chat",
+            "Una persona",
+            "El camino clásico para que te estafen"
+          ],
+          [
+            "Un pago protegido de Stabledrop",
+            "Un contrato público en Base",
+            "1%, liberación automática en una fecha, un plazo de disputa y nadie a quien confiarle la custodia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "who-uses-it",
+      "heading": "Quién paga de esta forma",
+      "body": "- **Clientes que pagan a freelancers y contratistas en el extranjero.** Los USDC llegan en segundos a cualquier país, y el cliente conserva un plazo para revisar el trabajo.\n- **Dos personas que venden algo por internet.** Un dominio, una cámara de segunda mano, una entrada: cualquier cosa en la que ninguno quiere dar el primer paso.\n- **Empresas que pagan a un proveedor nuevo.** El proveedor ve que el anticipo está comprometido antes de empezar, y el comprador lo mantiene fuera de su alcance hasta la entrega.\n- **Agentes de IA que pagan en nombre de alguien.** La persona conserva el derecho a disputar lo que compró el agente. Consulta [pagos de agentes de IA](/for/ai-agents).\n\nLo que tienen en común es un primer trato entre dos partes que todavía no tienen motivos para confiar la una en la otra, y un monto que vale la pena proteger."
+    },
+    {
+      "id": "getting-and-cashing-out",
+      "heading": "Cómo conseguir USDC y convertirlos de nuevo en dinero bancario",
+      "body": "Ninguna de las partes necesita tener USDC de antemano.\n\n- **Los compradores** pueden comprar USDC con tarjeta o transferencia bancaria, o enviarlos desde un exchange. [Cómo comprar USDC](/buy-token) enumera las opciones.\n- **Los vendedores** reciben los USDC en una billetera que les pertenece. Pueden conservarlos, gastarlos o convertirlos en dinero bancario a través de un exchange. [Las preguntas frecuentes](/faq#how-do-i-turn-stablecoins) explican la forma habitual y cuánto cuesta.\n\nLos USDC tienen que estar en Base, la red donde vive el contrato. El checkout y la página de la billetera se encargan de eso si compras a través de ellos."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-usdc-escrow-service",
+      "q": "¿Existe un servicio de escrow en USDC?",
+      "a": "Varias empresas ofrecen uno guardando los USDC por ti. Stabledrop es una alternativa que no guarda nada: un contrato conserva los USDC hasta la fecha de cobro y solo puede pagarle al comprador o al vendedor."
+    },
+    {
+      "id": "can-a-usdc-payment-be-reversed",
+      "q": "¿Se puede revertir un pago en USDC?",
+      "a": "Una transferencia simple, no. Un pago protegido se puede disputar antes de su fecha de cobro, lo que congela los USDC hasta que la disputa se resuelva."
+    },
+    {
+      "id": "who-pays-gas",
+      "q": "¿Necesito ETH para pagar la comisión de red?",
+      "a": "No. Stabledrop paga las comisiones de red en Base, así que solo manejas USDC."
+    },
+    {
+      "id": "what-does-usdc-escrow-cost",
+      "q": "¿Cuánto cuesta?",
+      "a": "El 1% del pago, con un mínimo de $0.30, que se cobra al crear el pago. Consulta los [precios](/pricing)."
+    },
+    {
+      "id": "which-network",
+      "q": "¿En qué red tienen que estar los USDC?",
+      "a": "En Base. Los USDC enviados por otra red no llegarán al pago."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago en USDC",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo comprar USDC",
+      "href": "/buy-token"
+    }
+  ],
+  "related": [
+    "/compare/usdt-escrow",
+    "/compare/crypto-escrow",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

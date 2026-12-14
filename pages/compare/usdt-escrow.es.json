@@ -1,0 +1,100 @@
+{
+  "search": "servicio de escrow en usdt",
+  "seo": {
+    "title": "Alternativa a un servicio de escrow en USDT en Base | Stabledrop",
+    "description": "Protege un trato en USDT sin intermediario. El USDT espera en un contrato público en Base hasta la fecha de cobro y el comprador puede disputar antes. 1%, sin gas.",
+    "keywords": "servicio de escrow en usdt, escrow usdt, cuenta de escrow usdt, escrow tether, alternativa a intermediario usdt"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Escrow en USDT",
+      "href": "/compare/usdt-escrow"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Una alternativa a un servicio de escrow en USDT, sin intermediario",
+  "lead": "La mayoría de los tratos en USDT entre desconocidos todavía pasan por un intermediario: una persona o el administrador de un grupo que retiene el Tether y promete entregarlo. Stabledrop reemplaza al intermediario por un contrato. El comprador paga USDT al contrato en Base, el vendedor cobra automáticamente en la fecha acordada y el comprador puede abrir una disputa antes de esa fecha. Nadie retiene el USDT entretanto, y la comisión es de 1%.",
+  "sections": [
+    {
+      "id": "the-middleman-problem",
+      "heading": "El problema de un intermediario de USDT",
+      "body": "USDT es la stablecoin que más gente tiene, y una gran parte cambia de manos en tratos privados que se acuerdan por chat. La protección habitual es una tercera persona de confianza que retiene los fondos.\n\nEsa protección es el punto débil. Un intermediario puede desaparecer, puede ser suplantado por una cuenta parecida o puede estar trabajando con la otra parte. Una vez que el USDT se envió a una persona, recuperarlo depende por completo de esa persona.\n\nUn contrato no se puede suplantar de la misma manera y no puede decidir irse. El que usa Stabledrop tiene dos destinos posibles para los fondos: el comprador y el vendedor."
+    },
+    {
+      "id": "check-the-network",
+      "heading": "Primero, revisa en qué red está tu USDT",
+      "body": "Esto es lo que más a menudo hacen mal quienes usan USDT. USDT existe en muchas redes, y la misma moneda en redes distintas no se puede mezclar. Los pagos de Stabledrop funcionan en **Base**.\n\n- Si tu USDT ya está en Base, puedes pagar directamente.\n- Si está en otra red o en un exchange, retíralo a tu billetera de Stabledrop eligiendo Base como red, cuando el exchange la ofrezca.\n- Si no estás seguro, mira la página de la billetera antes de enviar nada. [Tu billetera](/wallet) muestra tu dirección y la red que espera.\n\nEl USDT enviado por la red equivocada no llegará, y no podemos recuperarlo."
+    },
+    {
+      "id": "warning-signs",
+      "heading": "Tres señales de que un trato en USDT está por salir mal",
+      "body": "Estos patrones aparecen una y otra vez en los tratos que terminan mal.\n\n- **Presión para liberar antes.** Un vendedor que necesita los fondos \"desbloqueados\" antes de entregar, o un comprador que quiere que se envíe la mercancía antes de financiar, te está pidiendo que renuncies a la protección.\n- **Un intermediario cuya cuenta no cuadra del todo.** Un nombre de usuario con una letra cambiada, o una cuenta nueva que dice ser una conocida, es el truco más común en los tratos de grupos de chat.\n- **Una solicitud de enviar monedas a algún lado \"para verificación\".** Ningún proceso genuino necesita que envíes USDT primero a una dirección personal.\n\nUn pago protegido elimina las dos primeras por diseño: no hay intermediario que imitar, y el contrato no paga antes de tiempo. La tercera depende de ti. Paga solo en un pago cuyas condiciones hayas leído."
+    },
+    {
+      "id": "how-a-usdt-deal-runs",
+      "heading": "Cómo transcurre un trato en USDT",
+      "body": "1. **El vendedor solicita el pago** en USDT: monto, fecha de cobro y el correo electrónico del comprador.\n2. **El comprador lo financia.** El USDT pasa de la billetera del comprador a un contrato creado para este pago.\n3. **El vendedor entrega.** El pago financiado es visible para ambas partes.\n4. **En la fecha de cobro el vendedor cobra,** salvo que el comprador haya abierto una disputa antes.\n\nLa comisión es de 1% con un mínimo de $0.30, y las comisiones de red están cubiertas, así que ninguna de las partes necesita ETH."
+    },
+    {
+      "id": "if-it-goes-wrong",
+      "heading": "Si el trato sale mal",
+      "body": "El comprador abre una disputa antes de la fecha de cobro, con una nota y una propuesta de reembolso. El USDT queda congelado. El vendedor responde con su propia cifra, y cuando ambos ingresan el mismo reparto el contrato paga según ese reparto.\n\nSi no logran ponerse de acuerdo, dos cualesquiera entre el comprador, el vendedor y el Tercer Votante lo resuelven ingresando el mismo reparto. Las [reglas de disputa](/dispute-policy) describen cómo llega a su voto el Tercer Votante predeterminado."
+    },
+    {
+      "id": "usdt-or-usdc",
+      "heading": "¿USDT o USDC?",
+      "body": "Ambas valen un dólar estadounidense y ambas funcionan igual en un pago protegido. Las diferencias prácticas están fuera de él. USDT está más extendida, sobre todo fuera de Estados Unidos. USDC suele ser más barata de convertir en dinero bancario. [Las preguntas frecuentes](/faq#how-do-i-turn-stablecoins) tienen los detalles.\n\nUsen la que ya tengan los dos. Si solo una de las partes tiene preferencia, síganla: la comisión es la misma."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-usdt-escrow-service",
+      "q": "¿Existe un servicio de escrow en USDT sin intermediario?",
+      "a": "Sí. Un contrato puede retener USDT bajo reglas fijas, sin ninguna persona en el medio. Stabledrop funciona así en Base."
+    },
+    {
+      "id": "which-usdt-network",
+      "q": "¿Qué red de USDT usa Stabledrop?",
+      "a": "Base. El USDT que está en otra red tiene que pasarse a Base antes de poder financiar un pago."
+    },
+    {
+      "id": "can-the-seller-take-the-usdt-early",
+      "q": "¿Puede el vendedor llevarse el USDT antes de la fecha de cobro?",
+      "a": "No. El contrato le paga al vendedor en la fecha de cobro y no antes, y no le paga en absoluto mientras haya una disputa abierta."
+    },
+    {
+      "id": "is-usdt-safe-for-payment",
+      "q": "¿Es seguro pagar con USDT?",
+      "a": "USDT está diseñada para mantener el valor de un dólar estadounidense. El riesgo en un trato rara vez es la moneda; es enviársela a alguien antes de que entregue. Una fecha de cobro y un plazo de disputa se ocupan de eso."
+    },
+    {
+      "id": "what-does-usdt-escrow-cost",
+      "q": "¿Cuánto cuesta?",
+      "a": "1% del pago, con un mínimo de $0.30. Consulta [precios](/pricing)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago en USDT",
+      "href": "/create"
+    },
+    {
+      "label": "Revisar tu billetera y tu red",
+      "href": "/wallet"
+    }
+  ],
+  "related": [
+    "/compare/usdc-escrow",
+    "/compare/crypto-escrow",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

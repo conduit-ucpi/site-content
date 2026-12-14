@@ -9,6 +9,10 @@ every change as if it is already live.
 ## What you may change
 
 - Files under `pages/`. One file is one page; its place is its address.
+- The words, links and list order in the five files under `site/` (the homepage, the FAQ, the
+  menu and the footers). Never add, rename or remove a file or a field there: the app draws a
+  fixed shape, and the check refuses anything else. These files are on every page of the site,
+  so re-read the whole file before opening the pull request.
 - Nothing else without the owner asking for it: not `.github/`, not this file, not `README.md`.
 - One subject per pull request. Say in its description what a visitor will see differently.
 
@@ -60,6 +64,26 @@ every change as if it is already live.
 - A page must be worth reading on its own. **Never make a page by copying another and swapping a
   word**: search engines treat that as spam and it can sink the whole site. A new page needs at
   least 250 words of its own, and its own angle, examples and questions.
+- **English and Spanish change together.** A change to `site/faq.en.json`, `site/menu.json`,
+  `site/home.json` or `site/footer.json` is made in the Spanish too (`faq.es.json`,
+  `menu.es.json`, `home.es.json`, `app.es` and `footer.landing.es.json`), in the same pull
+  request. A Spanish file has the links of its English one, in the same order.
+- **Every landing page has its Spanish beside it**: `pages/pricing.es.json` beside
+  `pages/pricing.json`. Nothing writes it automatically (owner's decision, 14 Dec 2026: no API key
+  in this repository). `node tools/translate/translate.mjs`, run by a person, writes it from the
+  English; it leaves alone Spanish that was committed after the English last changed.
+  The vocabulary is `tools/translate/glossary.md`: change a term there, not page by page. The
+  script has tests (`node --test tools/translate`); write the test first when changing it. The Spanish file has the same
+  sections, questions and tables under the same `id`s, and every link and button leads where the
+  English one does: only the words differ. Its breadcrumb labels are the Spanish names of the
+  pages (the menu's, in `site/menu.es.json`). "Third Voter" is "Tercer Votante"; "escrow" stays
+  in English and is only ever what we are compared with. Spanish never fails the check or a build
+  (owner's decision, 14 Dec 2026): a page with no Spanish, Spanish older than its English, or
+  Spanish that is not the same page is shown in English, with a warning naming the file; a
+  wording rule broken or a sentence left in English is shown, with a warning.
+  American and informal ("tú"), with "billetera" for wallet and "pago protegido" for a protected
+  payment; never "escrow" or "depósito en garantía" for our own service.
+- An `id` in the FAQ is an address other pages and other sites link to. Do not change one.
 - A draft written by an AI is a draft. The person opening the pull request reads every sentence
   and is answerable for it.
 
@@ -74,7 +98,8 @@ every change as if it is already live.
 ## Links and names
 
 - A new page must be reachable: add it to the `related` list or the text of at least one existing
-  page, usually its parent. The site menu is part of the app and is not changed here.
+  page, usually its parent. The site menu (`site/menu.json`) lists sections, not every page:
+  add a link there only when the owner asks for one.
 - A page has one name. Use the label its own breadcrumb ends with wherever another page's
   breadcrumb or link text names it.
 - Link to our own pages by path (`/pricing`), never with the full domain.

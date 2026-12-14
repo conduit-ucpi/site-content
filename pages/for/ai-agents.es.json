@@ -1,0 +1,137 @@
+{
+  "search": "pagos con agentes de ia",
+  "seo": {
+    "title": "Pagos de agentes de IA disputables por una persona | Stabledrop",
+    "description": "Deja que un agente de IA pague en stablecoins mientras una persona conserva el derecho a objetar. Los fondos esperan en un contrato de pago. Comisión de 1%.",
+    "keywords": "pagos con agentes de ia, pagos agénticos, pagos entre agentes, pagos en usdc para agentes de ia, pagos con stablecoins para agentes de ia, pagos por mcp"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "Pagos de agentes de IA que una persona todavía puede disputar",
+  "lead": "Un agente de IA puede pagar por ti con Stabledrop, y tú conservas el veto. El dinero entra en un contrato de pago en Base, espera ahí hasta la fecha de cobro que tú fijas, y solo tú, el comprador designado, puedes disputarlo antes de esa fecha. El agente que pagó no puede, y nosotros tampoco.",
+  "sections": [
+    {
+      "id": "the-problem",
+      "heading": "Qué sale mal cuando paga un agente",
+      "body": "La mayoría de las formas en que un agente puede pagar son definitivas en el momento en que ocurren. Una transferencia de stablecoins no se puede recuperar, y los protocolos para agentes publicados hasta ahora registran quién autorizó un pago sin decir qué pasa si la compra fue un error.\n\nEso importa más para un agente que para una persona. Un agente puede malinterpretar una instrucción, comprarle al vendedor equivocado, o dejarse convencer de hacer una compra por un texto que leyó en una página web. La persona para la que actúa suele enterarse después, por un informe.\n\nUn pago que espera resuelve esto sin frenar al agente. El agente paga ahora. El vendedor ve que el dinero está comprometido. La persona tiene hasta la fecha de cobro para leer lo que pasó y objetar."
+    },
+    {
+      "id": "how-it-works",
+      "heading": "Cómo paga un agente a través de Stabledrop",
+      "body": "1. **El agente pregunta adónde debe ir el dinero.** Da los términos: el token, el monto, el vendedor, la fecha de cobro y quién puede disputar. Stabledrop responde con la dirección de pago y con lo que recibirá el vendedor después de la comisión.\n2. **Se financia el pago.** O bien los tokens se envían a esa dirección desde cualquier billetera, o bien el pagador firma una autorización y nosotros la transmitimos, en cuyo caso el pagador no necesita gas.\n3. **El agente recibe un recibo firmado.** Está en el formato de recibo de AP2, indica el pago al vendedor y la comisión, y cualquiera puede verificarlo.\n4. **La persona puede disputar hasta la fecha de cobro.** Una disputa congela los fondos. Si nadie disputa, el vendedor cobra automáticamente en esa fecha.\n\nEl vendedor y el comprador pueden indicarse cada uno por su dirección de correo electrónico. Stabledrop convierte un correo en la billetera que pertenece a esa persona, y crea una si nunca ha iniciado sesión, así que un agente nunca necesita conocer la dirección de la billetera de nadie."
+    },
+    {
+      "id": "who-can-do-what",
+      "heading": "Quién puede hacer qué",
+      "body": "El diseño mantiene al agente útil y a la persona al mando.",
+      "table": {
+        "head": [
+          "",
+          "El agente",
+          "La persona (comprador designado)",
+          "Stabledrop"
+        ],
+        "rows": [
+          [
+            "Averiguar adónde va un pago",
+            "Sí",
+            "Sí",
+            "Responde la pregunta"
+          ],
+          [
+            "Mover el dinero",
+            "Solo con una autorización firmada o con fondos que le dieron",
+            "Sí",
+            "No: el servidor no tiene ninguna clave y no puede firmar"
+          ],
+          [
+            "Disputar antes de la fecha de cobro",
+            "No",
+            "Sí, y nadie más",
+            "No"
+          ],
+          [
+            "Quedarse con los fondos",
+            "No",
+            "Solo un reembolso acordado en una disputa",
+            "No: el contrato le paga al comprador o al vendedor, a nadie más"
+          ],
+          [
+            "Comprobar lo que pasó",
+            "Sí, con el recibo",
+            "Sí, en el panel",
+            "Firma el recibo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disputes",
+      "heading": "Qué hace una disputa",
+      "body": "Una disputa congela el dinero; nunca lo mueve. Los fondos se liberan cuando dos de los tres, el comprador, el vendedor y el Tercer Votante, ingresan el mismo reparto. El comprador y el vendedor pueden resolverlo entre ellos, y si no pueden, el voto del Tercer Votante lo decide junto con cualquiera de los dos.\n\nStabledrop ofrece un Tercer Votante por defecto que sigue [reglas publicadas](/dispute-policy), y las dos partes pueden designar a otro. En ningún momento tiene los fondos nadie más que el contrato.\n\nHay una opción que merece cuidado. Un pago hecho sin período de espera no tiene ningún recurso, a propósito y para siempre. No hay valor por defecto: el agente tiene que decir cuál quiere."
+    },
+    {
+      "id": "connect",
+      "heading": "Conecta tu agente",
+      "body": "Stabledrop es un servidor MCP, así que Claude, ChatGPT, Cursor y cualquier otro cliente MCP pueden usarlo en una conversación normal. Está publicado en el registro oficial de MCP y en `/.well-known/mcp.json` en este sitio. Las mismas operaciones están disponibles por HTTP simple para los agentes que no usan MCP.\n\nLa configuración es una sola dirección. [Configuración de MCP](/plugins#mcp) muestra la configuración para cada cliente, y [Pagos por MCP](/for/ai-agents/mcp-payments) explica qué hacen las herramientas."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-ai-agents-make-payments",
+      "q": "¿Los agentes de IA pueden hacer pagos?",
+      "a": "Sí. Un agente con una herramienta de pago puede pagar en stablecoins hoy. La pregunta abierta es qué protege a la persona para la que actúa. Con Stabledrop el pago espera en un contrato hasta una fecha de cobro, y la persona puede disputarlo antes de esa fecha."
+    },
+    {
+      "id": "can-the-agent-take-my-money",
+      "q": "¿Puede el agente mover dinero que yo no aprobé?",
+      "a": "No a través de Stabledrop. El servidor no tiene ninguna clave y no puede firmar nada. Un pago se financia con tokens enviados a la dirección de pago o con una autorización que el pagador firmó para ese pago exacto."
+    },
+    {
+      "id": "who-can-dispute",
+      "q": "¿Quién puede disputar un pago que hizo un agente?",
+      "a": "Solo la billetera indicada como comprador cuando se preparó el pago. En un pago hecho en nombre de alguien, ese debería ser la persona, no el agente, así que el agente indica a la persona por su dirección de correo electrónico o su billetera."
+    },
+    {
+      "id": "what-does-it-cost",
+      "q": "¿Cuánto cuesta?",
+      "a": "1% del monto, con un mínimo de $0.30, que se cobra cuando se crea el pago. El recibo indica la comisión y lo que recibe el vendedor. No hay costos mensuales ni de configuración. Consulta [precios](/pricing)."
+    },
+    {
+      "id": "which-tokens",
+      "q": "¿Qué tokens y qué red?",
+      "a": "Los pagos que hace un agente se liquidan en USDC o USDT en Base. Las comisiones de red están cubiertas, así que ni el pagador ni el vendedor necesitan ETH."
+    },
+    {
+      "id": "agent-to-agent",
+      "q": "¿Funciona para pagos entre agentes?",
+      "a": "Sí. Ambas partes pueden ser agentes, siempre que cada pago indique un comprador que pueda disputar. Para pagos muy pequeños e instantáneos entre máquinas, un plazo de disputa no aporta nada; consulta [Reembolsos en x402](/for/ai-agents/x402-refunds) para ver dónde encaja cada uno."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Configura el servidor MCP",
+      "href": "/plugins#mcp"
+    },
+    {
+      "label": "Cómo funciona un pago protegido",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/for/ai-agents/mcp-payments",
+    "/for/ai-agents/x402-refunds",
+    "/for/ai-agents/x402-vs-ap2",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

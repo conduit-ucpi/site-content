@@ -1,0 +1,219 @@
+{
+  "search": "pasarela de pagos cripto con comisiones bajas",
+  "seo": {
+    "title": "Precios: pasarela de pagos cripto económica al 1% | Stabledrop",
+    "description": "Stabledrop cobra el 1% por pago con un mínimo de $0.30. Sin costos de alta, mensuales, de contracargo ni de reserva, y las comisiones de red están cubiertas.",
+    "keywords": "pasarela de pagos cripto con comisiones bajas, comisiones de pasarela de pagos cripto, comisiones de pagos con stablecoins, comisiones de pagos en usdc, procesador de pagos cripto más barato"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Precios",
+      "href": "/pricing"
+    }
+  ],
+  "eyebrow": "Precios",
+  "heading": "Una pasarela de pagos cripto con comisiones bajas: 1% por pago, nada más",
+  "lead": "Stabledrop cobra el 1% de cada pago, con un mínimo de $0.30. Ese es todo el precio. No hay costo de alta, ni cuota mensual, ni comisión por contracargo, ni reserva, y nosotros pagamos la comisión de red, así que nadie necesita ETH. La comisión se cobra cuando se crea el pago, y el vendedor recibe el resto.",
+  "sections": [
+    {
+      "id": "what-you-pay",
+      "heading": "Cuánto cuesta un pago",
+      "body": "La comisión es el mayor de dos valores: el 1% del monto o $0.30. Tres ejemplos:",
+      "table": {
+        "head": [
+          "Pago",
+          "Comisión",
+          "El vendedor recibe"
+        ],
+        "rows": [
+          [
+            "$20",
+            "$0.30 (el mínimo)",
+            "$19.70"
+          ],
+          [
+            "$250",
+            "$2.50",
+            "$247.50"
+          ],
+          [
+            "$1,200",
+            "$12.00",
+            "$1,188.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-is-included",
+      "heading": "Qué incluye el 1%",
+      "body": "- **El contrato de pago.** Los fondos esperan en Base hasta la fecha de cobro, y el comprador puede abrir una disputa antes.\n- **Comisiones de red.** Nosotros pagamos el gas de crear, fondear y liberar el pago.\n- **Billeteras.** Cualquiera que inicie sesión con correo o con Google obtiene una billetera que le pertenece, y puede exportar su clave.\n- **Disputas.** Abrir una no cuesta nada, y no hay comisión por contracargo.\n- **El checkout, las solicitudes de pago, la API y el servidor MCP.** Todas las formas de cobrar o de hacer un pago cuestan el mismo 1%.\n\nUn pago real de $0.001 es gratis, así que puedes probar todo el flujo antes de usarlo para algo importante."
+    },
+    {
+      "id": "compared-with-cards",
+      "heading": "Comparado con los pagos con tarjeta",
+      "body": "Un procesador de tarjetas cobra por el pago y luego por todo lo que lo rodea. Las cifras de abajo son las que usa nuestra [calculadora de ahorro para comercios](/merchant-savings-calculator), donde puedes ingresar tus propios volúmenes.",
+      "table": {
+        "head": [
+          "",
+          "Procesador de tarjetas",
+          "Stabledrop"
+        ],
+        "rows": [
+          [
+            "Comisión de procesamiento",
+            "1.5–3.5% + $0.30",
+            "1% (mínimo de $0.30)"
+          ],
+          [
+            "Costos de alta",
+            "Configuración de la pasarela y de PCI",
+            "Ninguno"
+          ],
+          [
+            "Cuotas mensuales",
+            "$0–$30 más el cumplimiento de PCI",
+            "Ninguna"
+          ],
+          [
+            "Comisiones por contracargo",
+            "$15–$25 cada uno",
+            "Ninguna"
+          ],
+          [
+            "Fondos del comercio retenidos",
+            "20–30% retenido en reserva",
+            "Ninguno"
+          ],
+          [
+            "Volumen mínimo",
+            "Mínimos mensuales",
+            "Ninguno"
+          ],
+          [
+            "Evaluación / KYB",
+            "Días de solicitudes",
+            "Ninguna"
+          ],
+          [
+            "Liquidación",
+            "2–3 días",
+            "Segundos, en la fecha de cobro"
+          ],
+          [
+            "Pruebas",
+            "Sandbox, claves separadas",
+            "Gratis: un pago real de $0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compared-with-escrow",
+      "heading": "Comparado con un servicio de escrow tradicional",
+      "body": "Una empresa de escrow guarda el dinero ella misma, y por eso necesita una licencia, personal que apruebe cada liberación y comisiones acordes. Stabledrop no es una empresa de escrow y nunca tiene los fondos en su poder: los tiene un contrato, que solo puede pagarle al comprador o al vendedor. [Alternativas a Escrow.com](/compare/escrow-com) pone comisiones reales lado a lado.",
+      "table": {
+        "head": [
+          "",
+          "Escrow tradicional",
+          "Stabledrop"
+        ],
+        "rows": [
+          [
+            "Comisión",
+            "2–10% más mínimos",
+            "1% (mínimo de $0.30)"
+          ],
+          [
+            "Puesta en marcha",
+            "A mano, tarda días",
+            "Un par de clics"
+          ],
+          [
+            "Liberación",
+            "La aprueba una persona",
+            "Automática"
+          ],
+          [
+            "Custodia",
+            "Con custodia",
+            "Sin custodia"
+          ],
+          [
+            "Liquidación",
+            "Días",
+            "Segundos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on-a-real-sale",
+      "heading": "Qué significa eso en una venta real",
+      "body": "Toma una venta por internet de $250. Un procesador de tarjetas que cobra entre el 1.5% y el 3.5% más $0.30 se queda con entre $4.05 y $9.05, y el vendedor por lo general espera dos o tres días por el dinero. Si después el comprador disputa el cargo con su banco, el vendedor paga además una comisión por contracargo de $15 a $25, gane o pierda.\n\nLa misma venta a través de Stabledrop cuesta $2.50. El vendedor cobra en la fecha de cobro que acordaron las dos partes, y una disputa solo puede ocurrir antes de esa fecha, así que un pago que ya se liberó no se puede recuperar.\n\nEl ahorro crece con el tamaño del pago, porque no se suma nada por transacción. Se reduce en los pagos muy pequeños, donde aplica el mínimo de $0.30: en una venta de $10 la comisión es del 3%. Stabledrop está hecho para pagos que vale la pena proteger, no para una taza de café."
+    },
+    {
+      "id": "who-it-suits",
+      "heading": "A quién le conviene este precio",
+      "body": "- **Vendedores que pierden dinero por contracargos o reservas.** La comisión reemplaza el cargo de procesamiento, las comisiones por contracargo y el efectivo retenido.\n- **Negocios que los procesadores de tarjetas rechazan.** No hay solicitud, así que no hay aprobación que perder.\n- **Personas que pagan o cobran entre países.** La comisión es la misma entre dos países cualesquiera.\n- **Compradores y vendedores que nunca han tratado entre sí.** El 1% compra una fecha de cobro y el derecho a disputar antes de ella.\n\nSi tus clientes no tienen stablecoins y no van a conseguirlas, el precio es lo de menos: esto todavía no te va a servir."
+    },
+    {
+      "id": "costs-outside-our-fee",
+      "heading": "Costos que no son nuestros",
+      "body": "Hay dos costos que quedan fuera del 1% y dependen de tus propias decisiones.\n\n- **Conseguir stablecoins.** Un comprador que no tiene las compra en un exchange o en un on-ramp, que fija su propio precio.\n- **Convertir stablecoins en dinero bancario.** Un vendedor que quiere dólares en una cuenta bancaria usa un exchange para convertir. [Las preguntas frecuentes](/faq#how-do-i-turn-stablecoins) explican las formas habituales y cuánto cuestan.\n\nNinguno de los dos lo cobra Stabledrop, y un vendedor que conserva sus stablecoins no paga ninguno."
+    }
+  ],
+  "faq": [
+    {
+      "id": "who-pays-the-fee",
+      "q": "¿Quién paga la comisión, el comprador o el vendedor?",
+      "a": "Sale del pago. El comprador paga el monto acordado y el vendedor recibe ese monto menos la comisión. Un vendedor que quiere recibir una cifra exacta incluye la comisión en el precio."
+    },
+    {
+      "id": "is-there-a-monthly-fee",
+      "q": "¿Hay una cuota mensual o un volumen mínimo?",
+      "a": "No. No hay nada que pagar a menos que se haga un pago."
+    },
+    {
+      "id": "what-does-a-dispute-cost",
+      "q": "¿Cuánto cuesta una disputa?",
+      "a": "Nada. No hay comisión por contracargo ni cargo por abrir o resolver una disputa."
+    },
+    {
+      "id": "are-there-gas-fees",
+      "q": "¿Hay comisiones de gas?",
+      "a": "Para ti, no. Stabledrop paga las comisiones de red en Base, así que los compradores y los vendedores solo manejan la stablecoin."
+    },
+    {
+      "id": "can-i-try-it-free",
+      "q": "¿Puedo probarlo sin pagar?",
+      "a": "Sí. Un pago de $0.001 no tiene comisión, y es un pago real en el sistema real, así que te muestra todo lo que mostraría uno más grande."
+    },
+    {
+      "id": "do-partners-pay-the-same",
+      "q": "¿El precio es el mismo a través de un plugin, la API o un agente?",
+      "a": "Sí. El checkout, las solicitudes de pago, la API y el servidor MCP cobran el mismo 1% con un mínimo de $0.30."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Calcula tu ahorro",
+      "href": "/merchant-savings-calculator"
+    }
+  ],
+  "related": [
+    "/compare/escrow-com",
+    "/for/merchants",
+    "/security",
+    "/for/ai-agents"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,109 @@
+{
+  "search": "procesador de pagos para cbd",
+  "seo": {
+    "title": "Procesador de pagos para CBD: una alternativa | Stabledrop",
+    "description": "Las tiendas de CBD ya pueden aceptar tarjetas, con condiciones. Suma pagos con stablecoins como segundo canal, sin solicitud ni reserva, por un 1% por pedido.",
+    "keywords": "procesador de pagos para cbd, cuenta de comercio para cbd, pasarela de pagos para cbd, procesamiento de pagos para cáñamo"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "CBD",
+      "href": "/for/merchants/high-risk-payments/cbd"
+    }
+  ],
+  "eyebrow": "Pagos de alto riesgo",
+  "heading": "Una alternativa a un procesador de pagos para CBD que funciona junto a tu cuenta de tarjetas",
+  "lead": "Cobrar por CBD es más fácil que antes: varios procesadores ya lo aceptan, con condiciones. Por eso una tienda de CBD rara vez necesita un reemplazo para las tarjetas. Lo que necesita es un segundo canal que no dependa de la aprobación de un solo procesador. Stabledrop es eso: pagos con stablecoins sin solicitud y sin reserva, por un 1% por pedido.",
+  "sections": [
+    {
+      "id": "the-conditions",
+      "heading": "Las condiciones que trae el procesamiento de tarjetas para CBD",
+      "body": "Un procesador que acepta CBD suele pedir bastante antes y después de la aprobación: informes de laboratorio de cada producto, prueba del origen del cáñamo, una revisión de cada afirmación del sitio y límites sobre lo que se puede vender. Los tópicos y los aceites pueden estar permitidos mientras que los comestibles o cualquier cosa que se fume no.\n\nLa aprobación también es condicional. Un cambio en la línea de productos, una nueva afirmación de marketing o un cambio en la política del propio procesador pueden reabrir la revisión. Las tiendas que han pasado por una saben cuánto tiempo pueden quedar detenidos los cobros."
+    },
+    {
+      "id": "what-a-second-channel-does",
+      "heading": "Lo que un segundo canal hace por una tienda de CBD",
+      "body": "- **Mantiene los pedidos durante una revisión.** Los clientes que ven un botón de pago que funciona siguen comprando.\n- **Cubre los productos que tu procesador excluye.** Si tu cuenta de tarjetas no permite una parte de tu catálogo, esa parte necesita otra forma de cobrarse, siempre que sea legal venderla.\n- **Atiende a clientes en el extranjero.** Las normas sobre el CBD varían según el país, y también la aceptación de tarjetas. Revisa primero la ley en el destino.\n- **No cuesta nada tenerlo listo.** No hay cuota mensual, así que la opción puede quedarse en el checkout sin usarse hasta que haga falta."
+    },
+    {
+      "id": "the-saving",
+      "heading": "Lo que ahorra cuando los clientes lo usan",
+      "body": "El procesamiento de tarjetas para CBD suele costar más que el del comercio minorista común. Frente a eso, un 1% fijo es un ahorro en cada pedido que se paga de esta forma.",
+      "table": {
+        "head": [
+          "Pedido",
+          "Comisión de Stabledrop",
+          "Recibes"
+        ],
+        "rows": [
+          [
+            "Tintura de $40",
+            "$0.40",
+            "$39.60"
+          ],
+          [
+            "Paquete de $95",
+            "$0.95",
+            "$94.05"
+          ],
+          [
+            "Caja al por mayor de $600",
+            "$6.00",
+            "$594.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "your-compliance",
+      "heading": "Tu trabajo de cumplimiento no cambia",
+      "body": "Las pruebas de laboratorio, el etiquetado exacto, los límites de contenido de THC y el cuidado con las afirmaciones de salud siguen siendo tu responsabilidad, sea cual sea la forma en que pague el cliente. También lo es comprobar que el CBD sea legal en el lugar al que va cada paquete.\n\nNuestros [términos](/terms-of-service) prohíben los productos que son ilegales donde se encuentra cualquiera de las partes, y esta página no es asesoría legal. Una tienda ya aprobada por un procesador que acepta CBD ha hecho la mayor parte de este trabajo y puede sumar pagos con stablecoins en una tarde."
+    }
+  ],
+  "faq": [
+    {
+      "id": "should-i-drop-my-cbd-processor",
+      "q": "¿Debería dejar mi procesador de tarjetas para CBD?",
+      "a": "No. La mayoría de los clientes de CBD paga con tarjeta. Suma esto como segunda opción y como respaldo."
+    },
+    {
+      "id": "do-i-need-to-send-lab-reports",
+      "q": "¿Tengo que enviarles informes de laboratorio?",
+      "a": "No. No evaluamos el riesgo de los comercios. Consérvalos de todos modos: tus clientes y tus reguladores los esperan."
+    },
+    {
+      "id": "how-do-i-add-it",
+      "q": "¿Cómo lo agrego?",
+      "a": "Con un [plugin](/plugins) en Shopify o WordPress, o con un script y un botón en cualquier otro sitio."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Ver los plugins",
+      "href": "/plugins"
+    },
+    {
+      "label": "Todos los rubros de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/high-risk-payments/vape",
+    "/for/merchants/high-risk-payments/kratom",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,84 @@
+{
+  "search": "procesador de pagos para vapeo",
+  "seo": {
+    "title": "Alternativa a un procesador de pagos para vapeo | Stabledrop",
+    "description": "Las tiendas de vapeo en línea afrontan reglas de edad, límites de envío y pocos procesadores. Suma pagos con stablecoins sin solicitud ni reserva, por 1% por pedido.",
+    "keywords": "procesador de pagos para vapeo, cuenta de comercio para vapeo, pasarela de pagos para líquidos de vapeo, pagos en línea para tiendas de vapeo"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "Vapeo",
+      "href": "/for/merchants/high-risk-payments/vape"
+    }
+  ],
+  "eyebrow": "Pagos de alto riesgo",
+  "heading": "Una alternativa a un procesador de pagos para tiendas de vapeo en línea",
+  "lead": "Una tienda de vapeo en línea paga más por aceptar tarjetas que casi cualquier otro minorista, cuando logra aceptarlas. Los productos con restricción de edad, los límites de envío y una regulación cada vez más estricta vuelven cautelosos a los procesadores. Stabledrop agrega una segunda forma de cobrar: stablecoins, sin solicitud, sin reserva y con una comisión de 1%. No reemplaza tus verificaciones de edad, y no reemplaza a las tarjetas para la mayoría de los clientes.",
+  "sections": [
+    {
+      "id": "why-vape-is-expensive",
+      "heading": "Por qué cobrar le cuesta tanto a una tienda de vapeo",
+      "body": "Los productos de vapeo tienen restricción de edad en casi todas partes y se regulan con más rigor cada año. Un procesador que atiende a una tienda de vapeo asume el riesgo de que la tienda le venda a un menor o envíe adonde no debería, así que pocos lo hacen, y los que lo hacen cobran por ello.\n\nLos costos llegan de varias formas: una tarifa muy por encima de la del comercio minorista común, una reserva retenida contra futuras disputas, la exigencia de usar un servicio de verificación de edad en particular, y contratos con cargos por terminación anticipada. Una tienda que crece rápido también puede superar un tope de volumen y ver sus cobros en pausa."
+    },
+    {
+      "id": "where-stablecoins-fit",
+      "heading": "Dónde encaja una opción con stablecoins",
+      "body": "Sé realista sobre la parte de las ventas que esto va a representar. La mayoría de los clientes de vapeo espera pagar con tarjeta. Una opción con stablecoins se gana su lugar en tres situaciones.\n\n- **Como respaldo.** Si tu procesador pone en pausa los cobros o cierra la cuenta, los pedidos siguen entrando mientras lo resuelves.\n- **Para pedidos mayoristas y por volumen.** Una tienda que le paga $3,000 a un distribuidor ahorra dinero de verdad al 1%, y el distribuidor ve los fondos comprometidos antes de enviar.\n- **Para clientes internacionales** a quienes les rechazan la tarjeta.\n\nEl ahorro es fácil de calcular. Sobre $3,000 al 1% la comisión es de $30, sin nada retenido."
+    },
+    {
+      "id": "age-checks-are-still-yours",
+      "heading": "Las verificaciones de edad y las reglas de envío siguen siendo tuyas",
+      "body": "Stabledrop no verifica la edad de un cliente y no sabe qué hay en el paquete. Todo lo que tu tienda hace hoy para mantenerse dentro de la ley tiene que continuar sin cambios.\n\n- Haz tu verificación de edad antes de que el cliente llegue al pago.\n- Usa un servicio de entrega que verifique la edad en la puerta donde la ley lo exija.\n- Bloquea la entrega a los lugares donde el producto, el sabor o la concentración de nicotina no estén permitidos.\n\nNuestros [términos](/terms-of-service) prohíben los bienes que sean ilegales donde se encuentre cualquiera de las partes. Esta página no es asesoría legal."
+    },
+    {
+      "id": "adding-it-to-your-shop",
+      "heading": "Cómo agregarlo a tu tienda",
+      "body": "En Shopify o WordPress, usa un [plugin](/plugins). En cualquier otro sitio es un script y un botón; [Checkout con USDC](/for/merchants/usdc-checkout) lo explica paso a paso.\n\nFija la fecha de cobro unos días después de tu tiempo de entrega habitual. Los clientes pueden disputar un paquete que no llegó antes de esa fecha, y después de ella la venta es definitiva."
+    }
+  ],
+  "faq": [
+    {
+      "id": "does-stabledrop-verify-age",
+      "q": "¿Stabledrop verifica la edad?",
+      "a": "No. La verificación de edad es responsabilidad de la tienda y debe hacerse antes del pago."
+    },
+    {
+      "id": "will-vape-customers-use-it",
+      "q": "¿Los clientes de vapeo pagarán en stablecoins?",
+      "a": "Algunos sí, la mayoría no. Trátalo como una opción adicional y un respaldo, y como el camino barato para los pedidos mayoristas."
+    },
+    {
+      "id": "is-there-a-contract",
+      "q": "¿Hay un contrato o un cargo por terminación?",
+      "a": "Sin contrato, sin cuota mensual y sin nada que pagar si dejas de usarlo."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Ver los plugins",
+      "href": "/plugins"
+    },
+    {
+      "label": "Todos los rubros de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/high-risk-payments/cbd",
+    "/for/merchants/usdc-checkout"
+  ],
+  "updated": "2026-12-14"
+}

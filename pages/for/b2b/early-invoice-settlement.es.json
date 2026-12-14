@@ -1,0 +1,120 @@
+{
+  "search": "descuento por pronto pago",
+  "seo": {
+    "title": "Descuento por pronto pago o venta de pago financiado | Stabledrop",
+    "description": "Un descuento por pronto pago te da efectivo antes si el cliente acepta. Un pago financiado se puede vender por efectivo hoy, sin préstamo. Cómo se comparan.",
+    "keywords": "descuento por pronto pago, cobrar facturas antes, alternativa al factoraje de facturas, cobro anticipado de facturas"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para empresas",
+      "href": "/for/b2b"
+    },
+    {
+      "label": "Cobro anticipado de facturas",
+      "href": "/for/b2b/early-invoice-settlement"
+    }
+  ],
+  "eyebrow": "Para empresas",
+  "heading": "Descuentos por pronto pago, y otra forma de cobrar antes",
+  "lead": "Un descuento por pronto pago, como un 2% menos por pagar dentro de diez días, es la forma tradicional de convertir antes en efectivo una factura a 30 o 60 días. Funciona solo si el cliente decide aprovecharlo. Stabledrop ofrece un camino distinto. Cuando un cliente paga por adelantado en un pago protegido, con una fecha de cobro al final del plazo habitual, tienes algo que se puede vender: los financiadores pueden ofrecerte efectivo hoy a cambio del derecho a ese cobro. No estás pidiendo prestado, y al cliente no se le pide que pague antes.",
+  "sections": [
+    {
+      "id": "how-a-discount-works",
+      "heading": "Cómo funciona un descuento por pronto pago",
+      "body": "Las condiciones escritas como \"2/10 neto 30\" significan que el cliente puede descontar un 2% si paga dentro de diez días; de lo contrario, el monto completo vence a los treinta. Para el vendedor, ceder un 2% para cobrar veinte días antes es dinero caro cuando se calcula como tasa anual, pero puede valer la pena para una empresa con poco efectivo.\n\nEl punto débil es que la decisión es del cliente. Los clientes grandes con sus propios planes de tesorería a menudo ignoran el descuento, o lo toman y pagan tarde de todos modos."
+    },
+    {
+      "id": "the-three-routes",
+      "heading": "Tres formas de cobrar antes, comparadas",
+      "body": "Cada una le lleva efectivo al vendedor antes de que venza la factura. Se diferencian en quién decide y quién asume el riesgo.",
+      "table": {
+        "head": [
+          "",
+          "Descuento por pronto pago",
+          "Factoraje de facturas",
+          "Vender un pago financiado"
+        ],
+        "rows": [
+          [
+            "Quién decide",
+            "El cliente",
+            "La empresa de factoraje",
+            "Tú, al aceptar una oferta"
+          ],
+          [
+            "¿El dinero del cliente ya está comprometido?",
+            "No",
+            "No",
+            "Sí: está en el contrato"
+          ],
+          [
+            "¿Es un préstamo?",
+            "No",
+            "A menudo se trata como tal, con recurso contra ti",
+            "No"
+          ],
+          [
+            "Depende de tu historial de crédito",
+            "No",
+            "Sí, y del de tu cliente",
+            "No"
+          ],
+          [
+            "Costo",
+            "El descuento que ofreces",
+            "Una comisión e intereses",
+            "El descuento que ofrece un financiador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-selling-a-payment-works",
+      "heading": "Cómo funciona vender un pago financiado",
+      "body": "Tu cliente acepta pagar en tus condiciones normales, digamos sesenta días, pero financia el pago el primer día. El dinero está en un contrato, con una fecha de cobro en el día sesenta. Nada más cambió para el cliente: conserva sus sesenta días para abrir una disputa.\n\nAhora tienes un pago que ya está financiado. En el marketplace de liquidez, los financiadores pueden ofrecer comprar el derecho a su cobro con un descuento, y si aceptas una oferta recibes efectivo ahora. [La página de cobro anticipado](/early-payment-offer) te permite simular el descuento y lo que un efectivo más rápido hace con tu capital de trabajo."
+    },
+    {
+      "id": "what-to-weigh",
+      "heading": "Qué considerar",
+      "body": "- **Tu cliente tiene que financiar por adelantado.** Es pedir bastante. Resulta más fácil donde de todos modos habría pagado un anticipo, o donde ofreces a cambio una pequeña reducción de precio.\n- **Una oferta no está garantizada.** Que un financiador oferte, y con qué descuento, depende del pago.\n- **Las disputas siguen aplicando.** El cliente puede abrir una disputa antes de la fecha de cobro, y ese riesgo es parte de lo que un financiador valora en el precio.\n- **Es en stablecoins.** Tanto el pago como el efectivo que recibes."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-an-early-payment-discount",
+      "q": "¿Qué es un descuento por pronto pago?",
+      "a": "Una reducción en una factura que se ofrece a un cliente por pagar antes de la fecha de vencimiento, escrita comúnmente como condiciones del tipo 2/10 neto 30."
+    },
+    {
+      "id": "is-selling-a-payment-factoring",
+      "q": "¿Vender un pago financiado es lo mismo que el factoraje?",
+      "a": "No. El factoraje adelanta dinero contra una factura que el cliente todavía no pagó. Aquí el dinero del cliente ya está en el contrato, así que no hay riesgo de crédito del cliente que valorar."
+    },
+    {
+      "id": "do-i-have-to-sell",
+      "q": "¿Tengo que vender el pago?",
+      "a": "No. Si no aceptas ninguna oferta, simplemente cobras el total en la fecha de cobro."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Simular un cobro anticipado",
+      "href": "/early-payment-offer"
+    },
+    {
+      "label": "Para empresas",
+      "href": "/for/b2b"
+    }
+  ],
+  "related": [
+    "/for/b2b",
+    "/for/b2b/supplier-payments",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

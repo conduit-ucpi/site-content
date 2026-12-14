@@ -1,0 +1,130 @@
+{
+  "search": "pagos con stablecoins",
+  "seo": {
+    "title": "Pagos con stablecoins explicados: cómo funcionan | Stabledrop",
+    "description": "Qué es un pago con stablecoins, cómo va de quien paga a quien cobra, cuánto cuesta y lo único que le falta frente a una tarjeta: una forma de revertirlo.",
+    "keywords": "pagos con stablecoins, cómo funcionan los pagos con stablecoins, qué es un pago con stablecoins, cómo aceptar pagos con stablecoins, cómo pagar con stablecoins"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Pagos con stablecoins",
+      "href": "/guides/stablecoin-payments"
+    }
+  ],
+  "eyebrow": "Guía",
+  "heading": "Pagos con stablecoins explicados: qué son y cómo funcionan",
+  "lead": "Un pago con stablecoins es una transferencia de una moneda digital diseñada para mantener un valor fijo, normalmente un dólar estadounidense, que se envía directamente de la billetera de quien paga a la de quien cobra a través de una red blockchain. Se liquida en segundos, a cualquier hora, entre dos países cualesquiera, por una comisión de red que a menudo es una fracción de centavo. Lo que no tiene es un banco en el medio, y eso es a la vez su ventaja y la razón por la que no se puede revertir.",
+  "sections": [
+    {
+      "id": "what-a-stablecoin-is",
+      "heading": "Qué es una stablecoin",
+      "body": "Una stablecoin es un token en una blockchain cuyo emisor busca que mantenga el valor de una cantidad fija de dinero corriente. Las dos más usadas, USDC y USDT, están pensadas para valer un dólar estadounidense cada una y están respaldadas por reservas que tienen sus emisores.\n\nA diferencia de Bitcoin, una stablecoin no es algo que la gente guarde esperando que suba el precio. Es una forma de tener y mover dólares sin que una cuenta bancaria haga el movimiento."
+    },
+    {
+      "id": "how-a-payment-moves",
+      "heading": "Cómo se mueve un pago",
+      "body": "1. **Quien paga tiene una billetera** con la stablecoin. Una billetera es un par de claves: una dirección a la que otros pueden pagar y una clave privada que solo tiene su dueño.\n2. **Quien paga firma una transferencia** a la dirección de quien cobra, por un monto.\n3. **La red la confirma,** normalmente en segundos, y registra que las monedas ahora pertenecen a la dirección de quien cobra.\n4. **Quien cobra tiene el dinero.** No hay período de compensación.\n\nCada paso es visible en el registro público, así que cualquiera de las partes puede comprobar que un pago se hizo y cuándo."
+    },
+    {
+      "id": "compared-with-cards-and-wires",
+      "heading": "Comparación con tarjetas y transferencias bancarias",
+      "body": "Las diferencias vienen de eliminar a los intermediarios.",
+      "table": {
+        "head": [
+          "",
+          "Tarjeta",
+          "Transferencia bancaria internacional",
+          "Stablecoin"
+        ],
+        "rows": [
+          [
+            "Tiempo en llegar",
+            "Días hasta el comercio",
+            "De uno a cinco días",
+            "Segundos"
+          ],
+          [
+            "Costo",
+            "Un porcentaje más un cargo fijo",
+            "Comisiones en ambos extremos, más la conversión",
+            "Una pequeña comisión de red"
+          ],
+          [
+            "Funciona los fines de semana",
+            "Sí",
+            "No",
+            "Sí"
+          ],
+          [
+            "Se puede revertir",
+            "Sí, por contracargo",
+            "Rara vez",
+            "No"
+          ],
+          [
+            "Quién puede bloquearlo",
+            "El procesador o el banco",
+            "Cualquiera de los dos bancos",
+            "En general, nadie en el medio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paying-and-accepting",
+      "heading": "Pagar con stablecoins y aceptarlas",
+      "body": "Para **pagar**, necesitas una billetera con la moneda correcta en la red correcta, y la dirección de quien cobra o un enlace de pago. Conseguir la moneda significa comprarla en un exchange o en un servicio de compra con dinero corriente. [Cómo enviar USDC](/guides/how-to-send-usdc) explica los pasos y los errores que hay que evitar.\n\nPara **aceptar**, necesitas una dirección de billetera para compartir, o un checkout que lo haga por ti. Un negocio también querrá una forma de convertir stablecoins en dinero bancario, y un registro para su contabilidad. [Para comercios](/for/merchants) explica las opciones."
+    },
+    {
+      "id": "the-missing-piece",
+      "heading": "La pieza que falta: una forma de reclamar",
+      "body": "Todo lo que hace rápido un pago con stablecoins también lo hace definitivo. Sin un banco entre las dos partes, nadie puede hacer volver un pago. Eso está bien entre personas que confían entre sí y es un problema real entre personas que no.\n\nLa solución es cambiar a dónde va el pago. Si las monedas se envían a un contrato que le paga a quien cobra en una fecha acordada, quien paga tiene hasta esa fecha para objetar. Eso es un pago protegido, y [protección al comprador](/how-it-works/buyer-protection) explica cómo funciona."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-are-stablecoin-payments",
+      "q": "¿Qué son los pagos con stablecoins?",
+      "a": "Pagos hechos con una moneda digital que mantiene un valor fijo, como un dólar estadounidense, enviados directamente entre billeteras a través de una blockchain."
+    },
+    {
+      "id": "are-stablecoin-payments-safe",
+      "q": "¿Son seguros los pagos con stablecoins?",
+      "a": "La transferencia en sí es confiable. Los riesgos son humanos: enviar a la dirección o a la red equivocada, o pagarle a alguien que después no entrega."
+    },
+    {
+      "id": "do-i-need-a-bank-account",
+      "q": "¿Necesito una cuenta bancaria para usar stablecoins?",
+      "a": "No para tenerlas ni para enviarlas. Necesitas una, o un exchange, para pasar entre stablecoins y dinero corriente."
+    },
+    {
+      "id": "which-stablecoin-should-i-use",
+      "q": "¿Qué stablecoin debo usar?",
+      "a": "Normalmente la que la otra parte ya tenga. Consulta [USDC frente a USDT](/guides/usdc-vs-usdt)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo funciona la protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    },
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    }
+  ],
+  "related": [
+    "/guides/how-to-send-usdc",
+    "/guides/can-stablecoin-payments-be-reversed",
+    "/guides/usdc-vs-usdt"
+  ],
+  "updated": "2026-12-14"
+}

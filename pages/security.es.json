@@ -1,0 +1,126 @@
+{
+  "search": "es seguro el escrow cripto",
+  "seo": {
+    "title": "¿Es seguro el escrow cripto? Cómo Stabledrop protege un pago",
+    "description": "Un servicio de escrow cripto es tan seguro como quien tiene el dinero. Con Stabledrop lo tiene un contrato público que solo puede pagar al comprador o al vendedor.",
+    "keywords": "es seguro el escrow cripto, estafa de escrow cripto, pago cripto seguro, pago sin custodia, seguridad de pagos con contrato inteligente"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Seguridad",
+      "href": "/security"
+    }
+  ],
+  "eyebrow": "Seguridad",
+  "heading": "¿Es seguro el escrow cripto? Depende de quién tiene el dinero",
+  "lead": "Un servicio de escrow cripto es tan seguro como la persona o la empresa que tiene los fondos, y muchas estafas funcionan haciéndose pasar por uno. Stabledrop está construido para que no los tenga nadie. Tu pago queda en un contrato público en Base que puede pagarle al comprador o al vendedor y a nadie más, ni siquiera a nosotros. Esta página explica de qué te protege eso, de qué no, y cómo revisar un enlace de pago antes de pagar.",
+  "sections": [
+    {
+      "id": "who-holds-the-money",
+      "heading": "Quién tiene el dinero",
+      "body": "Con un servicio de escrow tradicional, una empresa recibe tu dinero y promete pasarlo a quien corresponde. Estás confiando en su honestidad, su solvencia y su seguridad. Un sitio de escrow falso, o un \"intermediario de confianza\" en un grupo de chat, explota exactamente esa confianza: una vez enviado el dinero, desaparece.\n\nUn pago protegido de Stabledrop funciona de otra manera. Los fondos del comprador van directo de la billetera del comprador a un contrato creado para ese único pago. El código del contrato está publicado y verificado en la blockchain. Tiene dos destinos posibles, el comprador y el vendedor, y ninguna forma de enviar fondos a otra parte. Stabledrop nunca tiene la custodia, así que no hay nada que podamos perder, congelar o llevarnos."
+    },
+    {
+      "id": "what-can-happen",
+      "heading": "Qué le puede pasar a un pago",
+      "body": "Solo cuatro cosas, y el contrato las hace cumplir.",
+      "table": {
+        "head": [
+          "Evento",
+          "Qué pasa con los fondos"
+        ],
+        "rows": [
+          [
+            "Llega la fecha de cobro sin ninguna disputa",
+            "Se liberan al vendedor automáticamente."
+          ],
+          [
+            "El comprador abre una disputa antes de la fecha de cobro",
+            "Quedan congelados donde están. Una disputa nunca mueve dinero."
+          ],
+          [
+            "El comprador y el vendedor ingresan el mismo reparto",
+            "Se pagan según ese reparto de inmediato."
+          ],
+          [
+            "Los dos no logran ponerse de acuerdo",
+            "Siguen congelados hasta que dos cualesquiera entre el comprador, el vendedor y el Tercer Votante ingresen el mismo reparto."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disputes",
+      "heading": "Quién decide una disputa",
+      "body": "Ninguna persona sola. El contrato mueve los fondos en disputa cuando dos de tres partes están de acuerdo: el comprador, el vendedor y un Tercer Votante. El comprador y el vendedor pueden resolverla entre ellos sin nadie más. Si no pueden, el voto del Tercer Votante cuenta solo cuando coincide con el de uno de ellos.\n\nStabledrop proporciona un Tercer Votante predeterminado que sigue [reglas publicadas](/dispute-policy), y las partes pueden nombrar a uno distinto. Sea cual sea el resultado, los fondos solo pueden ir al comprador o al vendedor."
+    },
+    {
+      "id": "check-a-payment-link",
+      "heading": "Cómo comprobar que un enlace de pago es auténtico",
+      "body": "Si alguien te envía un enlace para pagar, revisa esto antes de poner los fondos.\n\n1. **La dirección.** Una página de Stabledrop está en `stabledrop.me`. Un sitio asociado puede mostrar nuestro checkout dentro de su propia página; si tienes dudas, abre el enlace en su propia pestaña y mira la barra de direcciones.\n2. **Las condiciones.** La página muestra el monto, a quién se le paga y la fecha de cobro antes de que pagues. Léelos. La fecha de cobro es el tiempo que tienes para abrir una disputa.\n3. **Lo que te pide.** Pagar nunca requiere la frase de recuperación ni la clave privada de tu billetera. Quien te pida cualquiera de las dos te está robando.\n4. **El contrato.** Todos los pagos usan el mismo código publicado. [Las preguntas frecuentes](/faq#how-can-i-verify-for) muestran la dirección del contrato y cómo revisarlo tú mismo.\n\nSi algo se ve mal, no pagues, y escribe a [info@stabledrop.me](mailto:info@stabledrop.me)."
+    },
+    {
+      "id": "what-we-cannot-do",
+      "heading": "Lo que no podemos hacer, por diseño",
+      "body": "- **Tomar los fondos.** El contrato no tiene ningún camino que le pague a Stabledrop el saldo de un pago.\n- **Congelar tu cuenta.** No hay ninguna cuenta que tenga dinero. Cada pago es su propio contrato.\n- **Filtrar datos de tarjetas.** No hay ninguno. Un pago con stablecoins lo envía el comprador y se firma en su propio dispositivo.\n- **Detener pagos en curso.** Si nuestro sitio web desapareciera, cada pago con fondos se liberaría igual en su fecha de cobro.\n\nEl código es abierto y está en [github.com/conduit-ucpi](https://github.com/conduit-ucpi), así que nada de esto hay que creerlo por confianza."
+    },
+    {
+      "id": "what-it-does-not-protect",
+      "heading": "De qué no te protege",
+      "body": "Ser claros sobre los límites es parte de estar seguro.\n\n- **Pagar después de que pasó la fecha de cobro.** Una vez que el vendedor cobra, el pago es definitivo, como cualquier transferencia de stablecoins.\n- **Un pago configurado sin período de espera.** Eso está permitido, y significa que no hay forma de reclamar.\n- **Perder el acceso a tu propio inicio de sesión.** Tu billetera es tuya. Mantén segura la cuenta de correo o de Google con la que inicias sesión.\n- **Uso ilegal o sancionado.** Verificamos las billeteras y las direcciones de correo que participan en un pago contra listas de sanciones, como describen los [términos del servicio](/terms-of-service)."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-crypto-escrow-safe",
+      "q": "¿Es seguro el escrow cripto?",
+      "a": "Depende de quién tiene los fondos. Un servicio que toma la custodia puede quebrar o ser directamente una estafa. Un acuerdo en el que un contrato público tiene los fondos, y solo puede pagarle al comprador o al vendedor, elimina ese riesgo. Stabledrop es del segundo tipo."
+    },
+    {
+      "id": "can-stabledrop-take-my-money",
+      "q": "¿Stabledrop puede quedarse con mi dinero?",
+      "a": "No. El contrato de pago puede pagarle al comprador o al vendedor y a nadie más. Puedes leer el código verificado tú mismo, o pedirle a un desarrollador o a un asistente de IA que lo revise."
+    },
+    {
+      "id": "what-if-the-seller-disappears",
+      "q": "¿Qué pasa si el vendedor toma el pago y desaparece?",
+      "a": "El vendedor no puede tomarlo antes de la fecha de cobro. Si los bienes no llegan, abre una disputa antes de esa fecha y los fondos quedan congelados."
+    },
+    {
+      "id": "what-if-stabledrop-shuts-down",
+      "q": "¿Qué pasa si Stabledrop cierra?",
+      "a": "Los pagos que ya tienen fondos siguen adelante. Los contratos funcionan en la blockchain, no en nuestros servidores, así que los fondos se liberan igual en la fecha de cobro."
+    },
+    {
+      "id": "has-the-code-been-audited",
+      "q": "¿Se ha revisado el código del contrato?",
+      "a": "El código está publicado, verificado en la blockchain y es de código abierto, y lo analizamos con una herramienta independiente. [Las preguntas frecuentes](/faq#how-can-i-verify-for) explican cómo ejecutar el mismo análisis tú mismo."
+    },
+    {
+      "id": "do-you-hold-my-keys",
+      "q": "¿Ustedes tienen las claves de mi billetera?",
+      "a": "No. Una billetera creada cuando inicias sesión te pertenece, y puedes exportar su clave en cualquier momento. También puedes conectar una billetera que ya tengas."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Ver un pago protegido paso a paso",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Leer las reglas de disputas",
+      "href": "/dispute-policy"
+    }
+  ],
+  "related": [
+    "/how-it-works/buyer-protection",
+    "/compare/crypto-escrow",
+    "/pricing",
+    "/for/ai-agents"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,379 @@
+{
+  "groups": [
+    {
+      "label": "Productos",
+      "columns": [
+        {
+          "heading": "Paga y cobra",
+          "items": [
+            {
+              "label": "Solicitar pago",
+              "href": "/create",
+              "description": "Pide que te paguen, con protección hasta la fecha de cobro"
+            },
+            {
+              "label": "Hacer un pago",
+              "href": "/pay",
+              "description": "Paga a alguien por correo, con derecho a disputar"
+            },
+            {
+              "label": "Vender un artículo",
+              "href": "/sell",
+              "description": "Un enlace que el comprador paga, con protección para ambos"
+            },
+            {
+              "label": "Proyectos",
+              "href": "/projects",
+              "description": "Pagos protegidos por hitos para trabajos entre varias partes"
+            }
+          ]
+        },
+        {
+          "heading": "Vende en tu sitio",
+          "href": "/plugins",
+          "items": [
+            {
+              "label": "Botón de pago",
+              "href": "/integrate"
+            },
+            {
+              "label": "Plugin de WordPress",
+              "href": "https://wordpress.org/plugins/usdc-payments-with-buyer-protection/",
+              "external": true
+            },
+            {
+              "label": "Shopify",
+              "href": "/shopify/install-button"
+            },
+            {
+              "label": "Marca blanca",
+              "href": "/white-label"
+            }
+          ]
+        },
+        {
+          "heading": "Para apps y agentes",
+          "items": [
+            {
+              "label": "API de pagos",
+              "href": "/for/developers/payments-api"
+            },
+            {
+              "label": "Pagos por MCP",
+              "href": "/for/ai-agents/mcp-payments"
+            }
+          ]
+        },
+        {
+          "heading": "Liquidez",
+          "items": [
+            {
+              "label": "Mercado de liquidez",
+              "href": "/liquidity",
+              "description": "Compra pagos retenidos antes de tiempo, con descuento"
+            },
+            {
+              "label": "Cobro anticipado",
+              "href": "/early-payment-offer",
+              "description": "Vende una factura protegida y cobra hoy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Soluciones",
+      "columns": [
+        {
+          "heading": "Para comercios",
+          "href": "/for/merchants",
+          "items": [
+            {
+              "label": "Checkout con stablecoins",
+              "href": "/for/merchants/stablecoin-checkout"
+            },
+            {
+              "label": "Checkout con USDC",
+              "href": "/for/merchants/usdc-checkout"
+            },
+            {
+              "label": "Sin contracargos",
+              "href": "/for/merchants/stop-chargebacks"
+            },
+            {
+              "label": "Sin cuentas congeladas",
+              "href": "/for/merchants/no-account-freezes"
+            },
+            {
+              "label": "Pagos de alto riesgo",
+              "href": "/for/merchants/high-risk-payments"
+            }
+          ]
+        },
+        {
+          "heading": "Para freelancers",
+          "href": "/for/freelancers",
+          "items": [
+            {
+              "label": "Pagos por hitos",
+              "href": "/for/freelancers/milestone-payments"
+            },
+            {
+              "label": "Cobros internacionales",
+              "href": "/for/freelancers/international-payouts"
+            },
+            {
+              "label": "Factura en cripto",
+              "href": "/for/freelancers/crypto-invoice"
+            }
+          ]
+        },
+        {
+          "heading": "Para tratos privados",
+          "href": "/for/p2p",
+          "items": [
+            {
+              "label": "Tratos OTC y por Telegram",
+              "href": "/for/p2p/otc-and-telegram-deals"
+            },
+            {
+              "label": "Cuentas de juegos",
+              "href": "/for/p2p/game-accounts"
+            },
+            {
+              "label": "Cuentas de redes sociales",
+              "href": "/for/p2p/social-media-accounts"
+            },
+            {
+              "label": "Dominios y sitios web",
+              "href": "/for/p2p/domains-and-websites"
+            }
+          ]
+        },
+        {
+          "heading": "Para empresas",
+          "href": "/for/b2b",
+          "items": [
+            {
+              "label": "Pagos a proveedores",
+              "href": "/for/b2b/supplier-payments"
+            },
+            {
+              "label": "Cobro anticipado de facturas",
+              "href": "/for/b2b/early-invoice-settlement"
+            }
+          ]
+        },
+        {
+          "heading": "Para agentes de IA",
+          "href": "/for/ai-agents",
+          "items": [
+            {
+              "label": "Pagos por MCP",
+              "href": "/for/ai-agents/mcp-payments"
+            },
+            {
+              "label": "Reembolsos en x402",
+              "href": "/for/ai-agents/x402-refunds"
+            },
+            {
+              "label": "x402 frente a AP2",
+              "href": "/for/ai-agents/x402-vs-ap2"
+            },
+            {
+              "label": "Protocolo AP2",
+              "href": "/for/ai-agents/ap2-protocol"
+            },
+            {
+              "label": "Disputas en pagos de agentes",
+              "href": "/for/ai-agents/agent-payment-disputes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desarrolladores",
+      "columns": [
+        {
+          "heading": "Para desarrolladores",
+          "href": "/for/developers",
+          "items": [
+            {
+              "label": "API de pagos",
+              "href": "/for/developers/payments-api"
+            },
+            {
+              "label": "Pagos para marketplaces",
+              "href": "/for/developers/marketplace-payments"
+            }
+          ]
+        },
+        {
+          "heading": "Integraciones",
+          "href": "/plugins",
+          "items": [
+            {
+              "label": "Cualquier sitio web (JavaScript)",
+              "href": "/integrate"
+            },
+            {
+              "label": "Plugin de WordPress",
+              "href": "https://wordpress.org/plugins/usdc-payments-with-buyer-protection/",
+              "external": true
+            },
+            {
+              "label": "Shopify",
+              "href": "/shopify/install-button"
+            }
+          ]
+        },
+        {
+          "heading": "Referencia",
+          "items": [
+            {
+              "label": "Referencia de la API",
+              "href": "{api}/api/ap2/settle/doc",
+              "external": true
+            },
+            {
+              "label": "Código abierto",
+              "href": "https://github.com/conduit-ucpi/contracts",
+              "external": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Recursos",
+      "columns": [
+        {
+          "heading": "Cómo funciona",
+          "href": "/how-it-works",
+          "items": [
+            {
+              "label": "Protección al comprador",
+              "href": "/how-it-works/buyer-protection"
+            },
+            {
+              "label": "Resolución de disputas",
+              "href": "/how-it-works/dispute-resolution"
+            },
+            {
+              "label": "Paga por correo, sin gas",
+              "href": "/how-it-works/pay-by-email-and-gasless"
+            },
+            {
+              "label": "Cómo funciona un pago",
+              "href": "/stabledrop-payment-flow.html",
+              "static": true
+            },
+            {
+              "label": "Cómo funciona el cobro anticipado",
+              "href": "/stabledrop-liquid-flow.html",
+              "static": true
+            }
+          ]
+        },
+        {
+          "heading": "Comparar",
+          "href": "/compare",
+          "items": [
+            {
+              "label": "Escrow.com",
+              "href": "/compare/escrow-com"
+            },
+            {
+              "label": "Escrow cripto",
+              "href": "/compare/crypto-escrow"
+            },
+            {
+              "label": "Escrow en USDC",
+              "href": "/compare/usdc-escrow"
+            },
+            {
+              "label": "Escrow en USDT",
+              "href": "/compare/usdt-escrow"
+            },
+            {
+              "label": "Stripe para alto riesgo",
+              "href": "/compare/stripe-for-high-risk"
+            },
+            {
+              "label": "Transferencias cripto directas",
+              "href": "/compare/direct-crypto-transfers"
+            }
+          ]
+        },
+        {
+          "heading": "Guías",
+          "href": "/guides",
+          "items": [
+            {
+              "label": "Pagos con stablecoins",
+              "href": "/guides/stablecoin-payments"
+            },
+            {
+              "label": "¿Se puede revertir un pago con stablecoins?",
+              "href": "/guides/can-stablecoin-payments-be-reversed"
+            },
+            {
+              "label": "¿Hay contracargos en cripto?",
+              "href": "/guides/can-you-chargeback-crypto"
+            },
+            {
+              "label": "USDC frente a USDT",
+              "href": "/guides/usdc-vs-usdt"
+            },
+            {
+              "label": "Cómo enviar USDC",
+              "href": "/guides/how-to-send-usdc"
+            },
+            {
+              "label": "Glosario",
+              "href": "/guides/glossary"
+            }
+          ]
+        },
+        {
+          "heading": "Ayuda",
+          "items": [
+            {
+              "label": "Preguntas frecuentes",
+              "href": "/faq"
+            },
+            {
+              "label": "Seguridad",
+              "href": "/security"
+            },
+            {
+              "label": "Política de disputas",
+              "href": "/dispute-policy"
+            },
+            {
+              "label": "Demos",
+              "href": "/demos"
+            },
+            {
+              "label": "Calculadora de ahorro",
+              "href": "/merchant-savings-calculator"
+            },
+            {
+              "label": "Comprar tokens",
+              "href": "/buy-token"
+            },
+            {
+              "label": "Qué falla en los pagos",
+              "href": "/whats-wrong-with-payments"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pricing": {
+    "label": "Precios",
+    "href": "/pricing"
+  }
+}

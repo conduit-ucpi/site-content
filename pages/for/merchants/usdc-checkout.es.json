@@ -1,0 +1,105 @@
+{
+  "search": "checkout con usdc",
+  "seo": {
+    "title": "Checkout con USDC: acepta USDC en tu sitio web | Stabledrop",
+    "description": "Cómo aceptar pagos con USDC en tu sitio web en unos diez minutos: inicia sesión, agrega un script y un botón, y cobra en la fecha de cobro. 1% por venta.",
+    "keywords": "checkout con usdc, aceptar pagos con usdc, cómo aceptar usdc, botón de pago usdc, integración de pagos usdc"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Checkout con USDC",
+      "href": "/for/merchants/usdc-checkout"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Checkout con USDC: cómo aceptar pagos con USDC en tu sitio web",
+  "lead": "Con Stabledrop puedes aceptar USDC en tu sitio web en unos diez minutos. Inicia sesión para obtener una billetera, agrega un script y un botón de pago a tu página, y elige una fecha de cobro. Los clientes pagan USDC a un contrato, y tú cobras automáticamente en esa fecha, menos una comisión del 1%. No hay nada que solicitar.",
+  "sections": [
+    {
+      "id": "before-you-start",
+      "heading": "Antes de empezar",
+      "body": "Necesitas dos cosas.\n\n- **Una dirección de correo.** Al iniciar sesión se crea una billetera que te pertenece. La dirección de esa billetera es donde se pagan tus ventas.\n- **Una página que puedas editar.** Sirve cualquier lugar donde puedas pegar un script y un botón. Si tu tienda funciona con Shopify o WordPress, usa un [plugin](/plugins) y pasa al paso 4."
+    },
+    {
+      "id": "the-steps",
+      "heading": "Los pasos",
+      "body": "1. **Inicia sesión y copia la dirección de tu billetera.** Usa tu correo o Google. Tu dirección está en [la página de la billetera](/wallet).\n2. **Agrega el script del checkout a tu página.** Una sola etiqueta de script, tomada de [la guía de integración](/integrate).\n3. **Configúralo.** Dale la dirección de tu billetera, elige USDC como token y define cuántos días después de la compra cae la fecha de cobro. El valor por defecto es siete.\n4. **Agrega un botón de pago.** Cada botón lleva un monto y una descripción de lo que se compra.\n5. **Haz una compra de prueba.** Un pago de $0.001 es gratis y pasa por el sistema real, así que ves exactamente lo que verá un cliente.\n6. **Gestiona el resultado.** El checkout le avisa a tu página cuando un pago se completa, falla o se cancela, para que puedas confirmar el pedido."
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Cuatro errores que debes evitar",
+      "body": "- **Una fecha de cobro demasiado cercana.** Si pasa antes de que llegue la mercancía, los clientes no tienen protección y dudarán en comprar.\n- **Saltarte la compra de prueba.** No cuesta nada y te muestra el texto que leerán tus clientes.\n- **Depender de una ventana emergente para los visitantes desde el celular.** Los navegadores de los teléfonos suelen bloquearlas. Ahí usa el checkout de página completa.\n- **No decir qué hace el botón.** Una línea al lado, como \"Paga con USDC. Tu dinero queda retenido hasta la entrega\", responde la pregunta que tiene la mayoría de quienes compran por primera vez."
+    },
+    {
+      "id": "popup-or-redirect",
+      "heading": "Ventana emergente o página completa",
+      "body": "El checkout puede abrirse en una ventana emergente sobre tu página o enviar al cliente a una página propia y traerlo de vuelta.\n\nUna ventana emergente mantiene al cliente en tu sitio y va bien en computadoras de escritorio. Una página completa es más confiable en teléfonos y donde se bloqueen las ventanas emergentes. Si la mayor parte de tu tráfico es móvil, elige la página completa."
+    },
+    {
+      "id": "getting-paid",
+      "heading": "Cobrar, y obtener dólares",
+      "body": "En la fecha de cobro el contrato le paga a tu billetera, sin que tengas que hacer nada. Si un cliente abre una disputa antes, los fondos quedan congelados hasta que acuerdes con él un reparto o lo resuelva un Tercer Votante.\n\nLo que llega es USDC. Puedes guardarlo, pagar con él a proveedores, o convertirlo a dinero bancario a través de un exchange. [Las preguntas frecuentes](/faq#how-do-i-turn-stablecoins) describen la ruta habitual y lo que cuesta.\n\nPara tu contabilidad, cada venta es un monto en dólares con un registro público de la hora, el monto y las direcciones. [Las preguntas frecuentes](/faq#how-do-i-handle-accounting) tienen más sobre contabilidad."
+    },
+    {
+      "id": "what-it-costs",
+      "heading": "Cuánto cuesta",
+      "body": "El 1% de cada venta, con un mínimo de $0.30. Sin comisión de alta ni mensual, sin comisión por contracargo, y las comisiones de red corren por nuestra cuenta. En un pedido de $60 recibes $59.40. [Precios](/pricing) tiene la comparación con el procesamiento de tarjetas."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-can-i-accept-usdc",
+      "q": "¿Cómo puedo aceptar USDC en mi sitio web?",
+      "a": "Agrega un checkout con USDC: un script y un botón de pago que llevan al cliente a iniciar sesión y confirmar el pago. Con Stabledrop eso toma unos diez minutos y no requiere ninguna solicitud."
+    },
+    {
+      "id": "do-i-need-a-crypto-wallet",
+      "q": "¿Necesito antes una billetera cripto?",
+      "a": "No. Al iniciar sesión se crea una que te pertenece, y puedes exportar su clave. También puedes usar una billetera que ya tengas."
+    },
+    {
+      "id": "can-i-take-usdt-too",
+      "q": "¿Puedo aceptar también USDT?",
+      "a": "Sí. El token es un ajuste del checkout, así que puedes ofrecer USDC, USDT o un botón para cada uno."
+    },
+    {
+      "id": "which-network",
+      "q": "¿En qué red está el USDC?",
+      "a": "En Base. El checkout se encarga de esto para los clientes que compran o pagan a través de él."
+    },
+    {
+      "id": "does-it-work-on-shopify",
+      "q": "¿Funciona con Shopify?",
+      "a": "Sí, mediante un plugin. Consulta los [plugins](/plugins)."
+    },
+    {
+      "id": "do-i-need-pci",
+      "q": "¿Necesito cumplir con PCI?",
+      "a": "No para estos pagos. No intervienen datos de tarjetas, así que no tienes datos de tarjetas que proteger."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Abre la guía de integración",
+      "href": "/plugins"
+    },
+    {
+      "label": "Prueba un checkout de demostración",
+      "href": "/demos"
+    }
+  ],
+  "related": [
+    "/for/merchants/stablecoin-checkout",
+    "/for/merchants",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

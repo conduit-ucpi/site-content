@@ -1,0 +1,74 @@
+{
+  "search": "qué es un contracargo",
+  "seo": {
+    "title": "¿Qué es un contracargo? Definición y costos | Glosario Stabledrop",
+    "description": "Un contracargo es un pago con tarjeta revertido por el banco del titular. Quién lo inicia, cuánto le cuesta a un comercio y por qué no existe con stablecoins.",
+    "keywords": "qué es un contracargo, significado de contracargo, definición de contracargo, comisión por contracargo"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Contracargo",
+      "href": "/guides/glossary/chargeback"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Contracargo",
+  "lead": "Un contracargo es la reversión de un pago con tarjeta por parte del banco del titular de la tarjeta. El titular disputa un cargo, el banco le quita el dinero al comercio, y el comercio tiene entonces un tiempo limitado para impugnarlo. Los contracargos existen para proteger a los titulares de tarjetas del fraude y de los comercios que no entregan.",
+  "sections": [
+    {
+      "id": "how-one-happens",
+      "heading": "Cómo ocurre",
+      "body": "El titular de la tarjeta contacta a su banco y da un motivo, como un cargo no autorizado o mercancía no recibida. El banco le abona al titular y le debita al comercio a través de la red de tarjetas. El comercio puede presentar pruebas. El banco del titular decide, y su decisión solo puede impugnarse mediante rondas adicionales que cuestan más."
+    },
+    {
+      "id": "what-it-costs",
+      "heading": "Cuánto le cuesta a un comercio",
+      "body": "El comercio pierde el monto de la venta, por lo general también la mercancía, y paga una comisión por cada contracargo, comúnmente de $15 a $25, gane o no. Con demasiados contracargos en relación con las ventas, el procesador del comercio sube sus tarifas, retiene una reserva o cierra la cuenta.\n\nUn contracargo iniciado por un cliente real que sí recibió la mercancía se llama fraude amistoso."
+    },
+    {
+      "id": "why-stablecoins-have-none",
+      "heading": "Por qué los pagos con stablecoins no los tienen",
+      "body": "Un contracargo necesita un banco que pueda quitarle el dinero al comercio. Un pago con stablecoins va directamente de una billetera a otra, sin un banco así, de modo que no hay nada que revertir. A los compradores los protege, en cambio, un [plazo de disputa](/guides/glossary/dispute-window) antes de que el vendedor cobre."
+    }
+  ],
+  "faq": [
+    {
+      "id": "chargeback-vs-refund",
+      "q": "¿Cuál es la diferencia entre un contracargo y un reembolso?",
+      "a": "Un reembolso lo da el comercio. Un contracargo lo impone el banco del titular de la tarjeta, y conlleva una comisión y una marca en contra del comercio."
+    },
+    {
+      "id": "how-long-can-a-chargeback-be-filed",
+      "q": "¿Cuánto tiempo después de una compra se puede iniciar un contracargo?",
+      "a": "Depende de la red de tarjetas y del motivo, pero comúnmente hasta varios meses."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Pagos sin contracargos",
+      "href": "/for/merchants/stop-chargebacks"
+    }
+  ],
+  "related": [
+    "/for/merchants/stop-chargebacks",
+    "/guides/can-you-chargeback-crypto",
+    "/guides/glossary/dispute-window"
+  ],
+  "updated": "2026-12-14"
+}

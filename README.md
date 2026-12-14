@@ -1,11 +1,17 @@
 # Stabledrop site content
 
-The words on the content pages of [stabledrop.me](https://stabledrop.me): pricing, security, the
-comparisons, the guides and the pages for each kind of customer.
+The words on [stabledrop.me](https://stabledrop.me): the homepage, the FAQ, the menu and footers
+on every page, and the content pages (pricing, security, the comparisons, the guides and the pages
+for each kind of customer).
 
-This repository holds **text only**. The layout, header, footer and everything a signed-in user
-does live in the app ([conduit-ucpi/webapp](https://github.com/conduit-ucpi/webapp)), which draws
-each file here with one shared template.
+This repository holds **text only**. The layout and everything a signed-in user does live in the
+app ([conduit-ucpi/webapp](https://github.com/conduit-ucpi/webapp)), which draws each file here
+with its own templates.
+
+| Folder | What is in it |
+|---|---|
+| `pages/` | The content pages. One file is one page. |
+| `site/` | The homepage, the FAQ, the menu and the footers. A fixed set of five files. |
 
 ## One file is one page
 
@@ -55,6 +61,45 @@ A link is one of:
 - a full web address starting `https://`
 - an email address: `mailto:info@stabledrop.me`
 
+## The site-wide files (`site/`)
+
+Eight files, each drawn by its own part of the app. Their names and fields are fixed: change the
+words, the links and the order of a list, but a new file or a new field needs a change to the app
+first. No field takes Markdown except an FAQ answer and the FAQ's closing `more.body`.
+
+| File | What it is |
+|---|---|
+| `site/home.json` | The homepage: its search-result title and description, the headline, the "Why it's different" cards, the pricing box and the "Who it's for" cards. |
+| `site/faq.en.json` | The `/faq` page in English: sections, each with questions (`q`) and answers (`a`). |
+| `site/faq.es.json` | The same page in Spanish. |
+| `site/menu.json` | The menu in the header of every page: groups, their columns and the links in each, plus the Pricing link. |
+| `site/footer.json` | The footer of the app's pages (`app`, in English and Spanish) and the homepage's (`landing`). |
+| `site/home.es.json` | The homepage in Spanish. |
+| `site/menu.es.json` | The menu in Spanish. |
+| `site/footer.landing.es.json` | The homepage's footer in Spanish: what `landing` is in `footer.json`. |
+
+Things to know before editing them:
+
+- **They are on every page**, including the ones a signed-in user pays on. A mistake in the menu
+  is a mistake everywhere.
+- **English and Spanish change together.** `faq.es.json` has the same sections and questions as
+  `faq.en.json`, with the same `id`s, in the same order and with the same links. `footer.json`
+  has the same entries under `app.en` and `app.es`. `menu.es.json`, `home.es.json` and
+  `footer.landing.es.json` are `menu.json`, `home.json` and the `landing` part of `footer.json`
+  in other words: the same links, in the same order, opening the same way. The check refuses a
+  Spanish file whose links differ from its English one. A visitor sees Spanish when their
+  browser asks for it. Spanish is Latin American, informal ("tú"),
+  "billetera" for wallet and "pago protegido" for a protected payment.
+- **An `id` is an address.** Other pages and other sites link to `/faq#that-id`. Do not change one.
+- **Blanks are filled in by the app.** `{year}`, `{company}` and `{chain}` in the app footer's
+  `copyright`, and `{brand}` in the homepage footer's `line`, must stay as written.
+- **Menu links.** A link in the menu carries the name of the page it leads to: the last step of
+  that page's breadcrumb. `"external": true` opens a new tab. `"static": true` is for a page
+  that is a plain `.html` file. A link may start with `{api}` to lead to the API's own address;
+  nothing else may.
+- **A box picks these up at its next release.** stabledrop.me shows a change within minutes. The
+  test site and the API's own host carry the files as they were when that server was last built.
+
 ## House rules
 
 What may be said on a page, and how, is in [CLAUDE.md](CLAUDE.md): facts, how Stabledrop is
@@ -67,6 +112,9 @@ Every pull request is checked automatically, and the site refuses to build from 
 fails. The check names the file and the field. It fails when:
 
 - a file is not valid JSON, lacks a field, or has a field a page does not have;
+- a file in `site/` is missing, or one is there that the app does not draw;
+- the menu, the homepage or a footer links to a page that does not exist;
+- the Spanish FAQ or footer does not match the English one, entry for entry;
 - a link is not one of the three kinds above, or leads to a page that does not exist;
 - a file sits at an address the app already uses (`/create`, `/dashboard`, …);
 - two pages share an address, a search, a title or a description;
@@ -88,8 +136,9 @@ fails. The check names the file and the field. It fails when:
 
 Nothing else is released with it: a content change never ships app changes.
 
-A new page is listed in the sitemap automatically. It is not added to the site menu, which is
-part of the app: link to it from a related page, and ask for a menu entry if it needs one.
+A new page is listed in the sitemap automatically. It is not added to the site menu by itself:
+link to it from a related page, and add it to `site/menu.json` if it is a section of the site
+rather than one more page under a hub.
 
 How the lane works, and how to roll a change back, is in
 [the plan](https://github.com/conduit-ucpi/webapp/blob/main/CONTENT_REPO_PLAN.md) (step 3).
@@ -102,3 +151,33 @@ Developers, with a checkout of the app beside this one:
 cd webapp
 CONTENT_DIR=../site-content npm run check-content
 ```
+
+## Spanish
+
+Every landing page has its Spanish beside it: `pages/pricing.es.json` beside `pages/pricing.json`.
+It is the same page in other words, and the site gives it an address of its own under `/es`:
+`pages/pricing.es.json` is `stabledrop.me/es/pricing`. Search engines read both, and each page
+links to the other. You never make an `es/` folder here: the Spanish is always the `.es.json`
+file beside the English one.
+
+- You can release an English change without its Spanish: see the last point below. Bring the
+  Spanish up afterwards, in the same pull request or a later one, and move its `updated` date.
+- `node tools/translate/translate.mjs` writes the Spanish of every page whose English changed
+  (machine translation by Claude, briefed by `tools/translate/glossary.md`; it needs an Anthropic
+  API key or `ant auth login` on your machine, and `npm ci` in `tools/translate` first). Nothing
+  runs it automatically. Read what it writes before you commit it.
+- To change how a term is translated everywhere, change the glossary.
+- The site-wide files (`site/menu.es.json`, `site/home.es.json`, `site/footer.landing.es.json`,
+  `site/faq.es.json`) are translated by hand.
+- Keep every `id`, every link and button target, `related`, and the size of every table as they
+  are in the English file. Translate the link's words, never where it leads.
+- Use the Spanish page names from `site/menu.es.json` for breadcrumb labels.
+- Latin American Spanish, informal ("tú"), "billetera", "pago protegido", "Tercer Votante",
+  "contracargo", "fecha de cobro". Never "depósito en garantía"; "escrow" stays in English and is
+  only what we are compared with.
+- Spanish never blocks a release. If a page's Spanish is missing, older than its English (its
+  `updated` date is earlier), or not the same page (other anchors, tables or links), the page is
+  shown in English to Spanish readers until that is put right, and the check and every site build
+  print a warning naming the file. Spanish that breaks a wording rule, has a sentence still in
+  English or is much shorter than the English is shown, with a warning. Nothing can tell whether
+  the Spanish reads well: a person has to.

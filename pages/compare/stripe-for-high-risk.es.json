@@ -1,0 +1,132 @@
+{
+  "search": "alternativas a stripe para alto riesgo",
+  "seo": {
+    "title": "Alternativas a Stripe para negocios de alto riesgo | Stabledrop",
+    "description": "¿Stripe te cerró la cuenta o temes que lo haga? Comparamos los tres tipos de alternativa para un negocio de alto riesgo: qué cuesta cada uno y qué puede retenerte.",
+    "keywords": "alternativas a stripe alto riesgo, alternativa a stripe para negocio de alto riesgo, alternativa stripe alto riesgo, stripe cerró mi cuenta"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Stripe para alto riesgo",
+      "href": "/compare/stripe-for-high-risk"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Alternativas a Stripe para negocios de alto riesgo: los tres tipos comparados",
+  "lead": "Stripe está hecho para negocios que puede aprobar de forma automática, y restringe por completo muchos rubros. Un negocio de alto riesgo que necesita una alternativa tiene tres tipos para elegir: una cuenta de comercio especializada en alto riesgo, una cuenta offshore o de agregador, o un método de pago sin ningún procesador, como las stablecoins. En lo que más se diferencian es en lo que te pueden retener. Stabledrop es del tercer tipo, y funciona mejor junto a uno de los otros.",
+  "sections": [
+    {
+      "id": "the-three-kinds",
+      "heading": "Los tres tipos de alternativa",
+      "body": "Las listas suelen ordenar una docena de marcas. Es más útil ver a qué tipo pertenece cada una, porque el tipo decide las ventajas y los costos.",
+      "table": {
+        "head": [
+          "",
+          "Cuenta especializada en alto riesgo",
+          "Cuenta offshore o de agregador",
+          "Pagos con stablecoins (Stabledrop)"
+        ],
+        "rows": [
+          [
+            "Con qué pagan los clientes",
+            "Tarjetas",
+            "Tarjetas",
+            "USDC o USDT"
+          ],
+          [
+            "Obtener la aprobación",
+            "Una solicitud con documentos, de días a semanas",
+            "Más rápida, con menos revisión",
+            "Sin solicitud"
+          ],
+          [
+            "Costo típico",
+            "Muy por encima de las tarifas estándar de tarjetas, más comisiones",
+            "Todavía más alto",
+            "1%, mínimo de $0.30"
+          ],
+          [
+            "Reserva",
+            "Habitual",
+            "Habitual",
+            "Ninguna"
+          ],
+          [
+            "Contracargos",
+            "Sí, con un umbral que no debes superar",
+            "Sí",
+            "Ninguno"
+          ],
+          [
+            "¿Pueden retener tus fondos?",
+            "Sí",
+            "Sí",
+            "No: nunca los tenemos"
+          ],
+          [
+            "Alcance",
+            "Toda persona con tarjeta",
+            "Toda persona con tarjeta",
+            "Personas dispuestas a pagar con stablecoins"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-stripe-drops-businesses",
+      "heading": "Por qué Stripe cierra negocios que primero aceptó",
+      "body": "Stripe deja que la mayoría de los negocios empiece a cobrar de inmediato y los revisa después. Por eso tantos comercios de alto riesgo cuentan la misma historia: semanas de ventas sin problemas, luego un aviso de cierre y el saldo retenido.\n\nNo es personal y casi nunca se puede revertir. Stripe publica una lista de negocios restringidos, y sus bancos asociados le exigen aplicarla. Si tu rubro está en ella, la única respuesta duradera es un procesador especializado o un método de pago distinto."
+    },
+    {
+      "id": "choosing",
+      "heading": "Cómo elegir",
+      "body": "- **Si casi todos tus clientes pagan con tarjeta,** necesitas un procesador de tarjetas, así que la base es una cuenta especializada en alto riesgo. Calcula en tu presupuesto la tarifa y la reserva.\n- **Si te han cerrado la cuenta más de una vez,** agrega un canal que no se pueda cerrar. Aquí es donde encajan los pagos con stablecoins.\n- **Si tus clientes ya tienen cripto,** como ocurre en varios de estos rubros, los pagos con stablecoins pueden llevar una parte real de las ventas por una fracción del costo.\n\nEl error es depender de un solo canal. Tener un segundo canal listo no cuesta nada si no tiene comisión mensual."
+    },
+    {
+      "id": "what-stabledrop-is-and-is-not",
+      "heading": "Qué es Stabledrop y qué no es",
+      "body": "No es un procesador de tarjetas y no puede aceptar un pago con tarjeta. Permite que un cliente pague con stablecoins a un contrato que libera el dinero a tu favor en una fecha de cobro, con un plazo de disputa antes y sin contracargos después.\n\nNo tiene evaluación de riesgo, porque no retiene fondos. Sí tiene condiciones: los productos deben ser legales donde estás tú y donde está el cliente, y las partes se revisan contra listas de sanciones. [Pagos de alto riesgo](/for/merchants/high-risk-payments) lo explica rubro por rubro."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-the-best-stripe-alternative-for-high-risk",
+      "q": "¿Cuál es la mejor alternativa a Stripe para un negocio de alto riesgo?",
+      "a": "Para pagos con tarjeta, una cuenta de comercio especializada en alto riesgo que acepte tu rubro. Para un canal que nadie pueda cerrar, un método de pago con stablecoins. A la mayoría de los negocios de alto riesgo les conviene tener ambos."
+    },
+    {
+      "id": "can-i-get-my-stripe-funds-back",
+      "q": "Stripe cerró mi cuenta. ¿Puedo recuperar mis fondos?",
+      "a": "Por lo general sí, después de un período de retención que fija Stripe. [Por qué los procesadores retienen fondos](/for/merchants/no-account-freezes) explica qué hacer mientras tanto."
+    },
+    {
+      "id": "is-stabledrop-a-merchant-account",
+      "q": "¿Stabledrop es una cuenta de comercio?",
+      "a": "No. No hay cuenta ni saldo. Cada venta es un pago separado que llega a tu propia billetera en su fecha de cobro."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Pagos de alto riesgo por rubro",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "Agrega un checkout",
+      "href": "/plugins"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/no-account-freezes",
+    "/compare"
+  ],
+  "updated": "2026-12-14"
+}

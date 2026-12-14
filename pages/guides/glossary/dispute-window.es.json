@@ -1,0 +1,74 @@
+{
+  "search": "qué es un plazo de disputa",
+  "seo": {
+    "title": "¿Qué es un plazo de disputa? Definición | Glosario Stabledrop",
+    "description": "Un plazo de disputa es el período en que un comprador puede objetar un pago antes de que el vendedor lo reciba. En qué difiere de un contracargo, con ejemplos.",
+    "keywords": "plazo de disputa, plazo para disputar un pago, qué es un plazo de disputa, período de disputa"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Plazo de disputa",
+      "href": "/guides/glossary/dispute-window"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Plazo de disputa",
+  "lead": "Un plazo de disputa es el período durante el cual un comprador puede objetar un pago antes de que el vendedor lo reciba. En un pago protegido va desde el momento en que el comprador paga hasta la fecha de cobro. Una disputa abierta dentro del plazo congela los fondos; una vez que el plazo se cierra, el vendedor cobra y el pago es definitivo.",
+  "sections": [
+    {
+      "id": "how-it-differs-from-a-chargeback-period",
+      "heading": "En qué se diferencia de un período de contracargo",
+      "body": "El período de contracargo de una tarjeta corre después de que el comercio cobró, a menudo durante meses, y un contracargo exitoso le quita el dinero. Un plazo de disputa corre antes de que el vendedor cobre y termina en una fecha conocida. El comprador tiene menos tiempo, el vendedor tiene certeza, y nunca se le quita nada a nadie después."
+    },
+    {
+      "id": "choosing-its-length",
+      "heading": "Cómo elegir su duración",
+      "body": "El plazo debería cubrir la entrega más el tiempo suficiente para revisar lo que llegó. Uno o dos días bastan para una descarga digital. Un paquete enviado necesita el tiempo de entrega y varios días más. Una cuenta o un dominio necesitan el tiempo suficiente para que el traspaso demuestre que se mantiene.\n\nUn plazo puede ser cero. Eso hace que el pago sea definitivo de inmediato, sin ningún recurso, y tiene que elegirse a propósito."
+    },
+    {
+      "id": "an-example",
+      "heading": "Un ejemplo",
+      "body": "Un comprador paga $300 el primero del mes con fecha de cobro el doce. La mercancía debe llegar el ocho. Si para el once no ha llegado, el comprador abre una disputa y los $300 quedan congelados. Si el comprador no hace nada, el vendedor cobra el doce."
+    }
+  ],
+  "faq": [
+    {
+      "id": "who-sets-the-dispute-window",
+      "q": "¿Quién fija el plazo de disputa?",
+      "a": "Quien crea el pago propone la fecha de cobro, y el comprador la acepta al pagar. Si es demasiado corto, pide una solicitud nueva antes de financiar."
+    },
+    {
+      "id": "can-it-be-extended",
+      "q": "¿Se puede ampliar el plazo una vez que el pago está financiado?",
+      "a": "No directamente. Un comprador que necesita más tiempo abre una disputa antes de la fecha de cobro, lo que mantiene los fondos congelados mientras las dos partes lo resuelven."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    }
+  ],
+  "related": [
+    "/guides/glossary/third-voter",
+    "/guides/glossary/chargeback",
+    "/how-it-works/buyer-protection"
+  ],
+  "updated": "2026-12-14"
+}

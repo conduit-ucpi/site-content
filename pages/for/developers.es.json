@@ -1,0 +1,120 @@
+{
+  "search": "api de pagos con stablecoins",
+  "seo": {
+    "title": "API de pagos con stablecoins y plazo de disputa | Stabledrop",
+    "description": "Agrega pagos protegidos con stablecoins a tu producto: script de checkout, API de pagos, webhooks, servidor MCP y páginas de marca blanca. Sin custodia, 1% por pago.",
+    "keywords": "api de pagos con stablecoins, integración de pagos en usdc, sdk de pagos con stablecoins, api de pagos cripto, api de usdc"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para desarrolladores",
+      "href": "/for/developers"
+    }
+  ],
+  "eyebrow": "Para desarrolladores",
+  "heading": "Una API de pagos con stablecoins en la que quien paga todavía puede disputar",
+  "lead": "Stabledrop les da a los desarrolladores varias formas de agregar pagos con stablecoins que esperan: un script de checkout para una página web, una API para crear pagos desde un servidor, webhooks y un endpoint público para confirmarlos, un servidor MCP para agentes y páginas de marca blanca para socios. En todos los casos los fondos permanecen en un contrato sin custodia en Base hasta una fecha de cobro, y tu producto nunca los tiene en su poder. La comisión es del 1% por pago.",
+  "sections": [
+    {
+      "id": "the-ways-in",
+      "heading": "Las formas de integrarte",
+      "body": "Elige según lo que estés construyendo.",
+      "table": {
+        "head": [
+          "Estás construyendo",
+          "Usa",
+          "Empieza aquí"
+        ],
+        "rows": [
+          [
+            "Un botón de pago en un sitio web",
+            "El script de checkout",
+            "[Guía de integración](/integrate)"
+          ],
+          [
+            "Pagos creados por tu propio servidor",
+            "La API de pagos",
+            "[API de pagos](/for/developers/payments-api)"
+          ],
+          [
+            "Un marketplace o una plataforma con muchos vendedores",
+            "La API, un pago por pedido",
+            "[Pagos para marketplaces](/for/developers/marketplace-payments)"
+          ],
+          [
+            "Un agente de IA que paga",
+            "El servidor MCP",
+            "[Pagos por MCP](/for/ai-agents/mcp-payments)"
+          ],
+          [
+            "Un producto con tu propia marca",
+            "Páginas de marca blanca",
+            "[Guía de marca blanca](/white-label)"
+          ],
+          [
+            "Una tienda en Shopify o WordPress",
+            "Un plugin",
+            "[Plugins](/plugins)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-is-the-same-everywhere",
+      "heading": "Lo que es igual elijas la que elijas",
+      "body": "- **Sin custodia.** Los fondos van de la billetera de quien paga a un contrato para ese pago, y de ahí al comprador o al vendedor. Ni tú ni nosotros los tenemos en nuestro poder.\n- **Una fecha de cobro y un plazo de disputa.** Quien paga puede disputar antes de la fecha; después de ella el pago es definitivo.\n- **Sin gas para los usuarios.** Las comisiones de red se pagan por ellos.\n- **Direcciones de correo como identidades.** A quien paga o a quien cobra se le puede identificar por su correo en lugar de una billetera.\n- **Un solo precio.** 1% con un mínimo de $0.30."
+    },
+    {
+      "id": "confirming-payments",
+      "heading": "Cómo confirmar un pago correctamente",
+      "body": "Un webhook le avisa a tu servidor que algo pasó. Es una señal para verificar, no una prueba. Antes de enviar productos o desbloquear cualquier cosa, pregúntale al endpoint de resultados qué pasó realmente: a qué billetera se pagó, cuánto, en qué token, el estado del pago y su fecha de cobro.\n\nEse endpoint es público y no necesita clave, así que la misma consulta sirve para la conciliación, para la atención al cliente y para recuperar cualquier cosa que un webhook haya perdido. [La guía de integración](/integrate) muestra las llamadas."
+    },
+    {
+      "id": "open-source",
+      "heading": "Código abierto y contratos legibles",
+      "body": "Los contratos, los servicios y el front end son de código abierto en [github.com/conduit-ucpi](https://github.com/conduit-ucpi). El código del contrato desplegado está verificado en la cadena, así que puedes revisar sobre qué estás construyendo antes de escribir una línea. [Seguridad](/security) resume lo que el contrato puede y no puede hacer."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-sandbox",
+      "q": "¿Hay un sandbox?",
+      "a": "Puedes probar en el sistema real con un pago de $0.001, que no tiene comisión y se comporta exactamente igual que uno más grande."
+    },
+    {
+      "id": "do-i-need-an-api-key",
+      "q": "¿Necesito una clave de API?",
+      "a": "Para el script de checkout, no. Para crear pagos desde tu propio servidor, sí: las claves se emiten en la página de [claves de API](/api-keys)."
+    },
+    {
+      "id": "which-chain-and-tokens",
+      "q": "¿Qué cadena y qué tokens?",
+      "a": "Base, con USDC y USDT."
+    },
+    {
+      "id": "do-users-need-wallets",
+      "q": "¿Mis usuarios necesitan billeteras?",
+      "a": "No. Al iniciar sesión con correo o con Google se crea una que les pertenece. Los usuarios que ya tienen una billetera pueden conectarla."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Abrir la guía de integración",
+      "href": "/integrate"
+    },
+    {
+      "label": "Obtener una clave de API",
+      "href": "/api-keys"
+    }
+  ],
+  "related": [
+    "/for/developers/payments-api",
+    "/for/developers/marketplace-payments",
+    "/for/ai-agents/mcp-payments"
+  ],
+  "updated": "2026-12-14"
+}

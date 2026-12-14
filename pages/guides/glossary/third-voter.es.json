@@ -1,0 +1,74 @@
+{
+  "search": "qué es un tercer votante",
+  "seo": {
+    "title": "¿Qué es un Tercer Votante? Definición | Glosario Stabledrop",
+    "description": "El Tercer Votante es la parte, además de comprador y vendedor, cuyo voto puede resolver un pago en disputa. Qué puede y qué no puede hacer, y quién ocupa el rol.",
+    "keywords": "tercer votante, tercero en una disputa, resolución de disputas dos de tres, votante en disputa de pago"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Tercer Votante",
+      "href": "/guides/glossary/third-voter"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Tercer Votante",
+  "lead": "El Tercer Votante es la parte, junto al comprador y al vendedor, cuyo voto puede resolver un pago protegido en disputa. Los fondos en disputa se liberan cuando dos cualesquiera de los tres ingresan el mismo reparto. Por lo tanto, el Tercer Votante no puede decidir solo: su voto tiene efecto únicamente cuando coincide con el del comprador o el del vendedor.",
+  "sections": [
+    {
+      "id": "why-it-exists",
+      "heading": "Por qué existe",
+      "body": "Sin un tercero, una disputa entre dos personas que no se ponen de acuerdo quedaría congelada para siempre, y lo mismo pasaría con una en la que una parte simplemente deja de responder. El Tercer Votante es la salida de ese bloqueo. En la mayoría de las disputas nunca hace falta, porque comprador y vendedor lo resuelven entre ellos."
+    },
+    {
+      "id": "what-it-can-and-cannot-do",
+      "heading": "Qué puede y qué no puede hacer",
+      "body": "Puede ingresar una cifra de cómo deberían dividirse los fondos. No puede mover dinero por sí solo, no puede enviar fondos a nadie más que al comprador y al vendedor, y no puede actuar sobre un pago que no está en disputa.\n\nEsta es la diferencia con un juez o un agente de escrow, que deciden solos. Aquí lo máximo que puede hacer el Tercer Votante es coincidir con una de las dos partes."
+    },
+    {
+      "id": "who-it-is",
+      "heading": "Quién es",
+      "body": "Stabledrop proporciona un Tercer Votante predeterminado, que llega a su voto según las [reglas de disputa](/dispute-policy) publicadas. El comprador y el vendedor pueden designar uno distinto para su pago. El Tercer Votante forma parte de las condiciones del pago desde el principio, así que ambas partes saben quién es antes de que se mueva dinero."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-the-third-voter-a-person",
+      "q": "¿El Tercer Votante es una persona?",
+      "a": "Es un rol. El predeterminado lo opera Stabledrop bajo reglas publicadas; uno designado puede ser cualquiera que las dos partes acuerden."
+    },
+    {
+      "id": "can-the-third-voter-take-the-money",
+      "q": "¿Puede el Tercer Votante llevarse el dinero?",
+      "a": "No. El contrato solo puede pagarles al comprador y al vendedor, vote lo que vote cualquiera."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Cómo se resuelven las disputas",
+      "href": "/how-it-works/dispute-resolution"
+    }
+  ],
+  "related": [
+    "/guides/glossary/dispute-window",
+    "/how-it-works/dispute-resolution",
+    "/guides/glossary/non-custodial-payment"
+  ],
+  "updated": "2026-12-14"
+}

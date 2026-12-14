@@ -1,0 +1,74 @@
+{
+  "search": "qué es un pago sin gas",
+  "seo": {
+    "title": "¿Qué es un pago sin gas? | Glosario de Stabledrop",
+    "description": "Un pago sin gas es un pago en blockchain cuya comisión de red la paga alguien distinto de quien envía, así que quien envía solo necesita el token con el que paga.",
+    "keywords": "pago sin gas, transacción sin gas, usdc sin gas, qué es el gas en cripto, pagar sin eth"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Pago sin gas",
+      "href": "/guides/glossary/gasless-payment"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Pago sin gas",
+  "lead": "Un pago sin gas es un pago en blockchain cuya comisión de red la paga alguien distinto de la persona que lo envía. La comisión, llamada gas, sigue existiendo. Simplemente, quien envía no necesita tener la moneda propia de la red para cubrirla, y puede pagar usando solo el token que está enviando.",
+  "sections": [
+    {
+      "id": "what-gas-is",
+      "heading": "Qué es el gas",
+      "body": "Cada acción en una blockchain consume trabajo de cómputo, y la red cobra una comisión por él en su propia moneda: ETH en Ethereum y en Base. En algunas redes la comisión es de fracciones de centavo, pero igual hay que pagarla, y en esa moneda en particular.\n\nEsto crea un primer paso incómodo. Alguien a quien le enviaron $100 en USDC no puede moverlos hasta que también haya conseguido un poco de ETH."
+    },
+    {
+      "id": "how-gasless-works",
+      "heading": "Cómo funciona un pago sin gas",
+      "body": "Quien envía firma un mensaje que autoriza el pago. La firma se hace en su propio dispositivo y no cuesta nada. Un servicio aparte, a menudo llamado relayer, presenta ese mensaje firmado a la red y paga el gas.\n\nLa firma fija el monto y el destino, así que el relayer no puede cambiar el pago. Solo puede entregarlo o no."
+    },
+    {
+      "id": "who-pays",
+      "heading": "Quién paga en realidad",
+      "body": "Siempre paga alguien. Un comercio puede absorberlo, o un servicio puede cubrirlo como parte de su comisión. Stabledrop paga las comisiones de red de los pagos que gestiona, así que los compradores y los vendedores solo necesitan USDC o USDT."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-a-gasless-payment-free",
+      "q": "¿Un pago sin gas es gratis?",
+      "a": "Está libre de la comisión de red para quien envía. El servicio que lo ofrece puede cobrar de otra forma."
+    },
+    {
+      "id": "is-gasless-less-secure",
+      "q": "¿Un pago sin gas es menos seguro?",
+      "a": "No. La firma de quien envía controla lo que pasa. La parte que paga el gas no puede alterar el monto ni el destinatario."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Paga por correo, sin gas",
+      "href": "/how-it-works/pay-by-email-and-gasless"
+    }
+  ],
+  "related": [
+    "/how-it-works/pay-by-email-and-gasless",
+    "/guides/how-to-send-usdc",
+    "/guides/glossary/payment-request"
+  ],
+  "updated": "2026-12-14"
+}

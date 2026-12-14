@@ -1,0 +1,139 @@
+{
+  "search": "pagos con stablecoins con protección al comprador",
+  "seo": {
+    "title": "Protección al comprador en pagos con stablecoins | Stabledrop",
+    "description": "Los pagos con stablecoins no tienen contracargos. ¿Qué protege al comprador? Una fecha de cobro y el derecho a disputar antes. Cómo funciona, paso a paso.",
+    "keywords": "pagos con stablecoins con protección al comprador, pagos cripto con protección al comprador, contracargo en stablecoins, protección al comprador usdc"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    }
+  ],
+  "eyebrow": "Cómo funciona",
+  "heading": "Protección al comprador en pagos con stablecoins: cómo funciona sin contracargos",
+  "lead": "Un pago con stablecoins no tiene contracargo: una vez que llega al vendedor, solo el vendedor puede devolverlo. Por eso la protección al comprador tiene que ocurrir antes de que llegue el dinero. Con Stabledrop el pago espera en un contrato hasta una fecha de cobro, y el comprador puede abrir una disputa en cualquier momento antes de esa fecha. Una disputa congela los fondos hasta que las dos partes, o una de ellas y un Tercer Votante, acuerden cómo repartirlos.",
+  "sections": [
+    {
+      "id": "why-no-chargebacks",
+      "heading": "Por qué las stablecoins no tienen contracargos",
+      "body": "Un pago con tarjeta se puede revertir porque hay un banco en el medio que puede quitarle el dinero al comercio. Un pago con stablecoins no tiene un banco en el medio. El comprador envía las monedas y la red registra que ahora pertenecen al vendedor.\n\nEso es bueno para los vendedores, que no pueden recibir un contracargo meses después, y elimina toda una categoría de fraude con tarjetas. Deja a los compradores sin nada si la mercancía nunca llega. La protección tiene que estar diseñada dentro del pago, porque nada fuera de él puede darla."
+    },
+    {
+      "id": "how-the-protection-works",
+      "heading": "Cómo funciona la protección",
+      "body": "1. **El pago tiene una fecha de cobro.** Ambas partes la ven antes de que el comprador pague. Es la fecha en que el vendedor cobrará.\n2. **El comprador paga a un contrato, no al vendedor.** El contrato solo puede pagarle al comprador o al vendedor.\n3. **Hasta la fecha de cobro, el comprador puede abrir una disputa.** Da un motivo y sugiere un monto de reembolso. Los fondos quedan congelados de inmediato.\n4. **El vendedor responde.** Puede aceptar la cifra del comprador o proponer la suya. Ambos ven el mismo historial.\n5. **Cuando dos partes ingresan el mismo reparto, el contrato paga según ese reparto.** Pueden ser el comprador y el vendedor, o cualquiera de los dos con el Tercer Votante.\n\nSi nadie abre una disputa, el vendedor cobra en la fecha de cobro y el pago es definitivo."
+    },
+    {
+      "id": "compared-with-a-chargeback",
+      "heading": "Comparado con un contracargo de tarjeta",
+      "body": "Los dos protegen al comprador en momentos distintos, y eso cambia quién asume el costo.",
+      "table": {
+        "head": [
+          "",
+          "Contracargo de tarjeta",
+          "Disputa en un pago protegido"
+        ],
+        "rows": [
+          [
+            "Cuándo puede actuar el comprador",
+            "Durante meses después de pagar",
+            "Hasta la fecha de cobro"
+          ],
+          [
+            "Qué pasa con el dinero",
+            "Se le quita al vendedor",
+            "Queda congelado donde está"
+          ],
+          [
+            "Quién decide",
+            "El emisor de la tarjeta",
+            "Dos de tres: comprador, vendedor, Tercer Votante"
+          ],
+          [
+            "Costo para el vendedor",
+            "Una comisión de $15–$25, gane o pierda",
+            "Ninguno"
+          ],
+          [
+            "Riesgo después de que cierra el plazo",
+            "Continúa durante meses",
+            "Ninguno: la liberación es definitiva"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "for-buyers",
+      "heading": "Si eres el comprador",
+      "body": "- **Lee la fecha de cobro antes de pagar.** Es tu fecha límite. Si cae antes de que la mercancía pueda llegar razonablemente, pídele al vendedor una posterior.\n- **Abre la disputa antes de la fecha, no después.** Si algo anda mal y queda poco tiempo, primero abre la disputa y después conversa. Una disputa siempre se puede resolver más tarde a favor del vendedor.\n- **Di lo que quieres.** Propón una cifra: un reembolso total, o un reembolso parcial si te quedas con la mercancía.\n- **Guarda evidencia.** Los mensajes, las fotografías y los datos de seguimiento ayudan si hace falta un Tercer Votante."
+    },
+    {
+      "id": "for-sellers",
+      "heading": "Si eres el vendedor",
+      "body": "Una disputa no puede quitarte dinero; solo puede retrasarlo. Un comprador que disputa de mala fe no recupera nada salvo que tú aceptes o que un Tercer Votante le dé la razón, así que hay poco que ganar con intentarlo.\n\nGuarda la prueba de entrega, responde las disputas con prontitud y fija una fecha de cobro que le dé tiempo al comprador para recibir lo que compró. Una vez que pasa la fecha sin disputa, el pago no se puede reabrir."
+    },
+    {
+      "id": "the-limits",
+      "heading": "Los límites",
+      "body": "La protección cubre el periodo hasta la fecha de cobro y nada después. No juzga la calidad por sí sola: si la mercancía era \"como se describió\" es algo que deben resolver el comprador y el vendedor, con el Tercer Votante como salida si no pueden. Y un pago creado sin periodo de espera no tiene ninguna protección.\n\nLas reglas completas, incluido cómo llega a su voto el Tercer Votante predeterminado, están en las [reglas de disputa](/dispute-policy)."
+    }
+  ],
+  "faq": [
+    {
+      "id": "do-stablecoin-payments-have-buyer-protection",
+      "q": "¿Los pagos con stablecoins tienen protección al comprador?",
+      "a": "No por sí solos. Una transferencia simple de stablecoins es definitiva. La protección viene de cómo se hace el pago: a un contrato con una fecha de cobro y un derecho a disputar, como lo hace Stabledrop."
+    },
+    {
+      "id": "can-i-get-a-refund",
+      "q": "¿Puedo obtener un reembolso de un pago con stablecoins?",
+      "a": "En un pago protegido, sí, si abres una disputa antes de la fecha de cobro y se acuerda un reembolso. En una transferencia simple, solo si el vendedor decide devolver el dinero."
+    },
+    {
+      "id": "who-decides-a-dispute",
+      "q": "¿Quién decide una disputa?",
+      "a": "Ninguna persona sola. Los fondos se mueven cuando dos cualesquiera entre el comprador, el vendedor y el Tercer Votante ingresan el mismo reparto."
+    },
+    {
+      "id": "how-long-do-i-have",
+      "q": "¿Cuánto tiempo tiene un comprador para abrir una disputa?",
+      "a": "Hasta la fecha de cobro, que se muestra antes de pagar. Se acuerda para cada pago, así que revísala todas las veces."
+    },
+    {
+      "id": "what-if-the-seller-ignores-a-dispute",
+      "q": "¿Qué pasa si el vendedor ignora la disputa?",
+      "a": "Los fondos siguen congelados, así que el vendedor no cobra por ignorarla. El Tercer Votante puede entonces resolver la disputa con el comprador."
+    },
+    {
+      "id": "does-a-dispute-cost-anything",
+      "q": "¿Abrir una disputa cuesta algo?",
+      "a": "No."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Ver un pago paso a paso",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Leer las reglas de disputa",
+      "href": "/dispute-policy"
+    }
+  ],
+  "related": [
+    "/security",
+    "/for/merchants/stablecoin-checkout",
+    "/compare/crypto-escrow"
+  ],
+  "updated": "2026-12-14"
+}

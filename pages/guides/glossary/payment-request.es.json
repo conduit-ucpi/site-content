@@ -1,0 +1,74 @@
+{
+  "search": "qué es una solicitud de pago",
+  "seo": {
+    "title": "¿Qué es una solicitud de pago? | Glosario de Stabledrop",
+    "description": "Una solicitud de pago es la invitación a pagar de un vendedor, con el monto y las condiciones, que el pagador completa desde un enlace. Cómo difiere de una factura.",
+    "keywords": "solicitud de pago, qué es una solicitud de pago, solicitud de pago o factura, enlace de pago"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Solicitud de pago",
+      "href": "/guides/glossary/payment-request"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Solicitud de pago",
+  "lead": "Una solicitud de pago es una invitación a pagar, creada por la persona que va a cobrar. Lleva el monto y las condiciones, y le llega al pagador como un enlace, normalmente por correo. El pagador la abre, revisa los datos y paga. La solicitud hace el trabajo de una dirección, un monto y una referencia en un solo paso.",
+  "sections": [
+    {
+      "id": "what-it-contains",
+      "heading": "Qué contiene una solicitud de pago de Stabledrop",
+      "body": "Cuatro cosas: quién debe pagar, identificado por su dirección de correo; el monto, en USDC o USDT; una descripción de para qué es el pago; y una fecha de cobro, que es cuando el vendedor cobrará y el último momento en que el comprador puede disputar.\n\nComo el vendedor fija estos datos y el pagador solo los confirma, no hay ninguna dirección que copiar ni ningún monto que escribir mal."
+    },
+    {
+      "id": "request-and-invoice",
+      "heading": "Solicitud de pago y factura",
+      "body": "Las dos están relacionadas y no son lo mismo. Una factura es un documento contable: indica qué se suministró, quién lo hizo, con los datos fiscales. Una solicitud de pago es una instrucción sobre la que se puede actuar. Las empresas suelen emitir ambas, con el número de factura escrito en la descripción de la solicitud."
+    },
+    {
+      "id": "who-creates-it",
+      "heading": "Quién la crea",
+      "body": "Normalmente el vendedor, en el sitio. Una solicitud también puede crearla un servidor a través de la API, por ejemplo cuando se hace un pedido, o un agente de IA que actúa en nombre de una persona. En cada caso el pagador ve lo mismo: las condiciones, y un botón para pagar."
+    }
+  ],
+  "faq": [
+    {
+      "id": "does-a-payment-request-expire",
+      "q": "¿Es obligatorio pagar una solicitud de pago?",
+      "a": "No. Una solicitud sin pagar no compromete a nadie. Si las condiciones están mal, el vendedor simplemente crea otra."
+    },
+    {
+      "id": "is-a-payment-link-the-same",
+      "q": "¿Un enlace de pago es lo mismo?",
+      "a": "Un enlace de pago es la forma en que una solicitud le llega al pagador. La solicitud es el conjunto de condiciones que hay detrás."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Crea una solicitud de pago",
+      "href": "/create"
+    }
+  ],
+  "related": [
+    "/for/freelancers/crypto-invoice",
+    "/guides/glossary/dispute-window",
+    "/guides/glossary/gasless-payment"
+  ],
+  "updated": "2026-12-14"
+}

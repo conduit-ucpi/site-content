@@ -1,0 +1,139 @@
+{
+  "search": "x402 o ap2",
+  "seo": {
+    "title": "x402 frente a AP2: protocolos de pago para agentes | Stabledrop",
+    "description": "x402 mueve el dinero; AP2 prueba quién autorizó el pago. Una comparación sencilla de los dos protocolos de pago para agentes y lo que ninguno define: el recurso.",
+    "keywords": "x402 o ap2, x402 frente a ap2, protocolo x402, protocolo ap2, protocolo de pagos de agentes, comparación de protocolos de pago para agentes"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "x402 frente a AP2",
+      "href": "/for/ai-agents/x402-vs-ap2"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "x402 frente a AP2: dos protocolos de pago para agentes y lo que ambos dejan fuera",
+  "lead": "x402 y AP2 responden preguntas distintas. x402 responde \"¿cómo paga el software por esta solicitud?\" liquidando un pago con stablecoins dentro de un intercambio HTTP. AP2 responde \"¿quién autorizó esta compra?\" con mandatos firmados que viajan con el pago. Ninguno dice qué pasa cuando la compra resulta estar mal. Esa parte, el recurso, hay que agregarla.",
+  "sections": [
+    {
+      "id": "side-by-side",
+      "heading": "Lado a lado",
+      "body": "A los dos se los suele mencionar juntos porque ambos tratan de agentes que pagan. Están en capas distintas.",
+      "table": {
+        "head": [
+          "",
+          "x402",
+          "AP2"
+        ],
+        "rows": [
+          [
+            "Qué es",
+            "Una forma de pagar por HTTP usando el estado 402 Payment Required",
+            "El Agent Payments Protocol: una forma de probar qué autorizó una persona que comprara un agente"
+          ],
+          [
+            "Pregunta que responde",
+            "¿Cómo se paga esta solicitud?",
+            "¿Quién aprobó esta compra y en qué condiciones?"
+          ],
+          [
+            "Objeto central",
+            "Un pago con stablecoins firmado y adjunto a una solicitud",
+            "Una cadena de mandatos firmados: la intención, el checkout y el pago"
+          ],
+          [
+            "Dinero que mueve",
+            "Stablecoins, liquidadas en la cadena",
+            "Ninguno por sí solo; funciona con tarjetas, transferencias bancarias y stablecoins"
+          ],
+          [
+            "En qué es mejor",
+            "Pagos pequeños e instantáneos entre máquinas",
+            "Compras hechas para una persona, donde importa la prueba del consentimiento"
+          ],
+          [
+            "Después de la liquidación",
+            "Definitivo. Sin paso de reembolso ni de disputa",
+            "Un recibo que dice éxito o error. Sin paso de disputa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "x402",
+      "heading": "Qué hace x402",
+      "body": "Un servidor que quiere cobrar responde a una solicitud con el estado 402 y un precio. El cliente firma un pago con stablecoins, lo adjunta y repite la solicitud. El pago se liquida en la cadena y el servidor responde con lo que se compró.\n\nNo hay cuentas, ni claves de API, ni facturas, y por eso le sirve a un agente que paga una fracción de centavo por una llamada a una API. El pago es definitivo cuando se liquida. [Reembolsos en x402](/for/ai-agents/x402-refunds) explica lo que eso significa en la práctica."
+    },
+    {
+      "id": "ap2",
+      "heading": "Qué hace AP2",
+      "body": "AP2 no mueve dinero. Estandariza la evidencia en torno a un pago: mandatos firmados que registran lo que la persona le pidió al agente que hiciera, el checkout que aprobó y el pago que siguió. Un comercio o un proveedor de pagos puede revisarlos y saber que el agente actuaba con autorización.\n\nEs neutral respecto del método de pago. Los mandatos pueden acompañar un pago con tarjeta o una transferencia de stablecoins. Lo que AP2 produce al final es un recibo de lo que pasó."
+    },
+    {
+      "id": "what-neither-defines",
+      "heading": "Lo que ninguno define: el recurso",
+      "body": "Ambos protocolos terminan en la liquidación. x402 le pagó al vendedor. AP2 registró quién autorizó qué. Si el agente compró lo que no era, o el vendedor nunca entrega, ninguno le da a la persona un plazo para reconsiderar.\n\nLos pagos con tarjeta resuelven esto con contracargos, con un costo para los vendedores. Un pago con stablecoins no tiene contracargo. La alternativa es hacer que el pago espere: poner los fondos en un contrato que le paga al vendedor en una fecha acordada, salvo que el comprador abra una disputa antes.\n\nEso es lo que agrega Stabledrop. Toma un pago, lo mantiene durante un periodo establecido en un contrato de pago sin custodia en Base, y firma una declaración de lo que pasó en el formato de recibo de AP2, de modo que un verificador de AP2 pueda leer el resultado sin cambios. Una disputa congela los fondos, y se liberan cuando dos cualesquiera de entre el comprador, el vendedor y el Tercer Votante acuerdan un reparto."
+    },
+    {
+      "id": "a-worked-example",
+      "heading": "Un ejemplo práctico",
+      "body": "A un agente de investigación le piden encargarle un informe de mercado a un analista freelancer por $600.\n\n- **En el camino paga por datos.** Consulta tres API de pago a uno o dos centavos por llamada. x402 sirve para esto: los montos son triviales y cada respuesta se entrega a medida que se paga.\n- **Lleva la prueba de sus instrucciones.** Los mandatos dicen que la persona pidió un informe sobre este tema, hasta este presupuesto. Ese es el trabajo de AP2, y le permite al analista confiar en que el agente actúa en nombre de alguien.\n- **Le paga al analista.** Este es el pago que podría salir mal: $600, un desconocido y una entrega a una semana de distancia. Enviado directamente, el dinero se fue, llegue o no el informe. Enviado como pago protegido, queda comprometido para el analista hoy y se libera en la fecha de cobro, salvo que la persona abra una disputa antes.\n\nTres trabajos distintos, y ningún protocolo los hace todos por sí solo."
+    },
+    {
+      "id": "which-to-use",
+      "heading": "Cuál usar",
+      "body": "- **Pagar por solicitud, en montos mínimos, entre máquinas:** x402.\n- **Probar que una persona autorizó una compra:** AP2, con el método de pago que convenga.\n- **Una compra que una persona querría revisar antes de que el vendedor cobre:** un pago con plazo de disputa, que es lo que [Stabledrop ofrece para agentes](/for/ai-agents).\n\nSe combinan. Un agente puede llevar mandatos de AP2, pagar costos pequeños con x402 en el camino y liquidar la compra en sí como un pago protegido."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-ap2-a-competitor-to-x402",
+      "q": "¿AP2 es un competidor de x402?",
+      "a": "No. AP2 trata de autorización y evidencia, y x402 trata de liquidación. Un pago con stablecoins hecho bajo AP2 se puede liquidar de la misma manera que un pago x402."
+    },
+    {
+      "id": "who-made-them",
+      "q": "¿Quién está detrás de cada protocolo?",
+      "a": "x402 fue iniciado por Coinbase y se desarrolla de forma abierta. AP2 fue publicado por Google con socios de la industria de pagos. Ambos son especificaciones abiertas."
+    },
+    {
+      "id": "can-an-agent-payment-be-disputed",
+      "q": "¿Se puede disputar un pago hecho bajo x402 o AP2?",
+      "a": "No a través de ninguno de los dos protocolos. Una disputa necesita que los fondos sigan en algún lugar donde se puedan congelar, lo que significa pagar a un contrato con una fecha de cobro en lugar de pagarle directamente al vendedor."
+    },
+    {
+      "id": "does-stabledrop-implement-ap2",
+      "q": "¿Stabledrop implementa AP2?",
+      "a": "Produce recibos AP2. Liquida un pago en un contrato con plazo de disputa y firma el resultado en el formato de recibo de AP2. No verifica mandatos; quien llama y los tiene sigue siendo responsable de revisarlos."
+    },
+    {
+      "id": "what-is-a-mandate",
+      "q": "¿Qué es un mandato de AP2?",
+      "a": "Una declaración de consentimiento firmada. Uno registra lo que la persona pidió, otro el checkout que aprobó, otro el pago. Juntos muestran que el agente hizo lo que se le indicó."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo pagan los agentes con Stabledrop",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Pagos por MCP",
+      "href": "/for/ai-agents/mcp-payments"
+    }
+  ],
+  "related": [
+    "/for/ai-agents/x402-refunds",
+    "/for/ai-agents/mcp-payments",
+    "/for/ai-agents"
+  ],
+  "updated": "2026-12-14"
+}

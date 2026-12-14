@@ -1,0 +1,74 @@
+{
+  "search": "qué es el escrow con contrato inteligente",
+  "seo": {
+    "title": "¿Qué es el escrow con contrato inteligente? | Glosario Stabledrop",
+    "description": "El escrow con contrato inteligente es código en una blockchain que retiene fondos hasta cumplirse una condición, en vez de una empresa. Cómo funciona y sus límites.",
+    "keywords": "escrow con contrato inteligente, qué es el escrow con contrato inteligente, escrow en blockchain, significado de contrato inteligente de escrow"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Escrow con contrato inteligente",
+      "href": "/guides/glossary/smart-contract-escrow"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Escrow con contrato inteligente",
+  "lead": "Escrow con contrato inteligente es el nombre común de un arreglo en el que un programa en una blockchain retiene fondos y los libera cuando se cumple una condición, haciendo el trabajo que hace una empresa en el escrow tradicional. La condición está escrita en el código, así que ninguna de las partes tiene que confiar en que la otra, o un intermediario, la cumpla.",
+  "sections": [
+    {
+      "id": "how-it-works",
+      "heading": "Cómo funciona",
+      "body": "Un contrato inteligente es código desplegado en una blockchain, con su propia dirección que puede retener fondos. Una vez desplegado, hace solo lo que su código permite. Un contrato escrito para retener un pago podría decir: liberar al vendedor después de esta fecha, salvo que el comprador haya objetado; y si el comprador objetó, liberar solo como lo indiquen dos de tres partes nombradas.\n\nComo el código es público, cualquiera puede leer exactamente qué puede pasar con el dinero antes de enviar nada."
+    },
+    {
+      "id": "its-limits",
+      "heading": "Sus límites",
+      "body": "Un contrato solo sabe lo que está en la blockchain. Puede comprobar una fecha o una firma. No puede ver si un paquete llegó o si un trabajo estuvo bien hecho. Por eso las condiciones del mundo real se manejan de forma indirecta, normalmente con un periodo de espera en el que una persona puede objetar.\n\nAdemás, es tan sólido como su código y no más. Una falla puede hacer perder fondos, y por eso es preferible un código publicado, verificado y ampliamente usado a algo escrito para un solo trato."
+    },
+    {
+      "id": "a-note-on-the-word",
+      "heading": "Una nota sobre la palabra escrow",
+      "body": "En derecho, escrow normalmente significa un tercero con licencia que retiene activos. Un arreglo con contrato inteligente no tiene ese tercero, y por eso no encaja en el significado regulado. Stabledrop usa contratos de esta manera y llama al resultado un pago protegido, para no sugerir que es un servicio de escrow con licencia."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-smart-contract-escrow-safe",
+      "q": "¿Es seguro el escrow con contrato inteligente?",
+      "a": "Elimina el riesgo de un intermediario deshonesto o que quiebra. Los riesgos que quedan están en el código y en las reglas que aceptaste, así que revisa ambos."
+    },
+    {
+      "id": "can-a-smart-contract-be-changed",
+      "q": "¿Se pueden cambiar las reglas después de que pago?",
+      "a": "Eso depende de cómo se escribió el contrato. Busca un código que esté verificado y que no se pueda alterar para un pago ya hecho."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Alternativa al escrow cripto",
+      "href": "/compare/crypto-escrow"
+    }
+  ],
+  "related": [
+    "/compare/crypto-escrow",
+    "/guides/glossary/non-custodial-payment",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

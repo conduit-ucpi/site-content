@@ -1,0 +1,84 @@
+{
+  "search": "procesador de pagos para kratom",
+  "seo": {
+    "title": "Alternativa a un procesador de pagos para kratom | Stabledrop",
+    "description": "La mayoría de los procesadores rechaza a los vendedores de kratom. Donde el kratom es legal para vendedor y comprador, cobra con stablecoins sin solicitud, por 1%.",
+    "keywords": "procesador de pagos para kratom, cuenta de comercio para kratom, pasarela de pagos para kratom, pagos para vendedores de kratom"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "Kratom",
+      "href": "/for/merchants/high-risk-payments/kratom"
+    }
+  ],
+  "eyebrow": "Pagos de alto riesgo",
+  "heading": "Una alternativa a un procesador de pagos para kratom, para ventas donde el kratom es legal",
+  "lead": "Los vendedores de kratom tienen menos opciones de pago que casi cualquier otro rubro legal, porque la ley sobre el kratom cambia de un lugar a otro y los procesadores prefieren rechazarlo en todas partes. Donde el kratom es legal tanto para ti como para tu cliente, Stabledrop te permite cobrar en stablecoins sin solicitud y sin reserva, por 1%. Donde no es legal, no debes usarlo.",
+  "sections": [
+    {
+      "id": "read-this-first",
+      "heading": "Lee esto primero: dónde se aplica",
+      "body": "El kratom está prohibido o restringido en algunos países, y dentro de Estados Unidos las reglas cambian según el estado y a veces según el condado o la ciudad. Además, cambian con el tiempo.\n\nNuestros [términos de servicio](/terms-of-service) prohíben usar Stabledrop para bienes que sean ilegales donde se encuentre cualquiera de las partes. Para un vendedor de kratom eso significa dos verificaciones en cada pedido: debe ser legal donde tú estás, y legal en la dirección de entrega.\n\nEsa es tu responsabilidad. No lo verificamos por ti, y nada de lo que dice esta página es asesoría legal."
+    },
+    {
+      "id": "why-processors-refuse",
+      "heading": "Por qué los procesadores rechazan el kratom",
+      "body": "Un procesador de tarjetas tiene que responder ante su banco patrocinador y ante las redes de tarjetas, y un producto que es legal en un estado y está prohibido en el de al lado les da más problemas de lo que vale. La mayoría simplemente lo pone en la lista de prohibidos. Los pocos especialistas que lo aceptan incluyen el riesgo en el precio.\n\nPor eso los vendedores dependen de transferencias bancarias, cheques y aplicaciones de pago, cada una con su propia manera de fallar. Una aplicación de pago puede cerrar una cuenta sin aviso. Una transferencia bancaria no le da ninguna protección al cliente, y eso cuesta ventas."
+    },
+    {
+      "id": "blocking-restricted-places",
+      "heading": "Bloquear los lugares restringidos sigue siendo esencial",
+      "body": "Un pago con stablecoins no sabe adónde va un paquete. Tu tienda tiene que saberlo.\n\n- **Rechaza el pedido en el paso de la dirección,** antes de que el cliente llegue al pago, para cada lugar donde el kratom esté restringido.\n- **Mantén la lista al día.** Revísala según un calendario, no cuando llega un problema.\n- **Verifica la edad** donde la ley fije un mínimo.\n- **Etiqueta y analiza** según el estándar que espera tu mercado. Los clientes de este rubro piden resultados de laboratorio, y son tu mejor respuesta ante una disputa.\n\nUsar un método de pago sin evaluación de riesgo hace que estas verificaciones sean más importantes, no menos, porque nadie más las está haciendo."
+    },
+    {
+      "id": "what-changes-for-your-customers",
+      "heading": "Qué cambia para tus clientes",
+      "body": "Un cliente acostumbrado a enviar un cheque por correo o a hacer una transferencia bancaria obtiene dos mejoras. El pago toma un minuto, y su dinero no te llega hasta la fecha de cobro, así que puede disputar un paquete que nunca llega.\n\nFija la fecha de cobro de modo que cubra tu tiempo de entrega con un margen. Si un paquete se pierde, acuerda un reembolso con el cliente y el contrato lo devuelve de inmediato. No pagas ninguna comisión por una disputa."
+    }
+  ],
+  "faq": [
+    {
+      "id": "do-you-accept-kratom-vendors",
+      "q": "¿Aceptan a vendedores de kratom?",
+      "a": "No evaluamos a los comercios por categoría. Puedes usar Stabledrop solo para ventas que sean legales donde se encuentren tanto tú como tu cliente."
+    },
+    {
+      "id": "do-you-check-where-i-ship",
+      "q": "¿Verifican adónde envío?",
+      "a": "No. Verificar la dirección de entrega frente a la ley es responsabilidad del vendedor."
+    },
+    {
+      "id": "what-does-it-cost",
+      "q": "¿Cuánto cuesta?",
+      "a": "1% de cada pedido con un mínimo de $0.30, y sin reserva. Consulta los [precios](/pricing)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Leer los términos de servicio",
+      "href": "/terms-of-service"
+    },
+    {
+      "label": "Todos los rubros de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/high-risk-payments/vape",
+    "/for/merchants/no-account-freezes"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,169 @@
+{
+  "search": "alternativas a escrow.com",
+  "seo": {
+    "title": "Alternativas a Escrow.com: una opción al 1% | Stabledrop",
+    "description": "Escrow.com cobra desde 2.6% con un mínimo de $50. Stabledrop cobra 1% por pagos en stablecoins, sin empresa que retenga los fondos. Comisiones lado a lado.",
+    "keywords": "alternativas a escrow.com, alternativa a escrow.com, servicio de escrow más barato, mejor servicio de escrow, competidores de escrow.com"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Escrow.com",
+      "href": "/compare/escrow-com"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Alternativas a Escrow.com: cómo es un pago protegido al 1%",
+  "lead": "Si las comisiones de Escrow.com son lo que te llevó a buscar, la principal alternativa a considerar es pagar en stablecoins. El servicio estándar de Escrow.com cuesta 2.6% con un mínimo de $50 en tratos de hasta $5,000. Un pago protegido de Stabledrop cuesta 1% con un mínimo de $0.30, se liquida en segundos y no hay ninguna empresa que retenga el dinero. La contrapartida es que ambas partes operan en USDC o USDT, no en dinero bancario.",
+  "sections": [
+    {
+      "id": "fees",
+      "heading": "Comisiones lado a lado",
+      "body": "Las cifras de Escrow.com corresponden a su servicio estándar, tal como aparecen publicadas en su [calculadora de comisiones](https://www.escrow.com/fee-calculator) el 30 de noviembre de 2026. No incluyen su servicio de conserjería, que cuesta el doble, ni el 3.05% que añade cuando el comprador paga con tarjeta o PayPal.",
+      "table": {
+        "head": [
+          "Tamaño del trato",
+          "Escrow.com estándar",
+          "Stabledrop",
+          "Diferencia"
+        ],
+        "rows": [
+          [
+            "$500",
+            "$50 (el mínimo)",
+            "$5",
+            "$45"
+          ],
+          [
+            "$2,000",
+            "$52 (2.6%)",
+            "$20",
+            "$32"
+          ],
+          [
+            "$10,000",
+            "$240 (2.4%)",
+            "$100",
+            "$140"
+          ],
+          [
+            "$100,000",
+            "$1,900 (1.9%)",
+            "$1,000",
+            "$900"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-each-works",
+      "heading": "Cómo funciona cada uno",
+      "body": "Los dos resuelven el mismo problema de maneras distintas.",
+      "table": {
+        "head": [
+          "",
+          "Escrow.com",
+          "Stabledrop"
+        ],
+        "rows": [
+          [
+            "Quién retiene el dinero",
+            "Escrow.com, una empresa de escrow con licencia",
+            "Un contrato público en Base. Stabledrop nunca lo retiene"
+          ],
+          [
+            "Con qué se paga",
+            "Dinero bancario: transferencia, y tarjeta o PayPal en tratos más pequeños",
+            "Stablecoins: USDC o USDT"
+          ],
+          [
+            "Liberación",
+            "Después de que el comprador acepta, o al terminar un periodo de inspección",
+            "Automáticamente en la fecha de cobro que ambas partes acordaron"
+          ],
+          [
+            "Si hay una disputa",
+            "Se gestiona según el proceso de Escrow.com",
+            "Los fondos quedan congelados hasta que dos entre comprador, vendedor y Tercer Votante acuerden un reparto"
+          ],
+          [
+            "Puesta en marcha",
+            "Cuentas para ambas partes, con verificaciones de identidad",
+            "Inicia sesión con correo o Google"
+          ],
+          [
+            "Tiempo que tarda en moverse el dinero",
+            "Depende de los bancos: normalmente días",
+            "Segundos, en la fecha de cobro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-escrow-com-does-better",
+      "heading": "Lo que Escrow.com hace y Stabledrop no",
+      "body": "Una comparación justa tiene que incluir esto.\n\n- **Dinero bancario.** Comprador y vendedor nunca tocan una stablecoin. Si la otra parte no quiere hacerlo, eso zanja la cuestión.\n- **Una empresa con licencia en el medio.** Algunos compradores, y algunas situaciones legales, requieren un agente de escrow regulado y con nombre.\n- **Servicios adicionales.** Su nivel de conserjería existe para tratos que necesitan que una persona gestione la entrega.\n- **Una larga trayectoria.** Lleva muchos años haciendo esto, y eso le importa a una contraparte cautelosa.\n\nSi eso pesa más en tu trato que la comisión, Escrow.com es una buena elección."
+    },
+    {
+      "id": "when-stabledrop-fits",
+      "heading": "Cuándo encaja mejor Stabledrop",
+      "body": "- **Tratos más pequeños.** Un mínimo de $50 es el 10% de una venta de $500. La comisión de Stabledrop en la misma venta es de $5.\n- **Tratos entre países.** Las stablecoins se mueven igual entre dos países cualesquiera, sin comisiones de transferencia ni demoras bancarias.\n- **Rapidez.** Un pago se puede preparar en un par de minutos y financiar de inmediato.\n- **Alguna de las partes ya tiene stablecoins.** Entonces no hay nada que convertir.\n\nUn uso típico es un freelancer o un pequeño vendedor en el extranjero, la venta de un dominio o de un activo digital entre dos particulares, o un pago a un proveedor en el que el comprador quiere la entrega antes de la liberación."
+    },
+    {
+      "id": "how-a-payment-runs",
+      "heading": "Cómo transcurre un pago en Stabledrop",
+      "body": "1. **El vendedor solicita un pago.** Monto, fecha de cobro, una descripción y el correo electrónico del comprador.\n2. **El comprador lo financia.** Inicia sesión, revisa las condiciones y paga en USDC o USDT. Los fondos entran en un contrato creado para ese pago.\n3. **El vendedor entrega.** Puede ver que el dinero está comprometido antes de enviar nada.\n4. **Llega la fecha de cobro.** El vendedor cobra automáticamente, salvo que el comprador haya abierto una disputa antes.\n\n[Cómo funciona](/how-it-works) muestra cada paso, y [seguridad](/security) explica lo que el contrato puede y no puede hacer."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-escrow-com-safe",
+      "q": "¿Es seguro Escrow.com?",
+      "a": "Es una empresa de escrow con licencia y muchos años de trayectoria. El riesgo habitual con el escrow es la imitación: los estafadores crean sitios que se parecen a un servicio de escrow conocido. Revisa siempre la dirección en tu navegador."
+    },
+    {
+      "id": "why-is-stabledrop-cheaper",
+      "q": "¿Por qué Stabledrop es más barato?",
+      "a": "Hace menos cosas a mano. No hay una empresa que tome la custodia, ni personal que apruebe cada liberación, ni transferencias bancarias que procesar. Un contrato retiene los fondos y paga en una fecha."
+    },
+    {
+      "id": "what-is-the-catch",
+      "q": "¿Cuál es la contrapartida?",
+      "a": "Ambas partes operan en stablecoins. Un comprador que no tiene debe comprarlas primero, y un vendedor que quiere dinero bancario tiene que convertirlas. [Precios](/pricing#costs-outside-our-fee) cubre esos costos."
+    },
+    {
+      "id": "can-i-use-it-for-a-domain",
+      "q": "¿Puedo usar Stabledrop para la venta de un dominio o un sitio web?",
+      "a": "Sí, como un pago que espera. El comprador financia el pago, el vendedor transfiere el dominio y el comprador tiene hasta la fecha de cobro para abrir una disputa si nunca llega. Stabledrop no retiene el dominio en sí."
+    },
+    {
+      "id": "is-there-a-minimum",
+      "q": "¿Hay un tamaño mínimo de trato?",
+      "a": "No. La comisión tiene un mínimo de $0.30, así que los pagos muy pequeños cuestan proporcionalmente más, pero no hay un monto mínimo."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Ver los precios",
+      "href": "/pricing"
+    }
+  ],
+  "related": [
+    "/compare/crypto-escrow",
+    "/compare",
+    "/pricing",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

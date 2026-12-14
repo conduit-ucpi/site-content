@@ -1,0 +1,102 @@
+{
+  "search": "alternativas a los servicios de escrow",
+  "seo": {
+    "title": "Alternativas a los servicios de escrow, comparadas | Stabledrop",
+    "description": "Cómo se compara un pago protegido de Stabledrop con Escrow.com y con los servicios de escrow cripto, en USDC y en USDT: quién tiene el dinero, costo y rapidez.",
+    "keywords": "alternativas a servicios de escrow, alternativas al escrow, alternativa al escrow en línea, alternativa al escrow cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Alternativas a los servicios de escrow: cómo se compara un pago protegido",
+  "lead": "La gente usa un servicio de escrow por una sola razón: para que el vendedor pueda ver el dinero y el comprador pueda detenerlo si el trato sale mal. Un pago protegido de Stabledrop hace el mismo trabajo sin que una empresa tenga los fondos. Los tiene un contrato público, que le paga al vendedor en una fecha acordada y le permite al comprador abrir una disputa antes de esa fecha. Las páginas de abajo lo comparan con los servicios que la gente suele buscar.",
+  "sections": [
+    {
+      "id": "the-comparisons",
+      "heading": "Las comparaciones",
+      "body": "Cada página explica qué hace bien el otro servicio, cuánto cuesta y cuándo es la mejor opción.",
+      "table": {
+        "head": [
+          "Si estás considerando",
+          "Lee",
+          "La versión corta"
+        ],
+        "rows": [
+          [
+            "Escrow.com",
+            "[Alternativas a Escrow.com](/compare/escrow-com)",
+            "Una empresa con licencia que maneja dinero bancario, desde 2.6% con un mínimo de $50. Stabledrop cobra 1% en stablecoins."
+          ],
+          [
+            "Un servicio de escrow cripto",
+            "[Alternativa al escrow cripto](/compare/crypto-escrow)",
+            "La seguridad depende de quién tiene las monedas. Aquí no las tiene nadie."
+          ],
+          [
+            "Escrow en USDC",
+            "[Alternativa al escrow en USDC](/compare/usdc-escrow)",
+            "Paga en USDC en Base con una fecha de cobro y un plazo de disputa."
+          ],
+          [
+            "Escrow en USDT",
+            "[Alternativa al escrow en USDT](/compare/usdt-escrow)",
+            "La misma protección para USDT, y qué revisar primero sobre la red."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-is-different",
+      "heading": "Qué tiene de diferente un pago protegido",
+      "body": "- **Nadie toma la custodia.** Los fondos del comprador van de su billetera a un contrato creado para ese único pago. El contrato puede pagarle al comprador o al vendedor y a nadie más.\n- **La liberación es automática.** En la fecha de cobro el vendedor recibe su pago sin que nadie lo apruebe.\n- **Una disputa congela; no decide.** Los fondos congelados se mueven cuando dos cualesquiera entre el comprador, el vendedor y el Tercer Votante acuerdan el mismo reparto.\n- **El precio es un solo número.** 1% del pago, con un mínimo de $0.30, y las comisiones de red están cubiertas.\n\nStabledrop no es una empresa de escrow y no afirma serlo. Lo que ofrece es una forma distinta de obtener la protección por la que la gente recurre al escrow."
+    },
+    {
+      "id": "when-escrow-is-better",
+      "heading": "Cuándo un servicio de escrow tradicional es la mejor opción",
+      "body": "Un pago protegido se paga en stablecoins. Si alguna de las partes solo acepta dinero bancario, una empresa de escrow con licencia es la herramienta adecuada. Lo mismo vale para los tratos que necesitan que una persona guarde documentos, inspeccione bienes o gestione una entrega, y para las operaciones en las que la ley exige un agente de escrow con licencia, como la mayoría de las ventas de inmuebles."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-stabledrop-an-escrow-service",
+      "q": "¿Stabledrop es un servicio de escrow?",
+      "a": "No. Un servicio de escrow es una empresa que tiene dinero por cuenta de dos partes, y en muchos lugares eso requiere una licencia. Stabledrop nunca tiene el dinero. Lo tiene un contrato, con reglas que ambas partes pueden leer."
+    },
+    {
+      "id": "what-is-the-cheapest-alternative",
+      "q": "¿Cuál es la alternativa más barata a un servicio de escrow?",
+      "a": "Depende del tamaño del trato y de con qué pagues. Stabledrop cobra 1% con un mínimo de $0.30 por los pagos en stablecoins. Consulta los [precios](/pricing) para ver ejemplos calculados."
+    },
+    {
+      "id": "do-both-sides-need-crypto",
+      "q": "¿Las dos partes necesitan tener cripto?",
+      "a": "El comprador paga en una stablecoin y el vendedor la recibe. Ninguno necesita una billetera de antemano: al iniciar sesión con el correo se crea una, y el sitio enlaza a formas de comprar stablecoins."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/compare/escrow-com",
+    "/compare/crypto-escrow",
+    "/compare/usdc-escrow",
+    "/compare/usdt-escrow",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

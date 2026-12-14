@@ -1,0 +1,148 @@
+{
+  "search": "procesador de pagos de alto riesgo",
+  "seo": {
+    "title": "Procesador de alto riesgo: alternativa sin reserva | Stabledrop",
+    "description": "Los procesadores de tarjetas llaman de alto riesgo a un negocio y responden con reservas, más comisiones y cierres. Stabledrop no evalúa riesgo: 1% por venta.",
+    "keywords": "procesador de pagos de alto riesgo, alternativa a cuenta de comercio de alto riesgo, pasarela de pagos de alto riesgo, procesador de pagos para negocio de alto riesgo"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Una alternativa a un procesador de pagos de alto riesgo, sin reserva y sin aprobación",
+  "lead": "Un procesador de pagos de alto riesgo existe porque los procesadores comunes no aceptan ciertos negocios. El precio es una solicitud, comisiones más altas, una reserva rotativa y la amenaza permanente de una cuenta cerrada. Stabledrop funciona sin nada de eso, porque nunca retiene tu dinero y por lo tanto no tiene ningún riesgo que evaluar. Los clientes pagan con stablecoins a un contrato, y tú cobras en la fecha de cobro por el 1%.",
+  "sections": [
+    {
+      "id": "what-high-risk-means",
+      "heading": "Qué significa \"alto riesgo\" para un procesador",
+      "body": "Un procesador de tarjetas responde por tus contracargos. Si los clientes revierten pagos y tú no puedes cubrirlos, paga el procesador. Por eso clasifica a los negocios según qué tan probable es eso, y según cuántos problemas podría traerle el negocio con los reguladores o las redes de tarjetas.\n\nUn negocio cae en el grupo de alto riesgo por razones que muchas veces tienen poco que ver con cómo se administra: la categoría del producto, vender a otros países, cobrar suscripciones, un pedido promedio alto, o simplemente ser nuevo. Una vez ahí, el procesador se protege.",
+      "table": {
+        "head": [
+          "Qué hace el procesador",
+          "Qué te cuesta"
+        ],
+        "rows": [
+          [
+            "Cobra una tarifa más alta",
+            "Varios puntos más que una cuenta estándar"
+          ],
+          [
+            "Retiene una reserva rotativa",
+            "Una parte de cada venta retenida durante meses"
+          ],
+          [
+            "Fija topes de volumen",
+            "Las ventas por encima del tope se demoran o se rechazan"
+          ],
+          [
+            "Revisa la cuenta cuando quiere",
+            "Los cobros quedan en pausa mientras respondes preguntas"
+          ],
+          [
+            "Cierra la cuenta",
+            "Fondos retenidos durante meses, y un historial que te sigue al próximo procesador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-this-is-different",
+      "heading": "Por qué un pago protegido no tiene evaluación de riesgo",
+      "body": "Cada una de esas medidas existe porque el procesador retiene tu dinero y carga con tu riesgo de contracargos. Quita las dos cosas y ninguna hace falta.\n\nCon Stabledrop el pago del cliente entra a un contrato para esa venta. Nunca tenemos su custodia. No hay contracargos con los que cargar: un cliente solo puede disputar antes de la fecha de cobro, y una disputa congela los fondos sin quitártelos. Sin nada retenido y sin nada adeudado, no hay reserva, ni tope, ni revisión, ni una cuenta que alguien pueda cerrar."
+    },
+    {
+      "id": "by-trade",
+      "heading": "Por rubro",
+      "body": "Los problemas cambian de un rubro a otro, así que el detalle está en su propia página.",
+      "table": {
+        "head": [
+          "Rubro",
+          "El problema de pagos habitual",
+          "Leer"
+        ],
+        "rows": [
+          [
+            "Péptidos de investigación",
+            "Cuentas cerradas semanas después de abrirlas",
+            "[Pagos de péptidos](/for/merchants/high-risk-payments/peptides)"
+          ],
+          [
+            "Nootrópicos",
+            "Alertas por afirmaciones de salud y pedidos repetidos",
+            "[Pagos de nootrópicos](/for/merchants/high-risk-payments/nootropics)"
+          ],
+          [
+            "Kratom",
+            "Rechazado de plano en muchos lugares",
+            "[Pagos de kratom](/for/merchants/high-risk-payments/kratom)"
+          ],
+          [
+            "Vapeo y líquidos",
+            "Reglas de edad y de envío, pocos procesadores dispuestos",
+            "[Pagos de vapeo](/for/merchants/high-risk-payments/vape)"
+          ],
+          [
+            "CBD",
+            "Aceptado por algunos, con condiciones",
+            "[Pagos de CBD](/for/merchants/high-risk-payments/cbd)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-stays-your-job",
+      "heading": "Lo que sigue siendo tu responsabilidad",
+      "body": "Que no haya evaluación de riesgo no significa que no haya reglas.\n\n- **Los productos deben ser legales** donde estás tú y donde está tu cliente. Nuestros [términos](/terms-of-service) prohíben cualquier otra cosa, y comprobarlo te toca a ti, no a nosotros.\n- **Los límites de edad, las licencias, el etiquetado y las reglas de envío** de tu rubro se te siguen aplicando.\n- **Revisamos sanciones.** Las billeteras y las direcciones de correo de un pago se comparan con listas de sanciones.\n- **Tus clientes necesitan stablecoins.** Ese es el límite real de cuánta parte de tus ventas puede pasar por aquí.\n\nLa mayoría de los comercios de estos rubros lo usa junto al procesamiento de tarjetas que logre conseguir, como el canal que no se puede apagar."
+    }
+  ],
+  "faq": [
+    {
+      "id": "do-you-restrict-categories",
+      "q": "¿Restringen categorías de productos?",
+      "a": "No evaluamos a los comercios por categoría. Los términos prohíben los bienes y servicios que sean ilegales donde se encuentra cualquiera de las partes, y saberlo es responsabilidad del vendedor."
+    },
+    {
+      "id": "is-there-a-reserve",
+      "q": "¿Hay una reserva rotativa?",
+      "a": "No. Cada venta se paga completa, menos la comisión del 1%, en su fecha de cobro."
+    },
+    {
+      "id": "can-my-account-be-closed",
+      "q": "¿Pueden cerrar mi cuenta y retener mis fondos?",
+      "a": "No hay ninguna cuenta que guarde dinero. Cada pago es su propio contrato, y sus fondos están en ese contrato o en tu billetera."
+    },
+    {
+      "id": "what-is-the-catch",
+      "q": "¿Cuál es la limitación?",
+      "a": "Los clientes pagan con USDC o USDT. Quienes no tienen pueden comprar en el checkout, pero un cliente que no quiera usar una stablecoin no puede pagar de esta forma."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Agrega un checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Ver los precios",
+      "href": "/pricing"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments/peptides",
+    "/for/merchants/high-risk-payments/nootropics",
+    "/for/merchants/no-account-freezes",
+    "/for/merchants/stop-chargebacks"
+  ],
+  "updated": "2026-12-14"
+}

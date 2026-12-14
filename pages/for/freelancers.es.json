@@ -1,0 +1,120 @@
+{
+  "search": "servicio de escrow para freelancers",
+  "seo": {
+    "title": "Escrow para freelancers: una alternativa al 1% | Stabledrop",
+    "description": "Ve el dinero del cliente comprometido antes de empezar y cobra en una fecha acordada, en cualquier país. Alternativa al 1% a un servicio o plataforma de escrow.",
+    "keywords": "servicio de escrow para freelancers, escrow para freelancers, pagar a freelancers con cripto, cobrar en usdc, protección de pagos para freelancers"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    }
+  ],
+  "eyebrow": "Para freelancers",
+  "heading": "Una alternativa a un servicio de escrow para freelancers: ve el dinero antes de empezar",
+  "lead": "Los freelancers usan escrow para no trabajar a cambio de una promesa. Las plataformas lo ofrecen y por ello se quedan con una parte grande de cada factura. Stabledrop te da la misma seguridad por el 1%, sin ninguna plataforma de por medio. Tu cliente paga stablecoins a un contrato antes de que empieces. Puedes ver que el dinero está ahí. En la fecha que acordaron, se libera a tu favor, a menos que el cliente abra una disputa antes.",
+  "sections": [
+    {
+      "id": "the-freelancers-problem",
+      "heading": "Trabajar a cambio de una promesa",
+      "body": "Un freelancer que factura después de terminar el trabajo le está prestando dinero al cliente. La mayoría de los clientes paga. Algunos pagan tarde, otros regatean el precio después, y unos pocos desaparecen. Perseguir a un cliente en otro país rara vez vale lo que cuesta.\n\nPedir el pago por adelantado resuelve tu problema pasándoselo al cliente, que ahora tiene que confiar en ti. Los anticipos reparten el riesgo a la mitad. Nada de esto lo elimina."
+    },
+    {
+      "id": "how-it-works-for-a-job",
+      "heading": "Cómo funciona en un trabajo",
+      "body": "Supón que acuerdas un arreglo de un sitio web por $900, con entrega en una semana.\n\n1. Envías una solicitud de pago por $900 con una fecha de cobro a nueve días, dirigida al correo del cliente.\n2. El cliente paga. Los dos ven que el pago tiene fondos. Ninguno de los dos puede retirarlos antes.\n3. Haces el trabajo y lo entregas el día siete.\n4. El cliente tiene dos días para revisarlo. Si algo está mal, puede abrir una disputa y lo resuelven juntos.\n5. El día nueve recibes $891.\n\nAl cliente nunca se le pidió que te confiara su dinero, y a ti nunca se te pidió que trabajaras sin él."
+    },
+    {
+      "id": "compared-with-a-platform",
+      "heading": "Comparado con una plataforma para freelancers",
+      "body": "Una plataforma hace más que guardar dinero. Que el resto valga su comisión depende de dónde vienen tus clientes.",
+      "table": {
+        "head": [
+          "",
+          "Una plataforma para freelancers",
+          "Stabledrop"
+        ],
+        "rows": [
+          [
+            "Te consigue clientes",
+            "Sí",
+            "No"
+          ],
+          [
+            "Retiene el pago hasta la entrega",
+            "Sí",
+            "Lo hace un contrato"
+          ],
+          [
+            "Costo",
+            "Un porcentaje de cada factura, a menudo el 10% o más",
+            "1%, mínimo de $0.30"
+          ],
+          [
+            "De quién es la relación con el cliente",
+            "De la plataforma",
+            "Tuya"
+          ],
+          [
+            "Cobras en",
+            "Tu moneda local, después de comisiones de conversión y de retiro",
+            "USDC o USDT"
+          ],
+          [
+            "Funciona con un cliente que conseguiste por tu cuenta",
+            "A menudo va contra las reglas",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "more-for-freelancers",
+      "heading": "Más para freelancers",
+      "body": "- [Pagos por hitos](/for/freelancers/milestone-payments): dividir un trabajo más grande en etapas.\n- [Cobros internacionales](/for/freelancers/international-payouts): cobrar desde el extranjero sin comisiones bancarias ni retenciones.\n- [Facturas en cripto](/for/freelancers/crypto-invoice): enviarle a un cliente algo que puede pagar en dos clics."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-do-i-get-paid-in-usdc",
+      "q": "¿Cómo cobro en USDC como freelancer?",
+      "a": "Envíale a tu cliente una solicitud de pago. El cliente paga en USDC, y el dinero llega a una billetera que te pertenece en la fecha de cobro. Puedes conservarlo o convertirlo a tu propia moneda a través de un exchange."
+    },
+    {
+      "id": "what-if-my-client-has-no-crypto",
+      "q": "¿Y si mi cliente nunca ha usado cripto?",
+      "a": "Inicia sesión con un correo electrónico y puede comprar USDC con tarjeta o transferencia bancaria desde la página de pago. La primera vez suma unos minutos."
+    },
+    {
+      "id": "can-a-client-reverse-the-payment",
+      "q": "¿Puede un cliente recuperar el dinero después de que cobro?",
+      "a": "No. Puede abrir una disputa antes de la fecha de cobro. Después de ella, el pago es definitivo: no hay contracargo."
+    },
+    {
+      "id": "what-if-the-client-disputes-unfairly",
+      "q": "¿Y si un cliente abre una disputa injusta para no pagar?",
+      "a": "Una disputa congela el dinero; no se lo devuelve. Solo lo recupera si tú estás de acuerdo o si un Tercer Votante le da la razón, así que guarda un registro de lo que se acordó y de lo que se entregó."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/for/freelancers/milestone-payments",
+    "/for/freelancers/international-payouts",
+    "/for/freelancers/crypto-invoice"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,125 @@
+{
+  "search": "servicio de escrow cripto",
+  "seo": {
+    "title": "Alternativa al escrow cripto: sin custodia, 1% | Stabledrop",
+    "description": "¿Buscas un servicio de escrow cripto? Compara los tres tipos y mira cómo un pago protegido deja las stablecoins en un contrato público, no en una empresa.",
+    "keywords": "servicio de escrow cripto, escrow cripto, escrow para criptomonedas, escrow con contrato inteligente, plataforma de escrow cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Escrow cripto",
+      "href": "/compare/crypto-escrow"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "Una alternativa a un servicio de escrow cripto que nunca tiene tus monedas",
+  "lead": "Quien busca un servicio de escrow cripto quiere un trato en el que el vendedor pueda ver el dinero y el comprador pueda detenerlo. El riesgo es el propio escrow: quien tiene las monedas puede perderlas o irse con ellas. Stabledrop da la misma protección sin que nadie tenga nada en su poder. Las stablecoins del comprador quedan en un contrato público que le paga al vendedor en una fecha acordada, y el comprador puede abrir una disputa antes de esa fecha. Cuesta 1%.",
+  "sections": [
+    {
+      "id": "three-kinds",
+      "heading": "Los tres tipos de escrow cripto",
+      "body": "Lo que se vende como escrow cripto se divide en tres grupos, y sus riesgos son muy distintos.",
+      "table": {
+        "head": [
+          "Tipo",
+          "Quién tiene los fondos",
+          "El riesgo principal"
+        ],
+        "rows": [
+          [
+            "Un intermediario en un grupo de chat o un foro",
+            "Una persona a la que nunca has conocido",
+            "Desaparece con el dinero, o era socio del vendedor desde el principio"
+          ],
+          [
+            "Una empresa de escrow o un exchange",
+            "Las billeteras de la propia empresa",
+            "La empresa quiebra, la hackean, congela tus fondos o resulta ser un sitio falso"
+          ],
+          [
+            "Un contrato en una blockchain",
+            "Código que ambas partes pueden leer",
+            "Un fallo en el código, o reglas que no revisaste"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-stabledrop-works",
+      "heading": "Cómo funciona un pago protegido",
+      "body": "Stabledrop es del tercer tipo, y no es una empresa que tiene dinero en su poder.\n\n1. **Se fijan los términos.** Monto, vendedor, comprador y una fecha de cobro.\n2. **El comprador financia un contrato.** Un contrato por pago, en Base. Su código está publicado y solo puede pagarle al comprador o al vendedor.\n3. **El vendedor entrega,** sabiendo que el dinero está comprometido.\n4. **El contrato le paga al vendedor en la fecha de cobro,** salvo que el comprador abra una disputa antes.\n\nCualquiera de las dos partes puede indicarse por su dirección de correo electrónico. Al iniciar sesión con correo o con Google se crea una billetera que es tuya, y las comisiones de red están cubiertas, así que nadie necesita ETH ni ninguna configuración previa."
+    },
+    {
+      "id": "disputes",
+      "heading": "Qué pasa en una disputa",
+      "body": "Una disputa congela los fondos donde están. El comprador y el vendedor proponen cada uno un reparto, y en el momento en que ingresan el mismo número el contrato paga según ese reparto.\n\nSi no logran ponerse de acuerdo, un Tercer Votante puede resolverlo: los fondos se mueven cuando dos de los tres ingresan el mismo reparto. Stabledrop ofrece un Tercer Votante por defecto que sigue [reglas publicadas](/dispute-policy), y las partes pueden designar el suyo. Ningún voto puede enviar el dinero a otro lugar que no sea al comprador o al vendedor."
+    },
+    {
+      "id": "what-to-check",
+      "heading": "Qué revisar en cualquier escrow cripto",
+      "body": "Estas preguntas valen para todos los servicios, incluido este.\n\n- **¿Quién puede mover los fondos?** Si la respuesta es una persona o una empresa, estás confiando en ella.\n- **¿El código está publicado?** Un contrato que no puedes leer es una promesa, no una garantía.\n- **¿Qué hace una disputa?** Averigua quién decide y si alguna vez podría pagarse a sí mismo.\n- **¿Qué pasa si el servicio desaparece?** Los fondos deberían seguir siendo accesibles.\n- **¿El sitio es auténtico?** Revisa la dirección en tu navegador cada vez.\n\n[Seguridad](/security) responde cada una de estas preguntas para Stabledrop, y enlaza al contrato para que puedas comprobarlo."
+    },
+    {
+      "id": "limits",
+      "heading": "Para qué no sirve",
+      "body": "Un pago protegido retiene stablecoins en Base, como USDC y USDT. No retiene Bitcoin, y no cambia un activo por otro. Si estás intercambiando una moneda por otra, quien compra las monedas puede pagar con un pago protegido y la liberación ocurre en la fecha de cobro, pero el contrato no puede comprobar que las otras monedas llegaron.\n\nTampoco es un agente de escrow con licencia. Donde la ley exija uno, usa uno."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-crypto-escrow-service",
+      "q": "¿Existe un servicio de escrow cripto que no tenga mis fondos en su poder?",
+      "a": "Sí. Los servicios construidos sobre contratos mantienen los fondos en código, no en la billetera de una empresa. Stabledrop funciona así: el contrato puede pagarle al comprador o al vendedor y a nadie más."
+    },
+    {
+      "id": "is-crypto-escrow-safe",
+      "q": "¿Es seguro el escrow cripto?",
+      "a": "Depende de quién tenga el dinero. [¿Es seguro el escrow cripto?](/security) repasa los riesgos y cómo revisar un enlace de pago."
+    },
+    {
+      "id": "what-does-it-cost",
+      "q": "¿Cuánto cuesta?",
+      "a": "1% del pago, con un mínimo de $0.30. Las comisiones de red están cubiertas. Consulta [precios](/pricing)."
+    },
+    {
+      "id": "which-coins",
+      "q": "¿Qué monedas puedo usar?",
+      "a": "Stablecoins en Base, como USDC y USDT. Cada una vale un dólar estadounidense."
+    },
+    {
+      "id": "do-i-need-a-wallet",
+      "q": "¿Necesito una billetera?",
+      "a": "No. Al iniciar sesión con correo o con Google se crea una que te pertenece, y puedes exportar su clave. También puedes conectar una billetera que ya tengas."
+    },
+    {
+      "id": "how-long-can-funds-be-held",
+      "q": "¿Cuánto tiempo pueden quedar retenidos los fondos?",
+      "a": "Hasta la fecha de cobro de los términos, que eligen las dos partes. Una disputa abierta antes de esa fecha mantiene los fondos congelados hasta que se resuelva."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Revisa cómo está protegido",
+      "href": "/security"
+    }
+  ],
+  "related": [
+    "/compare/usdc-escrow",
+    "/compare/usdt-escrow",
+    "/compare/escrow-com",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

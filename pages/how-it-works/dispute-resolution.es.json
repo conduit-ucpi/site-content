@@ -1,0 +1,113 @@
+{
+  "search": "cómo se resuelven las disputas de pagos cripto",
+  "seo": {
+    "title": "Cómo se resuelven las disputas de un pago protegido | Stabledrop",
+    "description": "Una disputa congela el dinero y dos de tres partes lo liberan: comprador, vendedor y Tercer Votante. Las etapas explicadas en lenguaje sencillo, con ejemplos.",
+    "keywords": "resolución de disputas de pagos cripto, disputa en contrato inteligente, cómo se resuelven las disputas de pago, tercer votante"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Resolución de disputas",
+      "href": "/how-it-works/dispute-resolution"
+    }
+  ],
+  "eyebrow": "Cómo funciona",
+  "heading": "Cómo se resuelve una disputa, en lenguaje sencillo",
+  "lead": "Una disputa en un pago de Stabledrop hace una cosa de inmediato: congela el dinero en el contrato. A partir de ahí los fondos solo pueden moverse cuando dos de tres partes ingresan el mismo reparto: el comprador, el vendedor y el Tercer Votante. La mayoría de las disputas termina con el comprador y el vendedor poniéndose de acuerdo entre ellos. Esta página recorre las etapas; el texto vinculante son las [reglas de disputa](/dispute-policy).",
+  "sections": [
+    {
+      "id": "the-stages",
+      "heading": "Las etapas de una disputa",
+      "body": "1. **El comprador la abre,** en cualquier momento antes de la fecha de cobro, con un comentario y un reembolso propuesto. Los fondos se congelan.\n2. **Al vendedor se le avisa por correo** y ve el mismo caso en su panel.\n3. **Cada parte puede proponer un reparto,** las veces que quiera, con comentarios. Las dos ven todo el historial.\n4. **Si sus cifras coinciden, se termina.** El contrato paga según ese reparto de inmediato.\n5. **Si no logran ponerse de acuerdo, vota el Tercer Votante.** Los fondos se mueven en cuanto su voto coincide con el de cualquiera de las partes."
+    },
+    {
+      "id": "what-a-split-is",
+      "heading": "Qué significa \"un reparto\"",
+      "body": "Cada propuesta es una sola cifra: cuánto del pago vuelve al comprador. El resto va al vendedor. Eso cubre todos los resultados posibles.",
+      "table": {
+        "head": [
+          "Situación",
+          "Un reparto típico"
+        ],
+        "rows": [
+          [
+            "No se entregó nada",
+            "Todo vuelve al comprador"
+          ],
+          [
+            "Se entregó y está bien; la disputa fue un error",
+            "Todo va al vendedor"
+          ],
+          [
+            "Se entregó, pero uno de tres artículos llegó dañado",
+            "Alrededor de un tercio vuelve al comprador"
+          ],
+          [
+            "Se entregó tarde, y el comprador lo acepta con un descuento",
+            "Una parte pequeña vuelve al comprador"
+          ],
+          [
+            "El producto se está devolviendo",
+            "Queda congelado hasta que el vendedor lo tenga, y luego todo vuelve al comprador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "the-third-voter",
+      "heading": "El Tercer Votante",
+      "body": "El Tercer Votante existe para que una disputa no pueda quedar congelada para siempre cuando una de las partes deja de responder. Tiene un solo poder: ingresar un reparto. Su voto solo tiene efecto cuando coincide con el del comprador o el del vendedor, y sea cual sea el resultado, el dinero va al comprador y al vendedor y a ningún otro lugar.\n\nStabledrop ofrece un Tercer Votante predeterminado, que llega a su voto según las reglas publicadas. Las dos partes pueden nombrar a otra persona en su lugar: basta con un correo electrónico. Nadie en Stabledrop puede decidir una disputa por sí solo, y nadie puede dirigir fondos a un tercero."
+    },
+    {
+      "id": "evidence",
+      "heading": "Lo que ayuda a que una disputa termine rápido",
+      "body": "- **Una descripción clara en el pago.** Qué se estaba comprando y para cuándo.\n- **Prueba de envío y de entrega.** Números de seguimiento y fotografías.\n- **Los mensajes entre ustedes dos,** guardados en un solo lugar.\n- **Una primera oferta razonable.** Las disputas que empiezan con una cifra justa por lo general se cierran con ella.\n\nUna disputa no tiene comisión y abrirla no tiene penalización, así que es mejor disputar a tiempo y llegar a un acuerdo después que dejar pasar la fecha de cobro mientras conversan."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-long-does-a-dispute-take",
+      "q": "¿Cuánto tarda una disputa?",
+      "a": "Termina en el momento en que dos partes ingresan el mismo reparto. Pueden ser minutos si el comprador y el vendedor se ponen de acuerdo. No hay un calendario fijo."
+    },
+    {
+      "id": "can-a-dispute-be-raised-after-payout",
+      "q": "¿Se puede abrir una disputa después de la fecha de cobro?",
+      "a": "No. Una vez que el vendedor ha cobrado, el pago es definitivo."
+    },
+    {
+      "id": "can-we-choose-our-own-third-voter",
+      "q": "¿Podemos elegir nuestro propio Tercer Votante?",
+      "a": "Sí. Las partes pueden designar uno en lugar del predeterminado."
+    },
+    {
+      "id": "is-the-outcome-legally-binding",
+      "q": "¿Es esto una resolución legal?",
+      "a": "No. Define a dónde van los fondos del contrato. Cualquier reclamo legal que las partes tengan entre sí es un asunto aparte."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Leer las reglas de disputa",
+      "href": "/dispute-policy"
+    },
+    {
+      "label": "Protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    }
+  ],
+  "related": [
+    "/how-it-works/buyer-protection",
+    "/security",
+    "/for/merchants/stop-chargebacks"
+  ],
+  "updated": "2026-12-14"
+}

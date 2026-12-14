@@ -1,0 +1,98 @@
+{
+  "search": "qué es un pago sin custodia",
+  "seo": {
+    "title": "¿Qué es un pago sin custodia? | Glosario de Stabledrop",
+    "description": "En un pago sin custodia ninguna empresa tiene el dinero en ningún momento: va de quien paga a un contrato o a quien cobra. Por qué importa y cómo reconocerlo.",
+    "keywords": "pago sin custodia, qué significa sin custodia, pago con custodia frente a sin custodia, pago cripto sin custodia"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Pago sin custodia",
+      "href": "/guides/glossary/non-custodial-payment"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Pago sin custodia",
+  "lead": "Un pago sin custodia es uno en el que ninguna empresa tiene nunca el control del dinero. Los fondos pasan de la billetera de quien paga a quien cobra, o a un contrato que le pagará a quien cobra, sin detenerse en una cuenta que pertenezca a un proveedor de pagos. Lo contrario es un pago con custodia, en el que un proveedor recibe primero el dinero y luego lo transfiere.",
+  "sections": [
+    {
+      "id": "custodial-and-non-custodial",
+      "heading": "Con custodia y sin custodia, comparados",
+      "body": "Custodia significa poder mover el dinero. Un procesador de tarjetas, un banco y una empresa de escrow tradicional son todos custodios: durante un tiempo, tu dinero está en sus manos. Eso les da obligaciones, y por eso tienen licencia, y poderes, y por eso pueden congelar, demorar o revertir un pago.\n\nEn un esquema sin custodia esos poderes no existen, porque nadie está en posición de usarlos.",
+      "table": {
+        "head": [
+          "",
+          "Con custodia",
+          "Sin custodia"
+        ],
+        "rows": [
+          [
+            "Quién puede mover los fondos",
+            "El proveedor",
+            "Solo las partes, o el código que ellas aceptaron"
+          ],
+          [
+            "Puede el proveedor congelarlos",
+            "Sí",
+            "No"
+          ],
+          [
+            "Si el proveedor quiebra",
+            "Los fondos pueden quedar inmovilizados",
+            "Los fondos no se ven afectados"
+          ],
+          [
+            "Quién responde por los errores",
+            "A menudo el proveedor",
+            "El usuario"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-to-tell",
+      "heading": "Cómo saber cuál estás usando",
+      "body": "Pregunta dónde está el dinero entre que sale de quien paga y llega a quien cobra. Si la respuesta es \"con nosotros\" o \"en tu saldo\", es con custodia. Si la respuesta es una dirección en una blockchain pública cuyas reglas cualquiera puede leer, es sin custodia.\n\nUn pago protegido de Stabledrop es del segundo tipo: los fondos están en un contrato creado para ese pago, y solo puede pagarle al comprador o al vendedor."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-non-custodial-safer",
+      "q": "¿Sin custodia es más seguro?",
+      "a": "Elimina el riesgo de que un proveedor quiebre, congele los fondos o los use mal. Pone más responsabilidad en ti: nadie puede corregir tus errores."
+    },
+    {
+      "id": "does-non-custodial-mean-unregulated",
+      "q": "¿Sin custodia significa sin regulación?",
+      "a": "No. Siguen aplicando otras normas, como las leyes de sanciones y las de protección al consumidor. Significa que no entran en juego las normas específicas sobre guardar dinero ajeno."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Volver al glosario",
+      "href": "/guides/glossary"
+    },
+    {
+      "label": "Seguridad",
+      "href": "/security"
+    }
+  ],
+  "related": [
+    "/guides/glossary/smart-contract-escrow",
+    "/security",
+    "/guides/glossary/third-voter"
+  ],
+  "updated": "2026-12-14"
+}
