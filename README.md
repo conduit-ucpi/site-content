@@ -155,8 +155,10 @@ CONTENT_DIR=../site-content npm run check-content
 ## Spanish
 
 Every landing page has its Spanish beside it: `pages/pricing.es.json` beside `pages/pricing.json`.
-It is the same page in other words, at the same address: a visitor whose browser asks for Spanish
-is shown it, and everyone else (search engines included) is shown the English.
+It is the same page in other words, and the site gives it an address of its own under `/es`:
+`pages/pricing.es.json` is `stabledrop.me/es/pricing`. Search engines read both, and each page
+links to the other. You never make an `es/` folder here: the Spanish is always the `.es.json`
+file beside the English one.
 
 - You can release an English change without its Spanish: see the last point below. Bring the
   Spanish up afterwards, in the same pull request or a later one, and move its `updated` date.
