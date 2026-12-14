@@ -41,7 +41,7 @@
     {
       "id": "the-rules-of-the-game",
       "heading": "One thing to know first",
-      "body": "Many publishers forbid selling or transferring accounts in their terms of service, and can suspend an account they find has changed hands. That risk belongs to the two of you. A protected payment cannot remove it, and a dispute about a ban is harder to settle than one about a pullback, so agree in advance who carries it.\n\nStabledrop does not hold or transfer the account. It holds the money."
+      "body": "Many publishers forbid selling or transferring accounts in their terms of service, and can suspend an account they find has changed hands. That risk belongs to the two of you. A protected payment cannot remove it, and a dispute about a ban is harder to settle than one about a pullback, so agree in advance who carries it.\n\nStabledrop does not hold or transfer the account. The money sits in a contract that can only pay the buyer or the seller."
     }
   ],
   "faq": [
@@ -81,5 +81,5 @@
     "/for/p2p",
     "/how-it-works/buyer-protection"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-14"
 }
