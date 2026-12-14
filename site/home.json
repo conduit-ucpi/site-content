@@ -1,14 +1,14 @@
 {
   "seo": {
-    "title": "Stabledrop: Stablecoin Payments With Buyer Protection, 1%",
-    "description": "Pay or get paid in stablecoins, with the money held in a contract until the date you agree. The buyer can dispute before it; no chargebacks after. 1% fee.",
+    "title": "Stabledrop: Protected Stablecoin Payments, 1% Fee",
+    "description": "Pay or get paid in USDC or USDT with buyer protection. The seller is paid on the date you agree, and the buyer can dispute before then. 1% fee. Free test payment.",
     "keywords": "open source escrow, crypto escrow, blockchain escrow, USDC escrow, secure crypto payments, buyer protection, smart contract escrow, Base network escrow, MCP server, AI agent payments, agentic payments"
   },
   "tryLabel": "Try Stabledrop",
   "hero": {
-    "headline": "Payments,",
-    "headlineAccent": "held until the date you agree",
-    "sub": "Designed to be fair for both buyer and seller to deal safely, no trust required. The money is held until a date you both agree: the seller knows it is committed, and the buyer has time to check what they paid for.",
+    "headline": "Pay and get paid safely.",
+    "headlineAccent": "Buyer and seller are both protected.",
+    "sub": "The buyer pays now, and the seller is paid on the date you both agree. Until then, the buyer has time to check what they paid for, and the seller can see the money is really there.",
     "demo": {
       "label": "Live demo",
       "href": "/checkout-example.html"
@@ -17,29 +17,29 @@
   },
   "why": {
     "eyebrow": "Why it’s different",
-    "heading": "Protection without anyone holding your money.",
+    "heading": "Protection, without handing your money to a middleman.",
     "reasons": [
       {
-        "title": "Nobody holds the money",
-        "text": "Funds sit in a public contract that can pay the buyer or the seller and no one else.",
+        "title": "Your money never depends on us",
+        "text": "Payments are held in a smart contract, a program on the blockchain that follows fixed rules. It can only pay the buyer or the seller, and funded payments still pay out on their payout date, with or without our website.",
         "href": "/security",
         "link": "How it is secured"
       },
       {
-        "title": "The buyer is protected",
-        "text": "Until the payout date the buyer can dispute, which freezes the funds where they are.",
+        "title": "Buyers have time to check",
+        "text": "Until the payout date, the buyer can raise a dispute, which pauses the payment where it is.",
         "href": "/how-it-works/buyer-protection",
         "link": "How buyer protection works"
       },
       {
-        "title": "The seller cannot be charged back",
-        "text": "Once the payout date passes, the payment is final. There is no chargeback and no fee for a dispute.",
+        "title": "Sellers get certainty",
+        "text": "Once the payout date passes, the payment is complete and cannot be reversed by a chargeback. There is no fee for a dispute.",
         "href": "/for/merchants/stop-chargebacks",
         "link": "Payments with no chargebacks"
       },
       {
-        "title": "No single person decides",
-        "text": "A frozen payment moves when any two of the buyer, the seller and the Third Voter agree a split.",
+        "title": "Disputes, settled at low cost",
+        "text": "Most disputes end with buyer and seller agreeing a split. If they cannot, the split that any two of the buyer, the seller and the Third Voter vote for is paid out.",
         "href": "/how-it-works/dispute-resolution",
         "link": "How disputes are resolved"
       }
@@ -63,17 +63,17 @@
         "href": "/faq"
       }
     ],
-    "heading": "Make your first protected payment.",
-    "sub": "Sign in with an email address. A $0.001 test payment is free."
+    "heading": "Try before you buy.",
+    "sub": "Send a real $0.001 payment for free and see exactly what your customer sees. All you need is an email address."
   },
   "audiences": {
     "eyebrow": "Who it’s for",
-    "heading": "Now pick the one that sounds like you.",
+    "heading": "Choose the one that sounds like you.",
     "items": [
       {
         "label": "For merchants",
         "href": "/for/merchants",
-        "text": "Take stablecoin payments on your store. No application, no reserve, no chargebacks."
+        "text": "Accept USDC and USDT at checkout. No setup fee, no reserve, and no chargebacks after the payout date."
       },
       {
         "label": "For freelancers",

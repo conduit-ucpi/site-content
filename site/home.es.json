@@ -1,14 +1,14 @@
 {
   "seo": {
-    "title": "Stabledrop: pagos con stablecoins y protección al comprador, 1%",
-    "description": "Paga o cobra en stablecoins, con el dinero retenido en un contrato hasta la fecha acordada. El comprador puede disputar antes; después no hay contracargos. 1%.",
+    "title": "Stabledrop: pagos protegidos con stablecoins, comisión del 1%",
+    "description": "Paga o cobra en USDC o USDT con protección al comprador. El vendedor cobra en la fecha acordada y el comprador puede disputar antes. 1%. Pago de prueba gratis.",
     "keywords": "pagos protegidos, pagos con stablecoins, pagos en USDC, pagos cripto seguros, protección al comprador, contrato inteligente, red Base, servidor MCP, pagos de agentes de IA, código abierto"
   },
   "tryLabel": "Prueba Stabledrop",
   "hero": {
-    "headline": "Pagos,",
-    "headlineAccent": "retenidos hasta la fecha que acuerden",
-    "sub": "Pensado para ser justo con comprador y vendedor, para que hagan tratos seguros sin tener que confiar el uno en el otro. El dinero queda retenido hasta la fecha que ambos acuerden: el vendedor sabe que está comprometido y el comprador tiene tiempo de revisar lo que pagó.",
+    "headline": "Paga y cobra con seguridad.",
+    "headlineAccent": "Comprador y vendedor están protegidos.",
+    "sub": "El comprador paga ahora y el vendedor cobra en la fecha que ambos acuerden. Hasta entonces, el comprador tiene tiempo de revisar lo que pagó y el vendedor puede ver que el dinero de verdad está ahí.",
     "demo": {
       "label": "Demo en vivo",
       "href": "/checkout-example.html"
@@ -17,29 +17,29 @@
   },
   "why": {
     "eyebrow": "Por qué es distinto",
-    "heading": "Protección sin que nadie guarde tu dinero.",
+    "heading": "Protección, sin entregar tu dinero a un intermediario.",
     "reasons": [
       {
-        "title": "Nadie guarda el dinero",
-        "text": "Los fondos están en un contrato público que solo puede pagar al comprador o al vendedor, a nadie más.",
+        "title": "Tu dinero nunca depende de nosotros",
+        "text": "Los pagos quedan en un contrato inteligente, un programa en la blockchain que sigue reglas fijas. Solo puede pagar al comprador o al vendedor, y los pagos con los fondos puestos se pagan en su fecha de cobro, con o sin nuestro sitio web.",
         "href": "/security",
         "link": "Cómo está protegido"
       },
       {
-        "title": "El comprador está protegido",
-        "text": "Hasta la fecha de cobro el comprador puede abrir una disputa, que congela los fondos donde están.",
+        "title": "El comprador tiene tiempo de revisar",
+        "text": "Hasta la fecha de cobro, el comprador puede abrir una disputa, que pausa el pago donde está.",
         "href": "/how-it-works/buyer-protection",
         "link": "Cómo funciona la protección al comprador"
       },
       {
-        "title": "Al vendedor no le pueden hacer un contracargo",
-        "text": "Pasada la fecha de cobro, el pago es definitivo. No hay contracargos ni comisión por una disputa.",
+        "title": "El vendedor tiene certeza",
+        "text": "Pasada la fecha de cobro, el pago está completo y no se puede revertir con un contracargo. No hay comisión por una disputa.",
         "href": "/for/merchants/stop-chargebacks",
         "link": "Pagos sin contracargos"
       },
       {
-        "title": "No decide una sola persona",
-        "text": "Un pago congelado se mueve cuando dos de los tres (comprador, vendedor y Tercer Votante) acuerdan un reparto.",
+        "title": "Disputas resueltas a bajo costo",
+        "text": "La mayoría de las disputas terminan con comprador y vendedor acordando un reparto. Si no pueden, se paga el reparto que voten dos de los tres: comprador, vendedor y Tercer Votante.",
         "href": "/how-it-works/dispute-resolution",
         "link": "Cómo se resuelven las disputas"
       }
@@ -63,17 +63,17 @@
         "href": "/faq"
       }
     ],
-    "heading": "Haz tu primer pago protegido.",
-    "sub": "Inicia sesión con un correo electrónico. Un pago de prueba de $0.001 es gratis."
+    "heading": "Prueba antes de comprar.",
+    "sub": "Envía gratis un pago real de $0.001 y ve exactamente lo que ve tu cliente. Solo necesitas un correo electrónico."
   },
   "audiences": {
     "eyebrow": "Para quién es",
-    "heading": "Ahora elige el que más se parece a ti.",
+    "heading": "Elige la opción que va contigo.",
     "items": [
       {
         "label": "Para comercios",
         "href": "/for/merchants",
-        "text": "Acepta pagos con stablecoins en tu tienda. Sin solicitud, sin reserva, sin contracargos."
+        "text": "Acepta USDC y USDT en tu checkout. Sin costo de alta, sin reserva y sin contracargos después de la fecha de cobro."
       },
       {
         "label": "Para freelancers",
