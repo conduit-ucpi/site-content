@@ -63,7 +63,7 @@ A link is one of:
 
 ## The site-wide files (`site/`)
 
-Five files, each drawn by its own part of the app. Their names and fields are fixed: change the
+Eight files, each drawn by its own part of the app. Their names and fields are fixed: change the
 words, the links and the order of a list, but a new file or a new field needs a change to the app
 first. No field takes Markdown except an FAQ answer and the FAQ's closing `more.body`.
 
@@ -74,6 +74,9 @@ first. No field takes Markdown except an FAQ answer and the FAQ's closing `more.
 | `site/faq.es.json` | The same page in Spanish. |
 | `site/menu.json` | The menu in the header of every page: groups, their columns and the links in each, plus the Pricing link. |
 | `site/footer.json` | The footer of the app's pages (`app`, in English and Spanish) and the homepage's (`landing`). |
+| `site/home.es.json` | The homepage in Spanish. |
+| `site/menu.es.json` | The menu in Spanish. |
+| `site/footer.landing.es.json` | The homepage's footer in Spanish: what `landing` is in `footer.json`. |
 
 Things to know before editing them:
 
@@ -81,7 +84,11 @@ Things to know before editing them:
   is a mistake everywhere.
 - **English and Spanish change together.** `faq.es.json` has the same sections and questions as
   `faq.en.json`, with the same `id`s, in the same order and with the same links. `footer.json`
-  has the same entries under `app.en` and `app.es`. Spanish is Latin American, informal ("tú"),
+  has the same entries under `app.en` and `app.es`. `menu.es.json`, `home.es.json` and
+  `footer.landing.es.json` are `menu.json`, `home.json` and the `landing` part of `footer.json`
+  in other words: the same links, in the same order, opening the same way. The check refuses a
+  Spanish file whose links differ from its English one. A visitor sees Spanish when their
+  browser asks for it. Spanish is Latin American, informal ("tú"),
   "billetera" for wallet and "pago protegido" for a protected payment.
 - **An `id` is an address.** Other pages and other sites link to `/faq#that-id`. Do not change one.
 - **Blanks are filled in by the app.** `{year}`, `{company}` and `{chain}` in the app footer's
@@ -144,3 +151,31 @@ Developers, with a checkout of the app beside this one:
 cd webapp
 CONTENT_DIR=../site-content npm run check-content
 ```
+
+## Spanish
+
+Every landing page has its Spanish beside it: `pages/pricing.es.json` beside `pages/pricing.json`.
+It is the same page in other words, at the same address: a visitor whose browser asks for Spanish
+is shown it, and everyone else (search engines included) is shown the English.
+
+- You can release an English change without its Spanish: see the last point below. Bring the
+  Spanish up afterwards, in the same pull request or a later one, and move its `updated` date.
+- `node tools/translate/translate.mjs` writes the Spanish of every page whose English changed
+  (machine translation by Claude, briefed by `tools/translate/glossary.md`; it needs an Anthropic
+  API key or `ant auth login` on your machine, and `npm ci` in `tools/translate` first). Nothing
+  runs it automatically. Read what it writes before you commit it.
+- To change how a term is translated everywhere, change the glossary.
+- The site-wide files (`site/menu.es.json`, `site/home.es.json`, `site/footer.landing.es.json`,
+  `site/faq.es.json`) are translated by hand.
+- Keep every `id`, every link and button target, `related`, and the size of every table as they
+  are in the English file. Translate the link's words, never where it leads.
+- Use the Spanish page names from `site/menu.es.json` for breadcrumb labels.
+- Latin American Spanish, informal ("tú"), "billetera", "pago protegido", "Tercer Votante",
+  "contracargo", "fecha de cobro". Never "depósito en garantía"; "escrow" stays in English and is
+  only what we are compared with.
+- Spanish never blocks a release. If a page's Spanish is missing, older than its English (its
+  `updated` date is earlier), or not the same page (other anchors, tables or links), the page is
+  shown in English to Spanish readers until that is put right, and the check and every site build
+  print a warning naming the file. Spanish that breaks a wording rule, has a sentence still in
+  English or is much shorter than the English is shown, with a warning. Nothing can tell whether
+  the Spanish reads well: a person has to.

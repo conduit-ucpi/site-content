@@ -1,0 +1,119 @@
+{
+  "search": "cómo enviar usdc",
+  "seo": {
+    "title": "Cómo enviar USDC a alguien, paso a paso | Stabledrop",
+    "description": "Cómo enviar USDC: la billetera, la dirección, la red y la comisión, los errores que hacen perder dinero y cómo pagarle a alguien usando solo su correo.",
+    "keywords": "cómo enviar usdc, cómo pagarle a alguien en usdc, cómo pagar con usdc, cómo recibir usdc, enviar usdc a otra billetera"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Cómo enviar USDC",
+      "href": "/guides/how-to-send-usdc"
+    }
+  ],
+  "eyebrow": "Guía",
+  "heading": "Cómo enviar USDC a alguien, paso a paso",
+  "lead": "Para enviar USDC necesitas cuatro cosas: una billetera con USDC, la dirección del destinatario, un acuerdo sobre qué red usar y un poco de la moneda propia de esa red para pagar la comisión. Si la dirección y la red son correctas, el pago llega en segundos. Si cualquiera de las dos está mal, el dinero por lo general se pierde. Esta guía recorre cada paso y luego muestra dos formas de evitar las partes incómodas.",
+  "sections": [
+    {
+      "id": "the-steps",
+      "heading": "Los pasos",
+      "body": "1. **Pon USDC en una billetera.** Cómpralos en un exchange, o en una app de billetera que los venda. Un saldo en un exchange por lo general se puede enviar directamente desde ahí.\n2. **Pídele al destinatario su dirección y su red.** La dirección es una cadena larga que empieza con 0x en la mayoría de las redes. La red es un dato aparte, como Base o Ethereum.\n3. **Pega la dirección en la pantalla de envío.** No la escribas a mano. Compara los primeros y los últimos cuatro caracteres con lo que te dieron.\n4. **Elige la misma red que indicó el destinatario.**\n5. **Ingresa el monto y revisa.** La pantalla muestra la comisión de red.\n6. **Confirma.** La transferencia por lo general se completa en menos de un minuto.\n7. **Avísale al destinatario,** y comparte el enlace de la transacción para que pueda verla."
+    },
+    {
+      "id": "the-mistakes",
+      "heading": "Los errores que hacen perder dinero",
+      "body": "Todos estos son comunes y ninguno se puede deshacer.",
+      "table": {
+        "head": [
+          "Error",
+          "Qué pasa",
+          "Cómo evitarlo"
+        ],
+        "rows": [
+          [
+            "Red equivocada",
+            "Los USDC van a un lugar al que el destinatario no puede acceder",
+            "Acuerda la red de forma explícita, todas las veces"
+          ],
+          [
+            "Una dirección cambiada",
+            "Un malware cambia la dirección copiada por la de un ladrón",
+            "Revisa los primeros y los últimos caracteres después de pegar"
+          ],
+          [
+            "Sin moneda para la comisión",
+            "El pago no se envía",
+            "Ten un poco de la moneda de la red, o usa un servicio que pague la comisión"
+          ],
+          [
+            "Enviar a un exchange sin una nota obligatoria",
+            "El depósito no se acredita",
+            "Lee las instrucciones de depósito del exchange"
+          ],
+          [
+            "Pagarle a un desconocido por adelantado",
+            "Se queda con el dinero y no envía nada",
+            "Usa un pago que espera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "send-a-test-first",
+      "heading": "Envía primero una prueba pequeña",
+      "body": "Para cualquier pago importante, a una dirección que no hayas usado antes, envía primero un dólar y pídele al destinatario que confirme que llegó. Cuesta una segunda comisión de red y unos minutos, y detecta una dirección o una red equivocada antes de que se mueva el dinero de verdad."
+    },
+    {
+      "id": "two-easier-ways",
+      "heading": "Dos formas más fáciles",
+      "body": "Si los pasos de arriba te parecen mucho pedirle a la otra persona, hay formas de evitarlos.\n\n- **Págale a un correo electrónico.** Con Stabledrop puedes pagarle a alguien conociendo solo su correo. El correo lleva a una billetera que le pertenece, y ninguno de los dos necesita la moneda propia de la red, porque la comisión se paga por ustedes. Consulta [paga por correo](/how-it-works/pay-by-email-and-gasless).\n- **Usa un enlace de pago.** El destinatario crea una solicitud y te envía un enlace. La dirección, la red y el monto ya vienen completos, así que no hay nada que escribir mal.\n\nLas dos también pueden retener el pago hasta una fecha, para que puedas abrir una disputa si lo que pagaste no llega."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-network-should-i-send-usdc-on",
+      "q": "¿Por qué red debo enviar USDC?",
+      "a": "Por la que el destinatario te diga que puede recibir. No hay una respuesta correcta para todos, solo la que ustedes dos acuerden."
+    },
+    {
+      "id": "how-much-does-it-cost-to-send-usdc",
+      "q": "¿Cuánto cuesta enviar USDC?",
+      "a": "Una comisión de red que depende de la red: fracciones de centavo en algunas, más en otras. Los exchanges pueden sumar un cargo por retiro."
+    },
+    {
+      "id": "how-long-does-it-take",
+      "q": "¿Cuánto tarda una transferencia de USDC?",
+      "a": "Por lo general de segundos a un minuto una vez enviada. Un exchange puede tardar más en procesar primero el retiro."
+    },
+    {
+      "id": "how-do-i-receive-usdc",
+      "q": "¿Cómo recibo USDC?",
+      "a": "Dale a quien envía la dirección de tu billetera y la red. Con Stabledrop puedes darle tu correo electrónico en su lugar."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Pagarle a alguien por correo",
+      "href": "/how-it-works/pay-by-email-and-gasless"
+    },
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    }
+  ],
+  "related": [
+    "/how-it-works/pay-by-email-and-gasless",
+    "/guides/usdc-vs-usdt",
+    "/guides/stablecoin-payments"
+  ],
+  "updated": "2026-12-14"
+}

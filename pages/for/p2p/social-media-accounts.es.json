@@ -1,0 +1,124 @@
+{
+  "search": "escrow para cuenta de redes sociales",
+  "seo": {
+    "title": "Alternativa al escrow para cuentas de redes sociales | Stabledrop",
+    "description": "¿Vendes una cuenta de Instagram, TikTok o YouTube? El comprador paga a un contrato y se libera cuando el traspaso está completo y se mantuvo. Comisión de 1%.",
+    "keywords": "escrow para cuenta de redes sociales, escrow de cuentas de redes sociales, escrow para cuenta de instagram, forma segura de vender una cuenta de redes sociales"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Cuentas de redes sociales",
+      "href": "/for/p2p/social-media-accounts"
+    }
+  ],
+  "eyebrow": "Para tratos privados",
+  "heading": "Una alternativa al escrow para la venta de cuentas de redes sociales",
+  "lead": "Vender una cuenta de redes sociales es un traspaso en varias partes: el inicio de sesión, la dirección de correo que está detrás, el número de teléfono y, a veces, una página o un canal con sus propios propietarios. Un comprador que paga antes de que todas hayan pasado a sus manos puede perder la cuenta. Con un pago protegido de Stabledrop, el comprador paga primero a un contrato, y el vendedor cobra en una fecha fijada para después de que el traspaso esté completo y haya tenido tiempo de mantenerse. Cuesta 1%.",
+  "sections": [
+    {
+      "id": "what-a-complete-handover-is",
+      "heading": "Qué es en realidad un traspaso completo",
+      "body": "Una cuenta la controla todo aquello que pueda restablecer su contraseña. Hasta que cada una de estas partes haya pasado al comprador, el vendedor todavía puede volver a entrar.",
+      "table": {
+        "head": [
+          "Parte",
+          "Por qué importa",
+          "Cuándo está hecho"
+        ],
+        "rows": [
+          [
+            "Contraseña",
+            "La obvia, y la menos importante",
+            "El comprador fijó una nueva"
+          ],
+          [
+            "Dirección de correo de la cuenta",
+            "Aquí llegan los restablecimientos de contraseña",
+            "Es la dirección del propio comprador, confirmada"
+          ],
+          [
+            "Número de teléfono",
+            "Se usa para códigos de inicio de sesión y para la recuperación",
+            "Se quitó el número del vendedor"
+          ],
+          [
+            "Verificación en dos pasos",
+            "Un autenticador en el teléfono del vendedor sigue funcionando",
+            "Restablecida y configurada en el dispositivo del comprador"
+          ],
+          [
+            "Cuentas vinculadas y dispositivos con sesión iniciada",
+            "Un perfil vinculado o una sesión antigua puede restaurar el acceso",
+            "Todo desvinculado y con la sesión cerrada"
+          ],
+          [
+            "Roles de la página o del canal",
+            "Un segundo propietario o administrador puede quitar al comprador",
+            "El comprador es el único propietario"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "setting-the-payout-date",
+      "heading": "Cómo fijar la fecha de cobro",
+      "body": "Algunas plataformas demoran los cambios a propósito. Un cambio de dirección de correo o de propietario puede tardar días en volverse definitivo, y durante un tiempo el propietario anterior puede tener la posibilidad de deshacerlo.\n\nPor eso la fecha de cobro debe caer después de que haya vencido la última de esas demoras, con unos días de margen. Pregúntale al vendedor cuánto tarda cada cambio en la plataforma en cuestión y súmalos. De siete a catorce días sirve para la mayoría de las ventas; una cuenta con un propietario recién designado en una página de empresa puede necesitar más.\n\nHasta esa fecha el comprador puede abrir una disputa. Después, la venta es definitiva."
+    },
+    {
+      "id": "checking-what-you-are-buying",
+      "heading": "Revisar lo que estás comprando",
+      "body": "Un pago protegido cuida el dinero, no la valoración. Antes de pagar, el comprador debería mirar cuánto vale realmente una audiencia.\n\n- **Seguidores que sean reales.** Los saltos repentinos en el historial de seguidores y una interacción baja sugieren seguidores comprados.\n- **Alcance que todavía exista.** Pide estadísticas recientes, compartidas en pantalla en vivo, no como capturas de pantalla.\n- **Un historial limpio.** Las infracciones, las restricciones y las suspensiones pasadas viajan con la cuenta.\n- **Ingresos que se transfieran.** La monetización suele estar atada a la identidad de una persona y no se va a mover con el inicio de sesión.\n\nEscribe las cifras prometidas en la descripción del pago, para que haya algo que exigirle al vendedor."
+    },
+    {
+      "id": "platform-rules",
+      "heading": "Reglas de las plataformas",
+      "body": "La mayoría de las redes sociales dice en sus términos que las cuentas no se pueden vender ni transferir, y una cuenta que cambia de manos puede ser restringida o eliminada si la plataforma lo nota. El comprador y el vendedor asumen ese riesgo por su cuenta, y deberían acordar quién lo asume si ocurre durante el plazo.\n\nEl pago queda retenido en una bóveda a la que Stabledrop no puede acceder. Stabledrop no participa en la transferencia de la cuenta y no tiene relación con ninguna plataforma."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-an-escrow-for-social-media-accounts",
+      "q": "¿Existe un servicio de escrow para cuentas de redes sociales?",
+      "a": "Algunos marketplaces e intermediarios ofrecen uno reteniendo el dinero del comprador. Un pago protegido es una alternativa en la que nadie lo retiene: un contrato le paga al vendedor en la fecha acordada."
+    },
+    {
+      "id": "when-is-the-seller-paid",
+      "q": "¿Cuándo cobra el vendedor?",
+      "a": "En la fecha de cobro, automáticamente, salvo que el comprador haya abierto una disputa. El vendedor puede ver desde el principio que el dinero está comprometido."
+    },
+    {
+      "id": "what-if-the-buyer-claims-it-failed",
+      "q": "¿Qué pasa si el comprador se queda con la cuenta y abre una disputa de todos modos?",
+      "a": "Una disputa no le da el dinero al comprador. Lo congela hasta que dos de entre el comprador, el vendedor y el Tercer Votante se pongan de acuerdo. Guarda un registro de cada paso del traspaso."
+    },
+    {
+      "id": "can-you-legally-sell-an-account",
+      "q": "¿Puedo vender mi cuenta?",
+      "a": "Por lo general va contra los términos de la propia plataforma, y eso es un asunto entre tú y la plataforma. Revísalos antes de publicarla."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Todos los tratos privados",
+      "href": "/for/p2p"
+    }
+  ],
+  "related": [
+    "/for/p2p/game-accounts",
+    "/for/p2p/domains-and-websites",
+    "/for/p2p"
+  ],
+  "updated": "2026-12-14"
+}

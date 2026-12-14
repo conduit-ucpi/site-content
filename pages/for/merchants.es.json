@@ -1,0 +1,131 @@
+{
+  "search": "pasarela de pagos cripto para ecommerce",
+  "seo": {
+    "title": "Pasarela de pagos cripto para ecommerce, sin contracargos",
+    "description": "Acepta pagos con stablecoins en tu tienda por 1%. Sin solicitud, sin reserva y sin contracargos: el comprador puede disputar antes de la fecha de cobro, no después.",
+    "keywords": "pasarela de pagos cripto para ecommerce, aceptar pagos con stablecoins, pasarela de pagos con stablecoins, checkout cripto para tienda en línea"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Una pasarela de pagos cripto para ecommerce, sin contracargos",
+  "lead": "Stabledrop le permite a una tienda en línea cobrar en stablecoins por 1%, sin nada que solicitar. Tu cliente paga USDC o USDT a un contrato, y tú cobras automáticamente en la fecha de cobro. El cliente puede abrir una disputa antes de esa fecha, lo que le da la protección que espera de una tarjeta. Después, el dinero es tuyo y no te lo pueden quitar.",
+  "sections": [
+    {
+      "id": "what-you-get",
+      "heading": "Lo que obtiene una tienda",
+      "body": "- **Sin contracargos.** Una disputa solo se puede abrir antes de la fecha de cobro, y congela los fondos sin quitártelos.\n- **Sin solicitud.** No hay evaluación de riesgo, porque nunca tenemos tu dinero. Una dirección de correo basta para empezar.\n- **Sin reserva y sin cuenta que congelar.** Cada venta es su propio contrato. Tus fondos están en ese contrato o en tu billetera.\n- **Un solo precio.** 1% por venta con un mínimo de $0.30. Sin cuota mensual, y nosotros pagamos las comisiones de red.\n- **Clientes que pueden confiar en una tienda nueva.** Saben que el dinero no te llega hasta la fecha de cobro."
+    },
+    {
+      "id": "what-the-customer-sees",
+      "heading": "Lo que ve tu cliente",
+      "body": "1. Elige pagar con stablecoins en tu checkout.\n2. Inicia sesión con su correo o con Google. Si no tiene billetera, se le crea una, y le pertenece.\n3. Ve el monto, tu tienda y la fecha de cobro, y confirma.\n4. Si no tiene USDC ni USDT, el checkout enlaza a formas de comprar con tarjeta o transferencia bancaria.\n\nNunca necesita ETH para las comisiones de red y nunca escribe un número de tarjeta. [Las demos](/demos) muestran el flujo en una tienda real."
+    },
+    {
+      "id": "ways-to-add-it",
+      "heading": "Formas de agregarlo a tu tienda",
+      "body": "Elige la que corresponda a cómo está construida tu tienda.",
+      "table": {
+        "head": [
+          "Tu tienda",
+          "Cómo agregar Stabledrop",
+          "Por dónde empezar"
+        ],
+        "rows": [
+          [
+            "Cualquier sitio web",
+            "Un script y un botón de pago",
+            "[Checkout con stablecoins](/for/merchants/stablecoin-checkout)"
+          ],
+          [
+            "Quieres el camino más rápido a USDC",
+            "Una configuración paso a paso",
+            "[Checkout con USDC](/for/merchants/usdc-checkout)"
+          ],
+          [
+            "Shopify o WordPress",
+            "Un plugin",
+            "[Plugins](/plugins)"
+          ],
+          [
+            "Sin sitio web",
+            "Envía una solicitud de pago por correo",
+            "[Solicitar un pago](/create)"
+          ],
+          [
+            "Tu propia plataforma",
+            "La API",
+            "[Guía de integración](/integrate)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "who-it-suits",
+      "heading": "Las tiendas a las que más les sirve",
+      "body": "- **Tiendas que venden productos legales que los procesadores de tarjetas clasifican como de alto riesgo.** Sin evaluación de riesgo no hay solicitud que te rechacen ni cuenta que te cierren.\n- **Tiendas afectadas por contracargos y fraude amistoso.** El plazo de disputa se cierra en la fecha de cobro, y una disputa no te cuesta ninguna comisión.\n- **Tiendas que venden a otros países.** Un cliente en cualquier lugar paga de la misma manera, sin tarjetas rechazadas por transacciones en el extranjero.\n- **Tiendas nuevas sin historial comercial.** Puedes cobrar desde el primer día, y un cliente que compra por primera vez tiene una razón para confiar en ti.\n\nA la que menos le sirve es a una tienda cuyos clientes nunca han usado una stablecoin y cuyo procesamiento de tarjetas funciona bien. No hay ningún problema en ofrecerlo a la par, pero no esperes que ahí reemplace a las tarjetas."
+    },
+    {
+      "id": "the-catch",
+      "heading": "La contra",
+      "body": "Tus clientes pagan en stablecoins. Algunos ya las tienen, y el checkout ayuda al resto a conseguirlas, pero un cliente que no quiera usar una stablecoin no puede pagar de esta forma.\n\nAsí que trátalo como una forma de pago adicional, no como un reemplazo de las tarjetas, salvo que las tarjetas no estén a tu alcance. Donde más rápido se gana su lugar es en las tiendas que pierden dinero por contracargos, venden a otros países o a las que un procesador les retuvo los fondos."
+    },
+    {
+      "id": "the-numbers",
+      "heading": "Los números",
+      "body": "En una venta de $100 te quedas con $99. No hay ningún cargo adicional por transacción, ninguna comisión por contracargo y nada retenido. [Precios](/pricing) lo compara línea por línea con el procesamiento de tarjetas, y la [calculadora de ahorro](/merchant-savings-calculator) lo calcula para tus propios volúmenes."
+    }
+  ],
+  "faq": [
+    {
+      "id": "do-i-need-approval",
+      "q": "¿Necesito que me aprueben para aceptar pagos?",
+      "a": "No. No hay solicitud, verificación de crédito ni periodo de espera. Nunca tenemos tus fondos, así que no hay nada cuyo riesgo debamos evaluar."
+    },
+    {
+      "id": "when-do-i-get-paid",
+      "q": "¿Cuándo cobro?",
+      "a": "En la fecha de cobro fijada para la venta, automáticamente. Tú eliges cuántos días después de la compra es."
+    },
+    {
+      "id": "can-a-customer-reverse-a-payment",
+      "q": "¿Puede un cliente revertir un pago?",
+      "a": "Puede abrir una disputa antes de la fecha de cobro, lo que congela los fondos hasta que ustedes dos acuerden un reparto o un Tercer Votante lo resuelva. Después de la fecha de cobro no hay forma de recuperar el dinero."
+    },
+    {
+      "id": "how-do-i-get-dollars",
+      "q": "¿Cómo convierto las stablecoins en dinero en mi banco?",
+      "a": "A través de un exchange. [Las preguntas frecuentes](/faq#how-do-i-turn-stablecoins) explican el camino habitual y su costo."
+    },
+    {
+      "id": "which-stablecoins",
+      "q": "¿Con qué stablecoins pueden pagar los clientes?",
+      "a": "USDC o USDT, en Base. Cada una vale un dólar estadounidense."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Agregar un checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Ver las demos",
+      "href": "/demos"
+    }
+  ],
+  "related": [
+    "/for/merchants/stablecoin-checkout",
+    "/for/merchants/usdc-checkout",
+    "/how-it-works/buyer-protection",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

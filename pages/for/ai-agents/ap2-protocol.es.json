@@ -1,0 +1,114 @@
+{
+  "search": "protocolo ap2",
+  "seo": {
+    "title": "El protocolo AP2 y una liquidación que funciona | Stabledrop",
+    "description": "Qué es el protocolo AP2, qué hacen sus mandatos y recibos, y cómo Stabledrop liquida un pago en un contrato y devuelve un recibo en el formato de AP2.",
+    "keywords": "protocolo ap2, mandatos ap2, protocolo de pagos de agentes, recibo ap2, implementación de ap2"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Protocolo AP2",
+      "href": "/for/ai-agents/ap2-protocol"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "El protocolo AP2 en términos simples, y dónde encaja la liquidación",
+  "lead": "AP2, el Agent Payments Protocol, es un estándar para demostrar que un agente de IA tenía permiso para hacer una compra. Describe mandatos firmados que registran lo que una persona pidió y aprobó, y un recibo de lo que ocurrió. No mueve dinero y no dice qué pasa si la compra fue un error. Stabledrop es un servicio de liquidación que encaja por debajo: pone el pago en un contrato con un plazo de disputa y devuelve un recibo en el formato de AP2.",
+  "sections": [
+    {
+      "id": "the-problem-ap2-solves",
+      "heading": "El problema que resuelve AP2",
+      "body": "Cuando una persona hace clic en \"comprar\", el comercio y el banco pueden suponer que la persona quiso hacerlo. Cuando lo hace un agente, nadie puede. ¿Le dijeron al agente que comprara esto? ¿Hasta qué precio? ¿A este vendedor?\n\nAP2 responde con pruebas. Las instrucciones y aprobaciones de una persona se registran como mandatos, cada uno firmado, para que cualquiera más adelante en la cadena pueda comprobarlos sin fiarse de la palabra del agente."
+    },
+    {
+      "id": "mandates-and-receipts",
+      "heading": "Mandatos y recibos",
+      "body": "El protocolo se construye con unos pocos objetos firmados.",
+      "table": {
+        "head": [
+          "Objeto",
+          "Qué registra",
+          "Quién se apoya en él"
+        ],
+        "rows": [
+          [
+            "Mandato de intención",
+            "Lo que la persona le pidió al agente que hiciera, y dentro de qué límites",
+            "El comercio, para saber que el agente tiene autoridad"
+          ],
+          [
+            "Mandato de checkout",
+            "La compra concreta que se aprobó",
+            "El proveedor de pagos, para saber qué se está pagando"
+          ],
+          [
+            "Mandato de pago",
+            "El pago en sí, vinculado a ese checkout",
+            "Quien liquide el pago"
+          ],
+          [
+            "Recibo",
+            "Que el pago se completó o falló",
+            "Todos, después"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-is-missing",
+      "heading": "Lo que el protocolo deja abierto",
+      "body": "AP2 estandariza quién autorizó qué. Se detiene en la liquidación. Un recibo puede decir \"success\" o \"error\", y ninguno de los dos deja lugar para \"pagado, pero el comprador todavía puede objetar\".\n\nEso importa porque tener autoridad no es lo mismo que un buen resultado. Un agente puede tener un mandato perfectamente válido y aun así comprar algo que nunca llega. Con una tarjeta por debajo, las reglas de contracargo de la tarjeta cubren ese vacío. Con una stablecoin por debajo, nada lo cubre, salvo que se haga esperar al pago."
+    },
+    {
+      "id": "how-stabledrop-fits",
+      "heading": "Cómo encaja Stabledrop debajo de AP2",
+      "body": "Stabledrop toma un pago y lo liquida en un contrato sin custodia en Base que una persona designada puede disputar durante un período establecido. Luego firma una declaración de lo que ocurrió en el formato de recibo de AP2, de modo que el software que ya verifica recibos de AP2 la lee sin cambios.\n\nVale la pena conocer dos detalles si vas a construir sobre esto.\n\n- **La dirección de pago sale de los términos.** El token, el comprador, el vendedor, el monto, la fecha de cobro y el Tercer Votante determinan la dirección, así que un pagador puede firmar para un destino antes de que exista algo ahí.\n- **Verificar los mandatos te toca a ti.** Stabledrop no comprueba una cadena de mandatos. Si pasas una, comprobarla sigue siendo tarea de quien llama.\n\nLa [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc) tiene los formatos de la solicitud y del recibo, y el servicio es de código abierto."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-the-ap2-protocol",
+      "q": "¿Qué es el protocolo AP2?",
+      "a": "El Agent Payments Protocol: un estándar abierto, publicado por Google con socios del sector de pagos, para demostrar qué autorizó una persona a comprar a un agente de IA."
+    },
+    {
+      "id": "does-ap2-move-money",
+      "q": "¿AP2 mueve dinero?",
+      "a": "No. Lleva la autorización y el recibo. El pago en sí se hace con una tarjeta, una transferencia bancaria o una transferencia de stablecoins."
+    },
+    {
+      "id": "what-is-a-mandate",
+      "q": "¿Qué es un mandato de AP2?",
+      "a": "Un registro firmado de consentimiento: lo que la persona pidió, el checkout que aprobó o el pago que siguió."
+    },
+    {
+      "id": "can-an-ap2-payment-be-disputed",
+      "q": "¿Se puede disputar un pago de AP2?",
+      "a": "El protocolo no tiene un paso de disputa. Que un pago se pueda disputar depende de cómo se liquidó. Si se liquidó a través de Stabledrop, se puede, hasta la fecha de cobro."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo pagan los agentes con Stabledrop",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "x402 frente a AP2",
+      "href": "/for/ai-agents/x402-vs-ap2"
+    }
+  ],
+  "related": [
+    "/for/ai-agents/x402-vs-ap2",
+    "/for/ai-agents/mcp-payments",
+    "/for/ai-agents/agent-payment-disputes"
+  ],
+  "updated": "2026-12-14"
+}

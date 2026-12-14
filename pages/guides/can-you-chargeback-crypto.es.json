@@ -1,0 +1,104 @@
+{
+  "search": "se puede hacer un contracargo en cripto",
+  "seo": {
+    "title": "¿Hay contracargos en cripto? Qué es posible | Stabledrop",
+    "description": "No puedes hacer un contracargo de una transferencia cripto. Quizá puedas disputar el pago con tarjeta o banco con el que compraste la cripto. Qué logra cada vía.",
+    "keywords": "contracargo en cripto, se puede hacer un contracargo en cripto, disputar transacciones cripto, reembolso de transacciones cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "¿Hay contracargos en cripto?",
+      "href": "/guides/can-you-chargeback-crypto"
+    }
+  ],
+  "eyebrow": "Guía",
+  "heading": "¿Hay contracargos en cripto? No para la transferencia, a veces para la compra",
+  "lead": "No puedes hacer un contracargo de una transferencia cripto: un contracargo es un proceso de las redes de tarjetas, y en una transferencia entre billeteras no interviene ninguna red de tarjetas. Lo que a veces sí puedes disputar es el pago con tarjeta o por banco que usaste para comprar la cripto en primer lugar, y solo en casos limitados. Esta guía separa las dos cosas, porque confundirlas es como la gente pierde tiempo, y dinero en estafas de \"recuperación\".",
+  "sections": [
+    {
+      "id": "two-different-payments",
+      "heading": "Dos pagos distintos",
+      "body": "Comprar algo con cripto suele implicar dos pasos, y sus reglas son completamente distintas.",
+      "table": {
+        "head": [
+          "Paso",
+          "Qué es",
+          "¿Se puede disputar?"
+        ],
+        "rows": [
+          [
+            "1. Compras cripto en un exchange con una tarjeta o una transferencia bancaria",
+            "Un pago común al exchange",
+            "A través del emisor de tu tarjeta o de tu banco, en casos limitados"
+          ],
+          [
+            "2. Le envías esa cripto a alguien",
+            "Una transferencia en una blockchain",
+            "No. No hay nadie ante quien disputarla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disputing-the-purchase",
+      "heading": "Disputar el pago con tarjeta a un exchange",
+      "body": "Una disputa de tarjeta cubre la transacción entre tú y el exchange. Si tu tarjeta se usó sin tu permiso, o el exchange tomó tu dinero y nunca te dio la cripto, tienes un caso.\n\nSi el exchange entregó la cripto y después tú se la enviaste a un estafador, el exchange hizo aquello por lo que pagaste. Los emisores de tarjetas por lo general rechazan esas disputas, y los exchanges pueden cerrar las cuentas de los clientes que las abren. Las reglas varían según el país y el emisor, así que pregúntale al tuyo, pero no cuentes con ello."
+    },
+    {
+      "id": "if-you-have-been-scammed",
+      "heading": "Si te estafaron",
+      "body": "- **Repórtalo rápido** a tu banco o al emisor de tu tarjeta, al exchange que usaste, y a la policía o al servicio de denuncia de fraudes de tu país. La rapidez importa si todavía se puede detener algo.\n- **Guarda los datos de la transacción:** direcciones, montos, fechas y todos los mensajes.\n- **No le pagues a nadie para recuperarlo.** Los servicios de recuperación que piden una comisión por adelantado son una segunda estafa dirigida a personas que acaban de perder dinero.\n- **Espera honestidad sobre las probabilidades.** Los fondos enviados a la billetera de un estafador rara vez se recuperan."
+    },
+    {
+      "id": "protection-you-arrange-in-advance",
+      "heading": "La protección que funciona se acuerda de antemano",
+      "body": "Como después no se puede hacer nada, la pregunta útil es cómo pagar para que no haga falta un contracargo. Un pago a un contrato con una fecha de cobro le da al comprador un plazo para abrir una disputa antes de que el vendedor cobre. Durante ese plazo una disputa congela los fondos; después, el pago es definitivo para ambas partes.\n\nNo es un contracargo. Ocurre antes de que el dinero siga su camino, no cuesta ninguna comisión, y se resuelve entre el comprador, el vendedor y un Tercer Votante en lugar de resolverlo un banco. [Protección al comprador](/how-it-works/buyer-protection) lo explica completo."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-you-dispute-a-crypto-transaction",
+      "q": "¿Se puede disputar una transacción cripto?",
+      "a": "La transferencia en sí, no. No hay ninguna autoridad que pueda revertirla. Quizá puedas disputar la forma en que le pagaste al exchange, en circunstancias limitadas."
+    },
+    {
+      "id": "can-crypto-transactions-be-refunded",
+      "q": "¿Se pueden reembolsar las transacciones cripto?",
+      "a": "Solo si la persona que recibió los fondos los devuelve."
+    },
+    {
+      "id": "will-my-bank-refund-a-crypto-scam",
+      "q": "¿Mi banco me va a reembolsar si me estafaron?",
+      "a": "A veces, según las reglas de tu país y cómo pagaste. Repórtalo de inmediato y pregunta, pero muchos de esos reclamos se rechazan."
+    },
+    {
+      "id": "is-there-crypto-with-buyer-protection",
+      "q": "¿Hay una forma de pagar en cripto con protección al comprador?",
+      "a": "Sí, si el pago se hace a un contrato que espera antes de pagarle al vendedor. Consulta [Protección al comprador](/how-it-works/buyer-protection)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo funciona la protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    },
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    }
+  ],
+  "related": [
+    "/guides/can-stablecoin-payments-be-reversed",
+    "/compare/direct-crypto-transfers",
+    "/guides/glossary/chargeback"
+  ],
+  "updated": "2026-12-14"
+}

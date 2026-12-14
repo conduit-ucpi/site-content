@@ -1,0 +1,99 @@
+{
+  "search": "guías de pagos con stablecoins",
+  "seo": {
+    "title": "Guías de pagos con stablecoins y cómo protegerlos | Stabledrop",
+    "description": "Guías en lenguaje sencillo sobre pagos con stablecoins: si se pueden revertir, cómo enviar USDC, USDC frente a USDT y un glosario de los términos que encontrarás.",
+    "keywords": "guías de pagos con stablecoins, pagos con stablecoins explicados, guía de usdc, guía de protección de pagos cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    }
+  ],
+  "eyebrow": "Guías",
+  "heading": "Guías sobre los pagos con stablecoins y cómo protegerlos",
+  "lead": "Estas guías responden las preguntas que la gente se hace antes de hacer o aceptar un pago con stablecoins. Cada una da primero la respuesta general, así que es útil uses o no Stabledrop alguna vez, y después dice dónde encaja un pago protegido. El glosario explica los términos que se usan en todo el sitio.",
+  "sections": [
+    {
+      "id": "the-guides",
+      "heading": "Las guías",
+      "body": "Empieza por la pregunta que sea la tuya. La primera es la introducción general, y cada una de las demás toma una pregunta que la gente se hace antes de hacer o aceptar un pago. Ninguna da por hecho que ya hayas usado una stablecoin, y cada una termina señalando la página de este sitio que trata el lado práctico.",
+      "table": {
+        "head": [
+          "Pregunta",
+          "Guía"
+        ],
+        "rows": [
+          [
+            "¿Qué son los pagos con stablecoins y cómo funcionan?",
+            "[Pagos con stablecoins](/guides/stablecoin-payments)"
+          ],
+          [
+            "¿Se puede revertir un pago con stablecoins?",
+            "[¿Se puede revertir un pago con stablecoins?](/guides/can-stablecoin-payments-be-reversed)"
+          ],
+          [
+            "¿Puedo pedir un contracargo de un pago cripto?",
+            "[¿Hay contracargos en cripto?](/guides/can-you-chargeback-crypto)"
+          ],
+          [
+            "¿Cómo le envío USDC a alguien?",
+            "[Cómo enviar USDC](/guides/how-to-send-usdc)"
+          ],
+          [
+            "¿Cuál debo usar, USDC o USDT?",
+            "[USDC frente a USDT](/guides/usdc-vs-usdt)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "the-glossary",
+      "heading": "El glosario",
+      "body": "Definiciones breves de los términos que aparecen cuando un pago queda retenido hasta una fecha: [plazo de disputa](/guides/glossary/dispute-window), [Tercer Votante](/guides/glossary/third-voter), [pago sin custodia](/guides/glossary/non-custodial-payment), [escrow con contrato inteligente](/guides/glossary/smart-contract-escrow), [contracargo](/guides/glossary/chargeback), [pago sin gas](/guides/glossary/gasless-payment) y [solicitud de pago](/guides/glossary/payment-request). El [índice del glosario](/guides/glossary) los enumera todos."
+    },
+    {
+      "id": "how-these-are-written",
+      "heading": "Cómo están escritas",
+      "body": "Cada guía está escrita para que se pueda comprobar. Donde aparece una cifra sobre otra empresa en cualquier parte de este sitio, se leyó en la página publicada por esa misma empresa y lleva fecha. Donde algo es nuestro propio juicio, lo dice. Nada de lo que hay aquí es asesoría legal, fiscal ni de inversión.\n\nSi encuentras un error, escribe a [info@stabledrop.me](mailto:info@stabledrop.me) y se corregirá.\n\nLas guías son breves a propósito. Cada una responde su pregunta en el primer párrafo, así que puedes dejar de leer en cuanto tengas lo que viniste a buscar, y el detalle que sigue está ahí para quien quiera comprobar el razonamiento."
+    }
+  ],
+  "faq": [
+    {
+      "id": "who-writes-these",
+      "q": "¿Quién escribe estas guías?",
+      "a": "Stabledrop, el servicio que opera pagos protegidos en Base. Las guías explican el tema en general y dicen con claridad dónde entra nuestro propio producto."
+    },
+    {
+      "id": "are-the-guides-advice",
+      "q": "¿Las guías son asesoría financiera?",
+      "a": "No. Explican cómo funcionan los pagos. Para decisiones sobre impuestos, leyes o inversiones, consulta a un profesional."
+    },
+    {
+      "id": "where-do-i-start",
+      "q": "¿Por dónde empiezo si soy nuevo en las stablecoins?",
+      "a": "Por [pagos con stablecoins](/guides/stablecoin-payments), y después [cómo enviar USDC](/guides/how-to-send-usdc)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo funciona Stabledrop",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Preguntas frecuentes",
+      "href": "/faq"
+    }
+  ],
+  "related": [
+    "/guides/stablecoin-payments",
+    "/guides/can-stablecoin-payments-be-reversed",
+    "/guides/glossary"
+  ],
+  "updated": "2026-12-14"
+}

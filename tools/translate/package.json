@@ -1,0 +1,16 @@
+{
+  "name": "site-content-translate",
+  "private": true,
+  "type": "module",
+  "description": "Writes the Spanish of a changed landing page. Run by hand: nothing runs it automatically.",
+  "scripts": {
+    "test": "node --test",
+    "translate": "node translate.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.20.0"
+  }
+}

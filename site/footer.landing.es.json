@@ -1,0 +1,39 @@
+{
+  "line": "© 2026 Conduit UCPI · {brand} · Pagos protegidos en Base · N.º de empresa 880319.",
+  "links": [
+    {
+      "label": "Código abierto",
+      "href": "https://github.com/conduit-ucpi/contracts",
+      "external": true
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    },
+    {
+      "label": "Preguntas frecuentes",
+      "href": "/faq"
+    },
+    {
+      "label": "Integraciones",
+      "href": "/plugins"
+    },
+    {
+      "label": "API y MCP",
+      "href": "/plugins#mcp"
+    },
+    {
+      "label": "Términos del servicio",
+      "href": "/terms-of-service"
+    },
+    {
+      "label": "Política de privacidad",
+      "href": "/privacy-policy"
+    },
+    {
+      "label": "info@stabledrop.me",
+      "href": "mailto:info@stabledrop.me"
+    }
+  ],
+  "cookieSettings": "Configuración de cookies"
+}

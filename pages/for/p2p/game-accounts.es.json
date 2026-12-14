@@ -1,0 +1,85 @@
+{
+  "search": "escrow para cuentas de juegos",
+  "seo": {
+    "title": "Alternativa al escrow para cuentas de juegos | Stabledrop",
+    "description": "¿Compras o vendes una cuenta de juego? El comprador paga a un contrato, y el vendedor cobra cuando la entrega tuvo tiempo de demostrar que se sostiene. 1%.",
+    "keywords": "escrow para cuentas de juegos, intermediario para cuentas de juegos, forma segura de comprar una cuenta de juego, protección al intercambiar cuentas de juegos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Cuentas de juegos",
+      "href": "/for/p2p/game-accounts"
+    }
+  ],
+  "eyebrow": "Para tratos privados",
+  "heading": "Una alternativa al escrow para cuentas de juegos: el vendedor cobra cuando la entrega se sostiene",
+  "lead": "El riesgo al comprar una cuenta de juego no es que el vendedor no la entregue. Es que la recupere una semana después mediante la recuperación de cuenta del editor del juego. Un pago protegido de Stabledrop está pensado para eso. El comprador paga a un contrato, el vendedor entrega la cuenta, y el dinero se libera solo en una fecha de cobro fijada con suficiente anticipación para mostrar que la entrega se sostuvo. La comisión es del 1%.",
+  "sections": [
+    {
+      "id": "the-pullback",
+      "heading": "El riesgo real: que el vendedor recupere la cuenta",
+      "body": "Una cuenta de juego está ligada a su dirección de correo original y muchas veces a los datos de pago de la persona que la creó. Quien tenga esos datos normalmente puede convencer al equipo de soporte del editor de que es el dueño legítimo, incluso después de vender el acceso.\n\nPor eso pagar al momento de la entrega no protege a nadie. El comprador prueba el acceso, ve los personajes y el inventario, paga, y pierde la cuenta días después. Un intermediario que libera el dinero en cuanto el comprador dice \"funciona\" no ofrece nada contra eso."
+    },
+    {
+      "id": "a-sale-step-by-step",
+      "heading": "Una venta, paso a paso",
+      "body": "La venta de una cuenta por $350 podría transcurrir así.\n\n1. El vendedor solicita $350 con una fecha de cobro a catorce días.\n2. El comprador pone los fondos. El vendedor ve que el dinero está comprometido.\n3. El vendedor entrega el acceso, la cuenta de correo original si es parte de la venta, y los códigos de recuperación que haya.\n4. El comprador cambia la contraseña, el correo y la verificación en dos pasos, y elimina los métodos de pago guardados.\n5. Durante dos semanas el comprador juega. Si alguien reclama la cuenta, abre una disputa y los fondos quedan congelados.\n6. El día catorce, sin disputa, el vendedor recibe $346.50.\n\nEl período de espera es la protección. Acuerden su duración antes de que cualquiera de los dos haga algo."
+    },
+    {
+      "id": "what-to-agree-first",
+      "heading": "Qué acordar antes de pagar",
+      "body": "La mayoría de las disputas nace de cosas que nadie dejó por escrito. Pon esto en la descripción del pago o en mensajes que ambos conserven.\n\n- **Qué se incluye exactamente:** la cuenta del juego, la dirección de correo que hay detrás, las cuentas de plataformas vinculadas.\n- **Qué contiene la cuenta:** rango, objetos, moneda, con capturas de pantalla tomadas ese día.\n- **La fecha de cobro,** y que el comprador abrirá una disputa si pierde el acceso antes de ella.\n- **Qué pasa si el editor del juego bloquea la cuenta** durante el plazo.\n\nSi alguna vez hace falta un Tercer Votante, este registro es lo que va a mirar."
+    },
+    {
+      "id": "the-rules-of-the-game",
+      "heading": "Algo que debes saber primero",
+      "body": "Muchos editores prohíben vender o transferir cuentas en sus términos del servicio, y pueden suspender una cuenta si descubren que cambió de manos. Ese riesgo es de ustedes dos. Un pago protegido no puede eliminarlo, y una disputa sobre un bloqueo es más difícil de resolver que una sobre una cuenta recuperada, así que acuerden de antemano quién lo asume.\n\nStabledrop no retiene ni transfiere la cuenta. Retiene el dinero."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-long-should-the-payout-date-be",
+      "q": "¿Cuánto debe esperar el comprador antes de que el vendedor cobre?",
+      "a": "Lo suficiente para que un intento de recuperación se haga visible. Lo habitual es de una a dos semanas. Las dos partes lo acuerdan antes de que el comprador pague."
+    },
+    {
+      "id": "what-if-the-seller-takes-it-back",
+      "q": "¿Qué pasa si el vendedor recupera la cuenta?",
+      "a": "Abre una disputa antes de la fecha de cobro. Los fondos quedan congelados, y solo se liberan cuando dos de entre comprador, vendedor y Tercer Votante acuerdan un reparto."
+    },
+    {
+      "id": "what-about-after-the-payout-date",
+      "q": "¿Y si la recupera después de la fecha de cobro?",
+      "a": "Entonces el pago es definitivo y no se puede recuperar nada a través de Stabledrop. Por eso importa la duración del plazo."
+    },
+    {
+      "id": "is-selling-a-game-account-allowed",
+      "q": "¿Está permitido vender una cuenta de juego?",
+      "a": "Depende del juego. Muchos editores lo prohíben en sus términos, y eso es un asunto entre tú y ellos."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicita un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Todos los tratos privados",
+      "href": "/for/p2p"
+    }
+  ],
+  "related": [
+    "/for/p2p/social-media-accounts",
+    "/for/p2p",
+    "/how-it-works/buyer-protection"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,104 @@
+{
+  "search": "se puede revertir un pago con stablecoins",
+  "seo": {
+    "title": "¿Son reversibles los pagos con stablecoins? | Stabledrop",
+    "description": "No: ni quien envía, ni un banco, ni la red pueden revertir un pago con stablecoins. Las contadas excepciones, y cómo hacer un pago que todavía puedes detener.",
+    "keywords": "se puede revertir un pago con stablecoins, usdc es reversible, pagos con stablecoins reversibles, revertir transacción de usdc"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "¿Se puede revertir un pago con stablecoins?",
+      "href": "/guides/can-stablecoin-payments-be-reversed"
+    }
+  ],
+  "eyebrow": "Guía",
+  "heading": "¿Son reversibles los pagos con stablecoins? No, con dos excepciones contadas",
+  "lead": "Un pago con stablecoins no es reversible. Una vez que la red lo confirma, quien lo envió no puede recuperarlo, ningún banco puede traerlo de vuelta y la red no lo va a deshacer. Hay dos excepciones contadas: el destinatario puede decidir devolverlo, y el emisor de algunas stablecoins puede congelar monedas en una dirección en casos como una orden judicial. Ninguna de las dos le sirve a un comprador común. Si necesitas poder detener un pago, tiene que hacerse de una forma que espere.",
+  "sections": [
+    {
+      "id": "why-not",
+      "heading": "Por qué un pago no se puede revertir",
+      "body": "Revertir un pago con tarjeta funciona porque un banco tiene el dinero del comercio y puede quitárselo. Una transferencia de stablecoins no tiene una parte así. Todo el trabajo de la red es registrar que unas monedas pasaron de una dirección a otra, y hacer que ese registro sea imposible de cambiar después.\n\nEsto es deliberado. Un registro que pudiera reescribirse a pedido necesitaría que alguien decidiera qué pedidos atender, y el diseño elimina ese papel."
+    },
+    {
+      "id": "the-exceptions",
+      "heading": "Las dos excepciones, y por qué rara vez ayudan",
+      "body": "Ninguna es un mecanismo de reembolso con el que puedas contar.",
+      "table": {
+        "head": [
+          "Excepción",
+          "Cómo funciona",
+          "Por qué rara vez te ayuda"
+        ],
+        "rows": [
+          [
+            "El destinatario lo devuelve",
+            "Te hace un pago nuevo",
+            "Depende por completo de su buena voluntad"
+          ],
+          [
+            "El emisor congela las monedas",
+            "Las empresas detrás de USDC y USDT pueden bloquear direcciones específicas",
+            "Se usa para sanciones y delitos graves, a pedido de las autoridades, no para una compra en disputa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-this-means",
+      "heading": "Qué significa esto cuando pagas",
+      "body": "- **Revisa la dirección y la red antes de enviar.** Un error es tan definitivo como un pago correcto.\n- **No le pagues a un desconocido por algo que no has recibido,** salvo que el pago esté protegido.\n- **Ignora los servicios de recuperación.** Cualquiera que prometa revertir una transferencia a cambio de una comisión está mintiendo.\n\nY cuando te pagan a ti: un pago con stablecoins que ya te llegó no te lo pueden quitar meses después, y por eso les gustan a los comercios que sufren contracargos de tarjeta."
+    },
+    {
+      "id": "a-payment-you-can-stop",
+      "heading": "Cómo hacer un pago que todavía puedes detener",
+      "body": "Revertir es imposible después de que llega el dinero, así que la protección tiene que venir antes. Envía las monedas a un contrato que le paga al destinatario en una fecha fijada. Hasta esa fecha puedes abrir una disputa, lo que congela los fondos, y solo se liberan cuando dos de los tres, tú, el destinatario y un Tercer Votante, acuerdan cómo dividirlos.\n\nNada se revierte. Simplemente el pago todavía no ha terminado. Así funciona un pago protegido de Stabledrop; consulta [Protección al comprador](/how-it-works/buyer-protection)."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-usdc-reversible",
+      "q": "¿Un pago en USDC es reversible?",
+      "a": "No. Una vez confirmado, quien lo envió no puede recuperarlo. Solo el destinatario puede devolverlo."
+    },
+    {
+      "id": "can-my-bank-reverse-it",
+      "q": "¿Mi banco o mi exchange pueden revertirlo?",
+      "a": "No. Quizá puedan detener un retiro que todavía no se ha enviado, pero no una transferencia que la red ya confirmó."
+    },
+    {
+      "id": "what-if-i-sent-to-the-wrong-address",
+      "q": "¿Qué pasa si envié a la dirección equivocada?",
+      "a": "Si sabes de quién es, pídele que lo devuelva. Si nadie controla la dirección, los fondos están perdidos."
+    },
+    {
+      "id": "can-usdc-be-frozen",
+      "q": "¿Se pueden congelar USDC o USDT?",
+      "a": "Sus emisores pueden bloquear direcciones concretas, y lo hacen en respuesta a órdenes legales y sanciones. No es una forma de resolver una disputa comercial."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo funciona la protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    },
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    }
+  ],
+  "related": [
+    "/guides/can-you-chargeback-crypto",
+    "/how-it-works/buyer-protection",
+    "/compare/direct-crypto-transfers"
+  ],
+  "updated": "2026-12-14"
+}

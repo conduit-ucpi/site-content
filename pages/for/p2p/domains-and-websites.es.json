@@ -1,0 +1,114 @@
+{
+  "search": "escrow para dominios",
+  "seo": {
+    "title": "Alternativa al escrow de dominios para ventas chicas | Stabledrop",
+    "description": "Para vender un dominio o sitio web demasiado chico para un mínimo de escrow de $50: el comprador paga a un contrato y el vendedor cobra tras la transferencia. 1%.",
+    "keywords": "escrow para dominios, escrow para transferencia de dominio, escrow para sitios web, comisiones de escrow de dominios, vender un dominio de forma segura"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Dominios y sitios web",
+      "href": "/for/p2p/domains-and-websites"
+    }
+  ],
+  "eyebrow": "Para tratos privados",
+  "heading": "Una alternativa al escrow de dominios para ventas pequeñas de dominios y sitios web",
+  "lead": "Los servicios de escrow de dominios ya establecidos son la opción correcta para una venta grande, y se encargan de la transferencia por ti. Sus comisiones mínimas los hacen poco convenientes en una venta pequeña. Para un dominio o un sitio web pequeño que se vende por unos cientos de dólares, un pago protegido de Stabledrop cuesta el 1%: el comprador paga a un contrato, el vendedor transfiere el nombre, y el vendedor cobra en una fecha fijada para después de que la transferencia se haya completado.",
+  "sections": [
+    {
+      "id": "the-fee-on-a-small-sale",
+      "heading": "Cuánto cuesta el escrow en una venta pequeña",
+      "body": "En un dominio pequeño, la comisión mínima lo es todo. El servicio estándar de Escrow.com, por ejemplo, tiene un mínimo de $50 en tratos de hasta $5,000, según publicaba su [calculadora de comisiones](https://www.escrow.com/fee-calculator) el 30 de noviembre de 2026.",
+      "table": {
+        "head": [
+          "Precio de venta",
+          "Un mínimo de $50 como porcentaje",
+          "Stabledrop al 1%"
+        ],
+        "rows": [
+          [
+            "$150",
+            "33%",
+            "$1.50"
+          ],
+          [
+            "$400",
+            "12.5%",
+            "$4.00"
+          ],
+          [
+            "$1,200",
+            "4.2%",
+            "$12.00"
+          ],
+          [
+            "$5,000",
+            "2.6% ($130)",
+            "$50.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-a-domain-sale-runs",
+      "heading": "Cómo transcurre la venta de un dominio",
+      "body": "1. **Acuerden el método de transferencia.** Un traspaso entre dos cuentas del mismo registrador es lo más rápido. Una transferencia a otro registrador requiere desbloquear el dominio y un código de autorización, y tarda varios días.\n2. **El vendedor solicita el pago** con una fecha de cobro posterior al momento en que la transferencia debería estar completa, más un margen.\n3. **El comprador pone los fondos.**\n4. **El vendedor inicia la transferencia.**\n5. **El comprador confirma que el dominio está en su cuenta** y comprueba que los datos de registro ahora son los suyos.\n6. **Llega la fecha de cobro** y el vendedor cobra.\n\nSi el nombre nunca llega, el comprador abre una disputa antes de la fecha de cobro y los fondos quedan congelados."
+    },
+    {
+      "id": "websites",
+      "heading": "Vender un sitio web completo",
+      "body": "Un sitio web es más que su dominio, y cada parte tiene que cambiar de manos: los archivos y la base de datos, el alojamiento o una copia de él, las cuentas de correo, las cuentas de analítica y de publicidad, y cualquier lista de clientes, donde la ley permita transferirla.\n\nEnumera cada elemento por escrito antes de que el comprador pague, y fija una fecha de cobro que le dé tiempo al comprador para mover el sitio y verlo funcionando. Si parte del precio depende de los ingresos del sitio, el comprador debería verificarlos con acceso en vivo a las cuentas antes de poner los fondos, porque un pago protegido no puede comprobar las cifras de un vendedor."
+    },
+    {
+      "id": "what-we-do-not-do",
+      "heading": "Lo que Stabledrop no hace",
+      "body": "Una empresa de escrow de dominios puede retener el dominio mismo durante la venta y actuar como intermediaria en la transferencia. Stabledrop no. El pago queda retenido en una bóveda a la que Stabledrop no puede acceder, y Stabledrop no participa en la transferencia.\n\nPor eso esto sirve para ventas donde la transferencia es sencilla y las dos partes se sienten cómodas haciéndola ellas mismas. Para un nombre de alto valor, un comprador que quiere que una parte neutral retenga el dominio, o una venta en dinero bancario, usa un servicio de escrow con licencia. [Alternativas a Escrow.com](/compare/escrow-com) compara los dos de forma justa."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-a-typical-domain-escrow-fee",
+      "q": "¿Cuál es una comisión típica de escrow de dominios?",
+      "a": "Los servicios de escrow suelen cobrar un porcentaje con un mínimo, así que una venta pequeña paga el mínimo. Stabledrop cobra el 1% con un mínimo de $0.30, en stablecoins."
+    },
+    {
+      "id": "how-long-does-a-domain-transfer-take",
+      "q": "¿Cuánto tiempo debe dejar la fecha de cobro para una transferencia?",
+      "a": "Un traspaso dentro de un mismo registrador puede hacerse el mismo día. Una transferencia entre registradores suele tardar de cinco a siete días. Agrega unos días de margen en cualquiera de los dos casos."
+    },
+    {
+      "id": "does-stabledrop-hold-the-domain",
+      "q": "¿Stabledrop retiene el dominio?",
+      "a": "No. Solo se retiene el pago, en una bóveda a la que Stabledrop no puede acceder. El vendedor transfiere el dominio directamente al comprador."
+    },
+    {
+      "id": "what-if-the-transfer-is-delayed",
+      "q": "¿Qué pasa si la transferencia se demora más allá de la fecha de cobro?",
+      "a": "El comprador debería abrir una disputa antes de la fecha para mantener los fondos congelados, y las dos partes pueden resolverla una vez que la transferencia se complete."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicita un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Compara con Escrow.com",
+      "href": "/compare/escrow-com"
+    }
+  ],
+  "related": [
+    "/compare/escrow-com",
+    "/for/p2p/social-media-accounts",
+    "/for/p2p"
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,113 @@
+{
+  "search": "procesador de pagos para nootrópicos",
+  "seo": {
+    "title": "Alternativa a procesadores de pagos para nootrópicos | Stabledrop",
+    "description": "A las marcas de nootrópicos las marcan por afirmaciones de salud y pedidos repetidos. Cobra con stablecoins sin evaluación de riesgo ni reserva, por 1% por pedido.",
+    "keywords": "procesador de pagos para nootrópicos, cuenta de comercio para nootrópicos, pasarela de pagos para nootrópicos, procesador de pagos para suplementos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "Nootrópicos",
+      "href": "/for/merchants/high-risk-payments/nootropics"
+    }
+  ],
+  "eyebrow": "Pagos de alto riesgo",
+  "heading": "Una alternativa a un procesador de pagos para nootrópicos, sin la reserva",
+  "lead": "A las marcas de nootrópicos se las trata como de alto riesgo sobre todo por dos cosas: lo que afirman las páginas de producto y la frecuencia con que los clientes vuelven a pedir. El resultado habitual es una cuenta de comercio especializada con una tarifa más alta y dinero retenido en reserva. Stabledrop cobra en stablecoins sin ninguna evaluación de riesgo, por 1% por pedido, y te paga el total en la fecha de cobro.",
+  "sections": [
+    {
+      "id": "why-nootropics-are-flagged",
+      "heading": "Por qué los procesadores marcan a los nootrópicos",
+      "body": "Un procesador que revisa una tienda de nootrópicos mira tres cosas.\n\n- **Afirmaciones.** Las palabras sobre concentración, memoria o estado de ánimo le suenan a un equipo de riesgo como afirmaciones de salud, y esas atraen a los reguladores.\n- **Ingredientes.** Un compuesto que se vende libremente en un país puede requerir receta en otro. Una tienda que envía a otros países multiplica la pregunta.\n- **Cobros recurrentes.** La reposición mensual produce las disputas de \"no reconocí este cargo\" que hacen subir la tasa de contracargos de un comercio.\n\nUna tasa alta de contracargos es lo que termina cerrando las cuentas. Los suplementos cognitivos los producen incluso cuando el producto es exactamente como se describe, porque un cliente que olvida una suscripción disputa el cargo con su banco."
+    },
+    {
+      "id": "no-subscriptions-by-design",
+      "heading": "Pedidos repetidos sin disputas por suscripciones",
+      "body": "Stabledrop no acepta pagos recurrentes. Cada pedido es un pago que el cliente hace por sí mismo, lo que elimina por completo la disputa por la suscripción olvidada: a nadie se le cobra nunca por algo que no acaba de elegir comprar.\n\nPara un negocio de reposición ese es un cambio real, así que planifícalo. Envía por correo un enlace para repetir el pedido cuando al cliente esté por acabársele el producto. Un clic abre un pago por el mismo pedido, y un cliente que regresa lo confirma en segundos.\n\nSi los cobros recurrentes son esenciales para tu modelo, conserva un procesador de tarjetas para los suscriptores y usa esto para los pedidos únicos y los internacionales."
+    },
+    {
+      "id": "small-orders",
+      "heading": "Qué significa la comisión en un pedido típico",
+      "body": "Los pedidos de nootrópicos suelen ser pequeños, así que la comisión mínima importa.",
+      "table": {
+        "head": [
+          "Pedido",
+          "Comisión",
+          "Tú recibes"
+        ],
+        "rows": [
+          [
+            "$25",
+            "$0.30 (el mínimo, 1.2%)",
+            "$24.70"
+          ],
+          [
+            "$45",
+            "$0.45",
+            "$44.55"
+          ],
+          [
+            "$120 (una combinación para tres meses)",
+            "$1.20",
+            "$118.80"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "international-orders",
+      "heading": "Pedidos internacionales",
+      "body": "Las tarjetas se rechazan entre países con mucha más frecuencia que dentro del propio, y una tienda de nootrópicos con público en todo el mundo lo siente. Un pago con stablecoins es igual desde cualquier país: sin rechazo por transacción en el extranjero y sin conversión de moneda de tu lado.\n\nLo que no cambia es la ley en el destino. Revisa cada ingrediente frente a los países a los que envías, y bloquea aquellos donde esté restringido. Esa es tu responsabilidad según nuestros [términos](/terms-of-service), y esta página no es asesoría legal."
+    }
+  ],
+  "faq": [
+    {
+      "id": "do-you-review-product-claims",
+      "q": "¿Revisan las afirmaciones sobre mis productos?",
+      "a": "No. No hacemos evaluación de riesgo de los comercios. Lo que dices sobre tus productos sigue siendo tu responsabilidad según la ley que se te aplica."
+    },
+    {
+      "id": "can-customers-subscribe",
+      "q": "¿Los clientes pueden suscribirse?",
+      "a": "No. Cada pedido es un pago aparte que el cliente confirma. Usa enlaces para repetir el pedido con los clientes habituales."
+    },
+    {
+      "id": "what-about-refunds",
+      "q": "¿Cómo funcionan los reembolsos?",
+      "a": "Antes de la fecha de cobro, un cliente puede abrir una disputa y pueden acordar un reembolso total o parcial, que el contrato paga de inmediato. Después de la fecha de cobro, enviarías un reembolso desde tu propia billetera."
+    },
+    {
+      "id": "is-there-a-volume-limit",
+      "q": "¿Hay un límite de volumen?",
+      "a": "Sin topes y sin mínimo mensual."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Agregar un checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Todos los rubros de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/high-risk-payments/peptides",
+    "/for/merchants/stop-chargebacks"
+  ],
+  "updated": "2026-12-14"
+}

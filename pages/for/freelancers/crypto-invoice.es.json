@@ -1,0 +1,114 @@
+{
+  "search": "generador de facturas en cripto",
+  "seo": {
+    "title": "Factura en cripto: una solicitud que tu cliente paga | Stabledrop",
+    "description": "Crea una solicitud de pago en cripto en un minuto: monto, descripción, fecha y un enlace de pago por correo. El cliente paga en USDC o USDT con plazo de disputa.",
+    "keywords": "generador de facturas en cripto, factura en cripto, cobrar facturas en cripto, factura en usdc, enviar factura en cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    },
+    {
+      "label": "Factura en cripto",
+      "href": "/for/freelancers/crypto-invoice"
+    }
+  ],
+  "eyebrow": "Para freelancers",
+  "heading": "Una factura en cripto que tu cliente de verdad puede pagar",
+  "lead": "La mayoría de los generadores de facturas en cripto producen un documento con una dirección de billetera y dejan que el cliente resuelva el resto. Una solicitud de pago de Stabledrop es la parte que importa: un monto, una descripción, una fecha y un enlace desde el que el cliente puede pagar, enviado a su correo. El cliente paga en USDC o USDT, el dinero espera en un contrato hasta la fecha, y tú puedes ver el momento en que se financia. Crearla toma más o menos un minuto.",
+  "sections": [
+    {
+      "id": "what-goes-wrong-with-address-invoices",
+      "heading": "Qué sale mal con una dirección en un PDF",
+      "body": "Una factura que dice \"envía 1,200 USDC a esta dirección\" le pide mucho al cliente. Debe tener una billetera, tener la moneda correcta en la red correcta, tener una segunda moneda para pagar la comisión de red, y copiar una dirección larga sin equivocarse. Cualquier error es permanente.\n\nTampoco le da al cliente ninguna protección. Pagar a una dirección es definitivo, así que un cliente precavido paga tarde, paga la mitad o pide una transferencia bancaria en su lugar."
+    },
+    {
+      "id": "what-a-payment-request-contains",
+      "heading": "Qué contiene una solicitud de pago",
+      "body": "Una solicitud tiene cuatro partes.",
+      "table": {
+        "head": [
+          "Parte",
+          "Qué ingresas",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "Quién paga",
+            "La dirección de correo electrónico del cliente",
+            "Recibe la solicitud por correo y no necesita una billetera de antemano"
+          ],
+          [
+            "Monto",
+            "Una cifra en USDC o USDT",
+            "Cada una vale un dólar, así que el monto es el precio en dólares"
+          ],
+          [
+            "Descripción",
+            "Para qué es el pago",
+            "Es el registro al que ambos recurren si hay alguna duda"
+          ],
+          [
+            "Fecha de cobro",
+            "Cuándo cobras",
+            "Hasta entonces el cliente puede abrir una disputa, y por eso pagará por adelantado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "using-it-with-your-own-invoice",
+      "heading": "Cómo usarla con tu propia factura",
+      "body": "Una solicitud de pago no es una factura fiscal. No lleva los datos de tu negocio, números fiscales ni conceptos detallados, y no sustituye la factura que espera tu contador.\n\nLo práctico es seguir emitiendo facturas con lo que usas ahora y poner la solicitud al lado. Pon tu número de factura en la descripción de la solicitud, y menciona en la factura que el pago se hace por el enlace que enviaste. Cada pago deja un registro público de su hora y su monto, lo que hace sencilla la conciliación."
+    },
+    {
+      "id": "for-repeat-clients",
+      "heading": "Para clientes recurrentes y volúmenes mayores",
+      "body": "Un cliente que vuelve inicia sesión y paga en segundos. Si envías muchas solicitudes, tu propio sistema puede crearlas: una [clave de API](/api-keys) permite que un servidor cree enlaces de pago, por ejemplo para enviarlos en un mensaje o adjuntarlos a cada factura automáticamente. [Para desarrolladores](/for/developers) explica ese camino."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-free-crypto-invoice-generator",
+      "q": "¿Existe un generador de facturas en cripto gratuito?",
+      "a": "Crear una solicitud de pago en Stabledrop no cuesta nada. Cuando el cliente paga se aplica una comisión de 1%, con un mínimo de $0.30."
+    },
+    {
+      "id": "what-if-the-client-has-no-wallet",
+      "q": "¿Cómo le facturo a un cliente que no tiene billetera?",
+      "a": "Dirige la solicitud a su correo. Al iniciar sesión obtiene una billetera, y la página de pago muestra cómo comprar la stablecoin."
+    },
+    {
+      "id": "how-do-i-know-it-was-paid",
+      "q": "¿Cómo sé cuándo se pagó?",
+      "a": "Tu panel muestra el pago como financiado en cuanto el cliente paga, y recibes el dinero en la fecha de cobro."
+    },
+    {
+      "id": "does-it-make-a-pdf",
+      "q": "¿Genera una factura en PDF?",
+      "a": "No. Sigue emitiendo facturas con tus propias herramientas y haz referencia en ellas a la solicitud de pago."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Crear una solicitud de pago",
+      "href": "/create"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    }
+  ],
+  "related": [
+    "/for/freelancers",
+    "/for/freelancers/milestone-payments",
+    "/how-it-works/pay-by-email-and-gasless"
+  ],
+  "updated": "2026-12-14"
+}

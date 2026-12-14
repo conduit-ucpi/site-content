@@ -1,0 +1,85 @@
+{
+  "search": "servicio de escrow para marketplaces",
+  "seo": {
+    "title": "Alternativa al escrow para marketplaces | Stabledrop",
+    "description": "Opera un marketplace donde los compradores están protegidos y tú nunca tienes su dinero. Cada pedido es un pago en un contrato, liberado en una fecha de cobro.",
+    "keywords": "servicio de escrow para marketplaces, escrow para marketplace, escrow marketplace stripe, protección de pagos en marketplaces, pagos sin custodia para marketplaces"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para desarrolladores",
+      "href": "/for/developers"
+    },
+    {
+      "label": "Pagos para marketplaces",
+      "href": "/for/developers/marketplace-payments"
+    }
+  ],
+  "eyebrow": "Para desarrolladores",
+  "heading": "Una alternativa a los servicios de escrow para marketplaces que te mantiene fuera de la custodia",
+  "lead": "Un marketplace necesita que los compradores confíen en vendedores de los que nunca han oído hablar, y la respuesta habitual es que el marketplace tenga el dinero hasta la entrega. Eso convierte al marketplace en tenedor de fondos ajenos, con el peso regulatorio que eso implica. Con Stabledrop cada pedido es un pago en su propio contrato: las stablecoins del comprador van directo ahí y se liberan al vendedor en una fecha de cobro. Tu plataforma organiza el pago y nunca toca el dinero.",
+  "sections": [
+    {
+      "id": "the-custody-problem",
+      "heading": "El problema de la custodia para los marketplaces",
+      "body": "En el momento en que una plataforma recibe el pago de un comprador y después se lo pasa a un vendedor, está manejando dinero por cuenta de terceros. Según el país, eso puede significar una licencia de pagos, cuentas salvaguardadas, verificaciones de identidad de cada vendedor, o un contrato con un proveedor de pagos que hace todo eso a cambio de una parte de cada venta.\n\nEsos proveedores también deciden a cuáles de tus vendedores aceptan. Un marketplace de una categoría que no les gusta ve cómo rechazan a sus vendedores uno por uno."
+    },
+    {
+      "id": "how-an-order-flows",
+      "heading": "Cómo fluye un pedido",
+      "body": "1. Un comprador hace un pedido en tu marketplace.\n2. Tu sitio abre el checkout de ese pedido con la billetera del vendedor como la que recibirá el pago, o tu servidor prepara el pago a través de la API de liquidación, indicando al vendedor y al comprador. En ambos casos la fecha de cobro cae después de la entrega prevista.\n3. El comprador paga. Los fondos ya están en un contrato.\n4. Tu servidor confirma el pago y le avisa al vendedor que envíe.\n5. En la fecha de cobro el contrato le paga directamente al vendedor.\n\nEl vendedor se identifica por su billetera o por su dirección de correo, así que dar de alta a un vendedor puede ser tan ligero como pedirle un correo."
+    },
+    {
+      "id": "disputes-on-a-marketplace",
+      "heading": "Las disputas en un marketplace",
+      "body": "Un comprador puede disputar un pedido antes de su fecha de cobro, lo que congela los fondos de ese pedido. El comprador y el vendedor pueden resolverlo entre ellos. Si no pueden, un Tercer Votante decide junto con uno de ellos.\n\nPara un marketplace esta es una posición útil. Las partes de un pago pueden nombrar a su propio Tercer Votante en lugar del predeterminado, así que una plataforma que quiera resolver sus propias disputas puede ser designada para ese papel, mientras que una que no quiera puede dejarlo en manos de las reglas predeterminadas. En ambos casos los fondos van solo al comprador o al vendedor."
+    },
+    {
+      "id": "what-to-plan-for",
+      "heading": "Qué debes prever",
+      "body": "- **Tus propios ingresos.** Un pago le paga al vendedor. Cómo cobra su comisión tu marketplace es una decisión de diseño que conviene resolver pronto, así que [habla con nosotros](mailto:info@stabledrop.me) sobre tu modelo antes de construir.\n- **Solo stablecoins.** Los compradores pagan en USDC o USDT. La mayoría de los marketplaces lo ofrecen junto a las tarjetas, no en su lugar.\n- **Tu marca.** La [guía de marca blanca](/white-label) explica cómo operar las páginas de pago con tu propio nombre.\n- **Tus reglas.** Sigues siendo responsable de lo que se vende en tu plataforma; nuestros [términos](/terms-of-service) prohíben los bienes que son ilegales donde se encuentra cualquiera de las partes."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-marketplace-escrow",
+      "q": "¿Qué es el escrow de un marketplace?",
+      "a": "Un acuerdo en el que el pago de un comprador queda retenido hasta que el vendedor entrega. Tradicionalmente lo retiene el marketplace o su proveedor de pagos. Aquí lo hace un contrato."
+    },
+    {
+      "id": "does-the-marketplace-hold-funds",
+      "q": "¿Mi marketplace tiene los fondos en algún momento?",
+      "a": "No. Van de la billetera del comprador al contrato de pago y de ahí al vendedor o de vuelta al comprador."
+    },
+    {
+      "id": "do-sellers-need-to-apply",
+      "q": "¿Los vendedores necesitan la aprobación de Stabledrop?",
+      "a": "No hay solicitud para vendedores. Las partes de un pago se verifican contra listas de sanciones."
+    },
+    {
+      "id": "can-we-decide-disputes-ourselves",
+      "q": "¿Nuestro marketplace puede decidir las disputas?",
+      "a": "Las partes de un pago pueden designar a un Tercer Votante distinto del predeterminado. Pregúntanos cómo encaja eso en tu flujo."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Lee la página de la API de pagos",
+      "href": "/for/developers/payments-api"
+    },
+    {
+      "label": "Guía de marca blanca",
+      "href": "/white-label"
+    }
+  ],
+  "related": [
+    "/for/developers/payments-api",
+    "/for/developers",
+    "/how-it-works/dispute-resolution"
+  ],
+  "updated": "2026-12-14"
+}

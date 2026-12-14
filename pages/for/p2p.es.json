@@ -1,0 +1,116 @@
+{
+  "search": "servicio de escrow para vender por internet",
+  "seo": {
+    "title": "Escrow para vender por internet: alternativa al 1% | Stabledrop",
+    "description": "¿Vendes a un desconocido por internet? El comprador paga a un contrato que te paga en una fecha acordada. Nadie va primero ni guarda el dinero. Comisión del 1%.",
+    "keywords": "servicio de escrow para vender por internet, servicio de escrow para ventas en línea, servicio de escrow para facebook marketplace, pago seguro para venta entre particulares"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    }
+  ],
+  "eyebrow": "Para tratos privados",
+  "heading": "Una alternativa a un servicio de escrow para venderle por internet a alguien que no conoces",
+  "lead": "Cuando dos desconocidos hacen un trato por internet, alguien tiene que dar el primer paso, y esa persona carga con todo el riesgo. Un servicio de escrow elimina el problema guardando el dinero, a cambio de una comisión y con una empresa en el medio. Un pago protegido de Stabledrop lo elimina sin la empresa. El comprador paga stablecoins a un contrato, el vendedor envía el producto sabiendo que el dinero está ahí, y el contrato le paga al vendedor en la fecha que acordaron, a menos que el comprador abra una disputa antes. Cuesta el 1%.",
+  "sections": [
+    {
+      "id": "who-goes-first",
+      "heading": "El problema: quién da el primer paso",
+      "body": "Toda venta entre particulares a distancia tiene la misma forma. Si el comprador paga primero, el vendedor puede quedarse con el dinero y no enviar nada. Si el vendedor envía primero, el comprador puede quedarse con el producto y no pagar nunca. Las apps de pago hechas para amigos y familiares lo empeoran: son instantáneas, definitivas y expresamente no están pensadas para comprarles a desconocidos.\n\nLas dos partes suelen tener buenas intenciones, y las dos dudan. Los tratos se caen, o siguen adelante con una persona esperando lo mejor."
+    },
+    {
+      "id": "how-it-removes-the-problem",
+      "heading": "Cómo lo elimina un pago protegido",
+      "body": "Ninguna de las partes da el primer paso, porque el dinero va a un lugar que ninguna controla.\n\n- El **vendedor** crea una solicitud de pago: el monto, una descripción, el correo electrónico del comprador y una fecha de cobro.\n- El **comprador** paga. Los fondos están ahora en un contrato que solo puede pagarle a uno de los dos.\n- El vendedor **envía**, después de ver que el pago tiene fondos.\n- En la **fecha de cobro** el vendedor cobra, a menos que el comprador haya abierto una disputa antes.\n\n[Cómo funciona](/how-it-works) muestra las pantallas, y [seguridad](/security) explica por qué nadie, ni siquiera nosotros, puede llevarse los fondos."
+    },
+    {
+      "id": "by-kind-of-deal",
+      "heading": "Según el tipo de trato",
+      "body": "Lo que cuenta como \"entregado\" cambia mucho de un tipo de venta a otro, así que cada uno tiene su propia página.",
+      "table": {
+        "head": [
+          "Estás intercambiando",
+          "El riesgo que hay que manejar",
+          "Lee"
+        ],
+        "rows": [
+          [
+            "Cripto con alguien de un grupo de chat",
+            "Un intermediario falso o deshonesto",
+            "[Tratos OTC y por Telegram](/for/p2p/otc-and-telegram-deals)"
+          ],
+          [
+            "Una cuenta de juego",
+            "Que el vendedor la recupere después",
+            "[Cuentas de juegos](/for/p2p/game-accounts)"
+          ],
+          [
+            "Una cuenta o página de redes sociales",
+            "Un traspaso que en realidad no está completo",
+            "[Cuentas de redes sociales](/for/p2p/social-media-accounts)"
+          ],
+          [
+            "Un nombre de dominio o un sitio web",
+            "Que la transferencia tarde más que el pago",
+            "[Dominios y sitios web](/for/p2p/domains-and-websites)"
+          ],
+          [
+            "Productos físicos",
+            "Pérdida o daño en el envío",
+            "Pon la fecha de cobro después de la entrega y conserva el seguimiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "when-not-to-use-it",
+      "heading": "Cuándo no lo necesitas",
+      "body": "Si vas a encontrarte con el comprador en persona, como en la mayoría de las ventas en marketplaces locales, el efectivo al momento de la entrega es más simple y gratis. Un pago protegido justifica su comisión cuando el producto tiene que viajar, el monto importa y ustedes dos no tienen historial.\n\nTambién hace falta que las dos partes estén dispuestas a usar una stablecoin. Iniciar sesión con un correo electrónico crea una billetera, y el sitio muestra cómo comprar USDC o USDT, pero para un artículo de $20 eso es más esfuerzo del que la mayoría de la gente va a hacer."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-an-escrow-service-for-online-sales",
+      "q": "¿Existe un servicio de escrow para ventas entre particulares por internet?",
+      "a": "Las empresas de escrow con licencia se encargan de ellas, por lo general con una comisión mínima que les conviene a los tratos más grandes. Un pago protegido es una alternativa para quienes están dispuestos a pagar con stablecoins: 1% con un mínimo de $0.30."
+    },
+    {
+      "id": "what-is-the-safest-payment-from-a-stranger",
+      "q": "¿Cuál es la forma más segura de recibir un pago de un desconocido?",
+      "a": "Una en la que el dinero del comprador esté comprometido antes de que envíes algo y no se pueda retirar después de que cobres. Un pago protegido hace las dos cosas: ves los fondos antes de enviar, y la liberación es definitiva."
+    },
+    {
+      "id": "what-if-the-buyer-lies",
+      "q": "¿Y si el comprador afirma falsamente que el artículo nunca llegó?",
+      "a": "Una disputa congela los fondos; no se los entrega al comprador. El seguimiento y la prueba de entrega son lo que la resuelve, entre ustedes dos o con un Tercer Votante."
+    },
+    {
+      "id": "does-the-buyer-need-an-account",
+      "q": "¿El comprador necesita una cuenta?",
+      "a": "Inicia sesión con un correo electrónico o con Google. Eso es todo."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/for/p2p/otc-and-telegram-deals",
+    "/for/p2p/game-accounts",
+    "/for/p2p/social-media-accounts",
+    "/for/p2p/domains-and-websites"
+  ],
+  "updated": "2026-12-14"
+}

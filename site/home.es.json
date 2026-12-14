@@ -1,0 +1,105 @@
+{
+  "seo": {
+    "title": "Stabledrop: pagos con stablecoins y protección al comprador, 1%",
+    "description": "Paga o cobra en stablecoins, con el dinero retenido en un contrato hasta la fecha acordada. El comprador puede disputar antes; después no hay contracargos. 1%.",
+    "keywords": "pagos protegidos, pagos con stablecoins, pagos en USDC, pagos cripto seguros, protección al comprador, contrato inteligente, red Base, servidor MCP, pagos de agentes de IA, código abierto"
+  },
+  "tryLabel": "Prueba Stabledrop",
+  "hero": {
+    "headline": "Pagos,",
+    "headlineAccent": "retenidos hasta la fecha que acuerden",
+    "sub": "Pensado para ser justo con comprador y vendedor, para que hagan tratos seguros sin tener que confiar el uno en el otro. El dinero queda retenido hasta la fecha que ambos acuerden: el vendedor sabe que está comprometido y el comprador tiene tiempo de revisar lo que pagó.",
+    "demo": {
+      "label": "Demo en vivo",
+      "href": "/checkout-example.html"
+    },
+    "videoCaption": "Mira el checkout que ven tus clientes"
+  },
+  "why": {
+    "eyebrow": "Por qué es distinto",
+    "heading": "Protección sin que nadie guarde tu dinero.",
+    "reasons": [
+      {
+        "title": "Nadie guarda el dinero",
+        "text": "Los fondos están en un contrato público que solo puede pagar al comprador o al vendedor, a nadie más.",
+        "href": "/security",
+        "link": "Cómo está protegido"
+      },
+      {
+        "title": "El comprador está protegido",
+        "text": "Hasta la fecha de cobro el comprador puede abrir una disputa, que congela los fondos donde están.",
+        "href": "/how-it-works/buyer-protection",
+        "link": "Cómo funciona la protección al comprador"
+      },
+      {
+        "title": "Al vendedor no le pueden hacer un contracargo",
+        "text": "Pasada la fecha de cobro, el pago es definitivo. No hay contracargos ni comisión por una disputa.",
+        "href": "/for/merchants/stop-chargebacks",
+        "link": "Pagos sin contracargos"
+      },
+      {
+        "title": "No decide una sola persona",
+        "text": "Un pago congelado se mueve cuando dos de los tres (comprador, vendedor y Tercer Votante) acuerdan un reparto.",
+        "href": "/how-it-works/dispute-resolution",
+        "link": "Cómo se resuelven las disputas"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Precios",
+    "price": "1%",
+    "text": "Por pago, con un mínimo de $0.30. Sin costos de alta, mensuales ni por contracargo, y sin comisiones de red que pagar.",
+    "links": [
+      {
+        "label": "Ver todos los precios",
+        "href": "/pricing"
+      },
+      {
+        "label": "Probar el checkout",
+        "href": "/demos"
+      },
+      {
+        "label": "Preguntas",
+        "href": "/faq"
+      }
+    ],
+    "heading": "Haz tu primer pago protegido.",
+    "sub": "Inicia sesión con un correo electrónico. Un pago de prueba de $0.001 es gratis."
+  },
+  "audiences": {
+    "eyebrow": "Para quién es",
+    "heading": "Ahora elige el que más se parece a ti.",
+    "items": [
+      {
+        "label": "Para comercios",
+        "href": "/for/merchants",
+        "text": "Acepta pagos con stablecoins en tu tienda. Sin solicitud, sin reserva, sin contracargos."
+      },
+      {
+        "label": "Para freelancers",
+        "href": "/for/freelancers",
+        "text": "Ve el dinero del cliente comprometido antes de empezar, y cobra en la fecha acordada."
+      },
+      {
+        "label": "Para tratos privados",
+        "href": "/for/p2p",
+        "text": "Compra o vende a alguien que no conoces, sin que ninguno tenga que dar el primer paso."
+      },
+      {
+        "label": "Para empresas",
+        "href": "/for/b2b",
+        "text": "Paga a un proveedor o cobra a un cliente en otro país, con el pago retenido hasta la fecha."
+      },
+      {
+        "label": "Para agentes de IA",
+        "href": "/for/ai-agents",
+        "text": "Deja que un agente pague por ti y conserva el derecho a disputar lo que compró."
+      },
+      {
+        "label": "Para desarrolladores",
+        "href": "/for/developers",
+        "text": "Un script de checkout, una API de pagos y un servidor MCP. Tu producto nunca guarda los fondos."
+      }
+    ]
+  }
+}

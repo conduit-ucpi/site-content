@@ -1,0 +1,124 @@
+{
+  "search": "alternativas a payoneer para freelancers",
+  "seo": {
+    "title": "Alternativas a Payoneer para freelancers | Stabledrop",
+    "description": "Si las comisiones, los márgenes de conversión y las retenciones se comen tus ingresos del exterior, cobra en USDC: llega en segundos, en cualquier país, por 1%.",
+    "keywords": "alternativas a payoneer para freelancers, alternativa a paypal para freelancers, recibir pagos internacionales freelancer, cobrar del extranjero"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    },
+    {
+      "label": "Cobros internacionales",
+      "href": "/for/freelancers/international-payouts"
+    }
+  ],
+  "eyebrow": "Para freelancers",
+  "heading": "Alternativas a Payoneer y PayPal para freelancers que cobran del extranjero",
+  "lead": "Los freelancers que trabajan para clientes de otros países pierden dinero en tres lugares: la comisión por recibir un pago, el margen en la conversión de moneda y la espera mientras un proveedor lo retiene o lo revisa. Una alternativa evita por completo el sistema bancario en la parte internacional. Tu cliente paga en USDC, un dólar digital, y llega en segundos a una billetera que es tuya por una comisión de 1%. Conviertes a moneda local solo cuando y donde te convenga.",
+  "sections": [
+    {
+      "id": "where-the-money-goes",
+      "heading": "A dónde se va el dinero en un pago internacional",
+      "body": "La comisión anunciada suele ser la parte más pequeña de lo que pierdes.",
+      "table": {
+        "head": [
+          "Costo",
+          "Cómo aparece",
+          "Con un pago en USDC"
+        ],
+        "rows": [
+          [
+            "Comisión por recibir",
+            "Un porcentaje o un cargo fijo en cada pago",
+            "1% con un mínimo de $0.30"
+          ],
+          [
+            "Margen de conversión",
+            "Un tipo de cambio un poco peor que el real",
+            "Ninguno hasta que decidas convertir"
+          ],
+          [
+            "Comisión de retiro",
+            "Un cargo por mover el dinero a tu banco",
+            "Depende del exchange que uses"
+          ],
+          [
+            "Demoras",
+            "Días para que una transferencia se acredite",
+            "Segundos, en la fecha de cobro"
+          ],
+          [
+            "Retenciones y revisiones",
+            "Un pago congelado mientras el proveedor hace preguntas",
+            "Nadie tiene los fondos"
+          ],
+          [
+            "Disponibilidad",
+            "Algunos proveedores no atienden a todos los países",
+            "Igual en todos los países"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "holding-dollars",
+      "heading": "Cobrar en dólares, vivas donde vivas",
+      "body": "USDC y USDT mantienen cada una el valor de un dólar estadounidense. Para un freelancer cuya moneda local está perdiendo valor, o cuyo banco le dificulta tener moneda extranjera, eso es una ventaja en sí misma. Puedes mantener tus ingresos en dólares, pagarles con ellos a otros freelancers y proveedores, y convertir solo lo que necesites gastar.\n\nCuando conviertes, usas un exchange que atienda a tu país. Los tipos de cambio y las comisiones varían bastante entre ellos, así que compara dos o tres antes de quedarte con uno."
+    },
+    {
+      "id": "what-your-client-does",
+      "heading": "Qué hace tu cliente",
+      "body": "Tu cliente no necesita una billetera cripto ni experiencia alguna.\n\n1. Recibe tu solicitud de pago por correo.\n2. Inicia sesión con su dirección de correo.\n3. Compra USDC con tarjeta o transferencia bancaria desde la página de pago, si no tiene.\n4. Confirma el pago.\n\nPara un cliente en Estados Unidos o Europa, eso toma unos minutos la primera vez. El dinero espera en un contrato hasta la fecha de cobro que acordaron, lo que le da la tranquilidad de pagar antes de que el trabajo esté terminado."
+    },
+    {
+      "id": "the-honest-trade-off",
+      "heading": "Lo que hay que sopesar, con franqueza",
+      "body": "Esto no es adecuado para todos.\n\n- **Necesitas una forma de convertir stablecoins localmente,** o un uso para ellas tal como están. En algunos países eso es fácil y barato, en otros no.\n- **Algunos clientes no pagarán de esta forma.** Las empresas más grandes a menudo solo pueden pagar por transferencia bancaria. Mantén una opción convencional para ellas.\n- **Tú eres responsable de tu propia declaración de impuestos.** Los ingresos en stablecoins siguen siendo ingresos.\n\nMuchos freelancers usan las dos cosas: un servicio convencional para los clientes que insisten en una transferencia bancaria, y USDC para los que no tienen inconveniente."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-do-i-receive-international-payments",
+      "q": "¿Cómo puedo recibir pagos internacionales como freelancer?",
+      "a": "A través de un servicio de transferencia de dinero, de una plataforma de freelancers, o directamente en una stablecoin como USDC. Esta última llega más rápido y evita la conversión hasta que tú decidas."
+    },
+    {
+      "id": "do-i-need-a-us-bank-account",
+      "q": "¿Necesito una cuenta bancaria en Estados Unidos para cobrar en dólares?",
+      "a": "No. USDC es una moneda vinculada al dólar que guardas en tu propia billetera, sin ninguna cuenta bancaria de por medio."
+    },
+    {
+      "id": "can-the-payment-be-held",
+      "q": "¿Pueden retener mi pago o congelar mi cuenta?",
+      "a": "Stabledrop nunca tiene tu dinero, así que no hay nada que podamos congelar. Los fondos están en el contrato de pago hasta la fecha de cobro, y después en tu billetera."
+    },
+    {
+      "id": "how-do-i-turn-it-into-local-currency",
+      "q": "¿Cómo convierto USDC a mi moneda local?",
+      "a": "A través de un exchange que opere donde vives. [La página de la billetera](/wallet) enumera las opciones por región."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    }
+  ],
+  "related": [
+    "/for/freelancers",
+    "/for/freelancers/crypto-invoice",
+    "/how-it-works/pay-by-email-and-gasless"
+  ],
+  "updated": "2026-12-14"
+}

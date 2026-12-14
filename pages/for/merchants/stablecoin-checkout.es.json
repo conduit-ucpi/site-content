@@ -1,0 +1,134 @@
+{
+  "search": "checkout con stablecoins",
+  "seo": {
+    "title": "Checkout con stablecoins y protección al comprador | Stabledrop",
+    "description": "Qué es un checkout con stablecoins, sus dos modelos, y cómo agregar uno donde el comprador puede disputar y el vendedor no sufre contracargos. 1% por venta.",
+    "keywords": "checkout con stablecoins, checkout con stablecoins para ecommerce, página de checkout cripto, botón de pago con stablecoins"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Checkout con stablecoins",
+      "href": "/for/merchants/stablecoin-checkout"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Checkout con stablecoins: el tipo en el que el comprador también está protegido",
+  "lead": "Un checkout con stablecoins le permite a un cliente pagarle a una tienda en línea con una moneda vinculada al dólar, como USDC o USDT. La mayoría envía el dinero directo al comercio, y eso es definitivo. El checkout de Stabledrop paga a un contrato que libera los fondos al comercio en una fecha de cobro, así que el comprador puede disputar antes de esa fecha y el comercio no puede recibir un contracargo después. Cuesta 1% por venta.",
+  "sections": [
+    {
+      "id": "two-models",
+      "heading": "Las dos formas en que puede funcionar un checkout con stablecoins",
+      "body": "La diferencia está en a dónde va el dinero del cliente cuando presiona pagar.",
+      "table": {
+        "head": [
+          "",
+          "Directo al comercio",
+          "A un pago que espera"
+        ],
+        "rows": [
+          [
+            "A dónde va el dinero",
+            "A la billetera del comercio, o a la de un procesador",
+            "A un contrato para esa única venta"
+          ],
+          [
+            "Cuándo lo tiene el comercio",
+            "De inmediato",
+            "En la fecha de cobro"
+          ],
+          [
+            "Protección del comprador",
+            "Ninguna. Los reembolsos quedan a criterio del comercio",
+            "Puede disputar hasta la fecha de cobro"
+          ],
+          [
+            "Riesgo del comercio después del cobro",
+            "Ninguno",
+            "Ninguno"
+          ],
+          [
+            "Ideal para",
+            "Clientes recurrentes, bienes digitales de entrega instantánea",
+            "Clientes nuevos, bienes con envío, precios más altos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-protection-matters",
+      "heading": "Por qué importa la protección al comprador en el checkout",
+      "body": "Un cliente que paga con tarjeta sabe que puede recuperar su dinero si no llega nada. Pídele a ese mismo cliente que envíe stablecoins a una tienda que nunca ha usado, sin vuelta atrás, y muchos no lo harán.\n\nUna fecha de cobro cambia eso. El cliente puede ver que su dinero todavía no está con la tienda. Eso es a menudo lo que hace falta para que un comprador primerizo complete un pago con stablecoins.\n\nPara el comercio, la protección tiene un final. Un pago con tarjeta puede recibir un contracargo durante meses. Aquí el plazo de disputa se cierra en la fecha de cobro, y un pago liberado es definitivo."
+    },
+    {
+      "id": "how-it-works",
+      "heading": "Cómo funciona el checkout de Stabledrop",
+      "body": "1. **El cliente presiona tu botón de pago.** El checkout se abre en una ventana emergente o en su propia página, según lo que hayas elegido.\n2. **Inicia sesión** con correo o Google. Se le crea una billetera si la necesita.\n3. **Ve las condiciones y paga.** El monto, tu tienda y la fecha de cobro. Las comisiones de red están cubiertas, así que solo necesita la stablecoin.\n4. **Tu sitio recibe el aviso de que el pago tiene fondos,** para que puedas confirmar el pedido y enviar.\n5. **En la fecha de cobro recibes tu pago,** menos la comisión de 1%."
+    },
+    {
+      "id": "what-it-does-to-costs",
+      "heading": "Qué efecto tiene en tus costos",
+      "body": "Una venta con tarjeta lleva un porcentaje, un cargo fijo por transacción y, de vez en cuando, una comisión por contracargo. A muchos comercios además les retienen parte de sus ingresos en reserva. Una venta con stablecoins a través de Stabledrop lleva un solo cargo: 1%, con un mínimo de $0.30.\n\nLa diferencia es mayor para los comercios que sufren contracargos. Cada pago con tarjeta disputado cuesta una comisión de $15 a $25, gane o no el comercio. Aquí una disputa no cuesta nada, y después de la fecha de cobro no puede haber ninguna. En [Precios](/pricing) está la comparación completa."
+    },
+    {
+      "id": "adding-it",
+      "heading": "Cómo agregarlo a un sitio",
+      "body": "El checkout es un script que incluyes en tu página y un botón que lo abre. Configuras tres cosas: la billetera que debe recibir el pago, el token (USDC o USDT) y cuántos días después de la compra cae la fecha de cobro.\n\n[La guía de integración](/integrate) tiene el código y las opciones. Para un recorrido por toda la configuración, consulta [Checkout con USDC](/for/merchants/usdc-checkout). Las tiendas de Shopify y WordPress pueden usar un [plugin](/plugins) y saltarse el código."
+    },
+    {
+      "id": "choosing-a-payout-date",
+      "heading": "Cómo elegir la fecha de cobro",
+      "body": "La fecha de cobro es la decisión que define la experiencia del cliente.\n\n- **Bienes digitales de entrega inmediata:** un plazo corto, de uno o dos días, basta para que el cliente confirme que recibió lo que pagó.\n- **Bienes con envío:** deja margen para la entrega más unos días para inspeccionar. De siete a catorce días funciona para la mayoría de los envíos nacionales.\n- **Hechos a pedido o internacionales:** fíjala después de tu fecha de entrega realista, y dilo en la página del producto.\n\nUn plazo que termina antes de que lleguen los bienes no protege a nadie e invita a disputas abiertas por si acaso."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-a-stablecoin-checkout",
+      "q": "¿Qué es un checkout con stablecoins?",
+      "a": "Una forma de que un cliente le pague a una tienda en línea con una stablecoin, una moneda digital que mantiene el valor de un dólar estadounidense. Reemplaza el formulario de tarjeta por una confirmación en la billetera."
+    },
+    {
+      "id": "do-customers-need-a-wallet",
+      "q": "¿Los clientes necesitan una billetera cripto?",
+      "a": "No. Al iniciar sesión con correo o Google se crea una que les pertenece. Los clientes que ya tienen una billetera pueden conectarla."
+    },
+    {
+      "id": "what-if-they-have-no-stablecoins",
+      "q": "¿Qué pasa si un cliente no tiene stablecoins?",
+      "a": "El checkout enlaza a formas de comprar USDC o USDT con tarjeta o transferencia bancaria."
+    },
+    {
+      "id": "are-there-chargebacks",
+      "q": "¿Hay contracargos?",
+      "a": "No. Un cliente puede disputar antes de la fecha de cobro, lo que congela los fondos hasta que se resuelva. Después de la liberación no se puede recuperar nada."
+    },
+    {
+      "id": "how-long-does-setup-take",
+      "q": "¿Cuánto tiempo toma configurarlo?",
+      "a": "Unos diez minutos en un sitio donde puedas agregar un script y un botón."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Obtener el código del checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Verlo en una tienda de demostración",
+      "href": "/demos"
+    }
+  ],
+  "related": [
+    "/for/merchants/usdc-checkout",
+    "/for/merchants",
+    "/how-it-works/buyer-protection"
+  ],
+  "updated": "2026-12-14"
+}

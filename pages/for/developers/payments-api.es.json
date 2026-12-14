@@ -1,0 +1,85 @@
+{
+  "search": "api de escrow",
+  "seo": {
+    "title": "Alternativa a una API de escrow: pagos protegidos | Stabledrop",
+    "description": "¿Buscas una API de escrow? Crea desde tu servidor pagos que esperan en un contrato sin custodia hasta la fecha de cobro. Sin licencia para retener fondos, 1%.",
+    "keywords": "api de escrow, api de pagos escrow, api de servicio de escrow, precios api de escrow, api para retener pagos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para desarrolladores",
+      "href": "/for/developers"
+    },
+    {
+      "label": "API de pagos",
+      "href": "/for/developers/payments-api"
+    }
+  ],
+  "eyebrow": "Para desarrolladores",
+  "heading": "Una alternativa a una API de escrow: crea pagos que esperan, sin retener fondos",
+  "lead": "Una API de escrow permite que un software retenga el dinero de un comprador hasta que se cumpla una condición. El problema es la custodia: quien retiene el dinero necesita las licencias y los controles que eso conlleva. La API de pagos de Stabledrop hace la retención en un contrato. Tu servidor crea un pago con un monto, las dos partes y una fecha de cobro; el pagador pone los fondos; el contrato los libera en la fecha, salvo que el pagador abra una disputa. Tú nunca retienes los fondos. La comisión es del 1%.",
+  "sections": [
+    {
+      "id": "what-you-can-build",
+      "heading": "Qué puedes construir con ella",
+      "body": "- **Enlaces de pago desde tu propio sistema.** Crea uno cuando se genera un pedido o una factura, y envíalo por correo o por mensaje.\n- **Anticipos y pagos por etapas.** Un enlace por etapa, cada uno con su propia fecha.\n- **Flujos de pago contra entrega.** Cierra el plazo de disputa después de la entrega prevista, para que el comprador pueda objetar si no llega nada.\n- **Pagos entre otras dos partes.** La API de liquidación nombra a un vendedor y a un comprador, por billetera o por dirección de correo, para plataformas y agentes."
+    },
+    {
+      "id": "the-shape-of-an-integration",
+      "heading": "Cómo es una integración",
+      "body": "1. **Obtén una clave de API** en la página de [claves de API](/api-keys). Una clave pertenece a tu cuenta: los pagos solicitados con ella se pagan a tu billetera. Guárdala en tu servidor, porque quien la tenga puede crear solicitudes de pago en tu nombre.\n2. **Solicita un enlace de pago.** Tu servidor envía el monto, una descripción y el momento en que cierra el plazo de disputa. La respuesta contiene un enlace para pagar.\n3. **Envíale el enlace a tu cliente.** Inicia sesión, ve las condiciones y paga.\n4. **Confirma antes de actuar.** Pregunta al endpoint público de resultados qué se pagó realmente, y a quién, antes de enviar nada.\n5. **No hagas nada al final del plazo.** El contrato te paga por sí solo.\n\nLa página de claves de API muestra una solicitud funcional que puedes copiar una vez que tengas una clave. Para configurar un pago entre otras dos partes, usa la API de liquidación: su [referencia](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada."
+    },
+    {
+      "id": "how-release-works",
+      "heading": "Cómo funciona la liberación, y qué no hace",
+      "body": "La liberación es por fecha. Cuando llega la fecha de cobro y no hay ninguna disputa abierta, el vendedor cobra. No hay ninguna llamada que hacer ni aprobación que dar.\n\nEs una diferencia deliberada frente a una API de escrow con un endpoint de \"liberación\". Tu servidor no puede liberar fondos antes de tiempo y nadie puede obligarlo a hacerlo. Si tu producto necesita que la liberación dependa de un evento, como una confirmación de entrega, modélalo con la fecha y la disputa: fija la fecha de cobro después del momento en que el evento debería haber ocurrido, y haz que el pagador abra una disputa si no ocurrió."
+    },
+    {
+      "id": "pricing-and-limits",
+      "heading": "Precios y límites",
+      "body": "Cada pago cuesta el 1% con un mínimo de $0.30, que se cobra cuando se crea el pago. No hay comisión mensual ni cargo por llamada a la API. Las comisiones de red están cubiertas.\n\nLos pagos son con stablecoins en Base. Las partes se revisan contra listas de sanciones, y los [términos del servicio](/terms-of-service) se aplican a los pagos creados por API igual que a los hechos en el sitio."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-this-an-escrow-api",
+      "q": "¿Esto es una API de escrow?",
+      "a": "Hace el trabajo para el que la gente quiere una API de escrow, retener un pago hasta una fecha, pero ninguna empresa retiene el dinero. Lo hace un contrato, así que no es un servicio de escrow en el sentido regulado."
+    },
+    {
+      "id": "can-my-server-release-funds",
+      "q": "¿Mi servidor puede liberar o reembolsar un pago?",
+      "a": "No. Los fondos se liberan por la fecha de cobro o cuando las partes resuelven una disputa entre ellas. Eso es lo que mantiene a tu producto fuera de la custodia."
+    },
+    {
+      "id": "where-is-the-reference",
+      "q": "¿Dónde está la referencia de la API?",
+      "a": "La página de [claves de API](/api-keys) muestra un ejemplo funcional, y la [referencia de la API de liquidación](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada."
+    },
+    {
+      "id": "is-there-a-per-call-charge",
+      "q": "¿Hay un cargo por llamada a la API?",
+      "a": "No. El único cargo es la comisión del 1% sobre cada pago."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Obtén una clave de API",
+      "href": "/api-keys"
+    },
+    {
+      "label": "Abre la guía de integración",
+      "href": "/integrate"
+    }
+  ],
+  "related": [
+    "/for/developers",
+    "/for/developers/marketplace-payments",
+    "/how-it-works/dispute-resolution"
+  ],
+  "updated": "2026-12-14"
+}

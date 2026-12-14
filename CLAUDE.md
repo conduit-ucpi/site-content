@@ -64,8 +64,23 @@ every change as if it is already live.
 - A page must be worth reading on its own. **Never make a page by copying another and swapping a
   word**: search engines treat that as spam and it can sink the whole site. A new page needs at
   least 250 words of its own, and its own angle, examples and questions.
-- **English and Spanish change together.** A change to `site/faq.en.json` or to `app.en` in
-  `site/footer.json` is made in the Spanish too, in the same pull request. Spanish is Latin
+- **English and Spanish change together.** A change to `site/faq.en.json`, `site/menu.json`,
+  `site/home.json` or `site/footer.json` is made in the Spanish too (`faq.es.json`,
+  `menu.es.json`, `home.es.json`, `app.es` and `footer.landing.es.json`), in the same pull
+  request. A Spanish file has the links of its English one, in the same order.
+- **Every landing page has its Spanish beside it**: `pages/pricing.es.json` beside
+  `pages/pricing.json`. Nothing writes it automatically (owner's decision, 14 Dec 2026: no API key
+  in this repository). `node tools/translate/translate.mjs`, run by a person, writes it from the
+  English; it leaves alone Spanish that was committed after the English last changed.
+  The vocabulary is `tools/translate/glossary.md`: change a term there, not page by page. The
+  script has tests (`node --test tools/translate`); write the test first when changing it. The Spanish file has the same
+  sections, questions and tables under the same `id`s, and every link and button leads where the
+  English one does: only the words differ. Its breadcrumb labels are the Spanish names of the
+  pages (the menu's, in `site/menu.es.json`). "Third Voter" is "Tercer Votante"; "escrow" stays
+  in English and is only ever what we are compared with. Spanish never fails the check or a build
+  (owner's decision, 14 Dec 2026): a page with no Spanish, Spanish older than its English, or
+  Spanish that is not the same page is shown in English, with a warning naming the file; a
+  wording rule broken or a sentence left in English is shown, with a warning.
   American and informal ("tú"), with "billetera" for wallet and "pago protegido" for a protected
   payment; never "escrow" or "depósito en garantía" for our own service.
 - An `id` in the FAQ is an address other pages and other sites link to. Do not change one.

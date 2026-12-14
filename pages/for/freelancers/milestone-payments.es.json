@@ -1,0 +1,119 @@
+{
+  "search": "pagos por hitos para freelancers",
+  "seo": {
+    "title": "Pagos por hitos para freelancers, con fondos por adelantado",
+    "description": "Divide un trabajo freelance en hitos y haz que cada uno tenga fondos antes de empezarlo. Cómo armar las etapas, fijar las fechas y manejar cambios. Comisión de 1%.",
+    "keywords": "pagos por hitos freelancer, pagos por hitos, escrow por hitos para freelancers, pagos por etapas para freelancers"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    },
+    {
+      "label": "Pagos por hitos",
+      "href": "/for/freelancers/milestone-payments"
+    }
+  ],
+  "eyebrow": "Para freelancers",
+  "heading": "Pagos por hitos para freelancers: cada etapa con fondos antes de que la empieces",
+  "lead": "Los pagos por hitos dividen un trabajo en etapas, cada una con su propio precio y su propia entrega. Limitan cuánto puede perder cada parte en cualquier momento. Con Stabledrop cada hito es su propio pago protegido: el cliente pone los fondos antes de que empieces esa etapa, y se te liberan en su fecha de cobro. Esta página explica cómo estructurar las etapas.",
+  "sections": [
+    {
+      "id": "why-milestones",
+      "heading": "Por qué dividir un trabajo en hitos",
+      "body": "En un proyecto de $6,000 que se paga al final, tú cargas con $6,000 de riesgo durante semanas. Si se paga todo por adelantado, lo carga el cliente. Dividido en cuatro hitos de $1,500, ninguno de los dos queda expuesto nunca a más de una etapa.\n\nLos hitos también hacen más pequeños los desacuerdos. Una discusión sobre una etapa trata del entregable de esa etapa y del dinero de esa etapa, mientras el resto del proyecto sigue adelante."
+    },
+    {
+      "id": "how-to-set-them-up",
+      "heading": "Cómo configurar los hitos",
+      "body": "Crea una solicitud de pago por etapa. No necesitas crearlas todas a la vez.\n\n1. **Primero acuerden las etapas por escrito:** qué se entrega en cada una, el precio y la fecha.\n2. **Solicita el primer hito.** Nombra el entregable en la descripción y fija la fecha de cobro unos días después de la fecha de entrega, para que el cliente tenga tiempo de revisar.\n3. **Empieza esa etapa cuando tenga fondos.**\n4. **Solicita el siguiente hito** cuando entregues el actual, para que la siguiente etapa tenga fondos antes de que la comiences."
+    },
+    {
+      "id": "a-sensible-structure",
+      "heading": "Una estructura que funciona",
+      "body": "Un esquema común para un trabajo de diseño y desarrollo.",
+      "table": {
+        "head": [
+          "Hito",
+          "Entregable",
+          "Parte del precio",
+          "Tiempo de revisión antes del cobro"
+        ],
+        "rows": [
+          [
+            "1. Descubrimiento",
+            "Un brief y un plan por escrito",
+            "15%",
+            "2 días"
+          ],
+          [
+            "2. Diseño",
+            "Diseños aprobados",
+            "30%",
+            "3 días"
+          ],
+          [
+            "3. Desarrollo",
+            "Una versión funcional para probar",
+            "40%",
+            "5 días"
+          ],
+          [
+            "4. Entrega final",
+            "Archivos finales y correcciones",
+            "15%",
+            "3 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "when-things-change",
+      "heading": "Cuando cambia el alcance",
+      "body": "Los cambios de alcance son donde los trabajos por hitos salen mal. Trata un cambio como un hito nuevo con su propio pago, no como algo que hay que meter a la fuerza en uno existente. El cliente pone los fondos del trabajo adicional antes de que lo hagas, y las etapas originales quedan limpias.\n\nSi una etapa se va a atrasar, avísale al cliente antes de su fecha de cobro. Un cliente que ve acercarse la fecha sin que se haya entregado nada abrirá una disputa, con razón. La solución más simple es que haga exactamente eso: los fondos quedan congelados mientras terminas, y cuando entregas, los dos la resuelven a tu favor."
+    }
+  ],
+  "faq": [
+    {
+      "id": "how-many-milestones",
+      "q": "¿Cuántos hitos debe tener un trabajo?",
+      "a": "Los suficientes para que ninguna etapa sea más de lo que cualquiera de los dos podría permitirse perder. De tres a cinco funciona para la mayoría de los proyectos."
+    },
+    {
+      "id": "does-each-milestone-cost-a-fee",
+      "q": "¿Hay una comisión en cada hito?",
+      "a": "Cada uno es un pago, así que cada uno lleva la comisión de 1%. El total es el mismo 1% del proyecto."
+    },
+    {
+      "id": "can-the-client-fund-everything-at-once",
+      "q": "¿El cliente puede poner los fondos de todo el proyecto de una vez?",
+      "a": "Sí, como pagos separados con distintas fechas de cobro. La mayoría de los clientes prefiere poner los fondos de una etapa a la vez."
+    },
+    {
+      "id": "what-if-we-disagree-on-a-milestone",
+      "q": "¿Qué pasa si no estamos de acuerdo sobre un hito?",
+      "a": "Solo ese pago se ve afectado. El cliente puede disputarlo, y ustedes acuerdan un reparto o recurren a un Tercer Votante. Los demás hitos no se tocan."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar el primer hito",
+      "href": "/create"
+    },
+    {
+      "label": "Para freelancers",
+      "href": "/for/freelancers"
+    }
+  ],
+  "related": [
+    "/for/freelancers",
+    "/for/freelancers/crypto-invoice",
+    "/how-it-works/dispute-resolution"
+  ],
+  "updated": "2026-12-14"
+}

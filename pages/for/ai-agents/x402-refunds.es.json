@@ -1,0 +1,124 @@
+{
+  "search": "reembolso x402",
+  "seo": {
+    "title": "Reembolsos en x402: si un agente paga mal | Stabledrop",
+    "description": "Los pagos x402 se liquidan al instante y el protocolo no define reembolso ni retención. Qué implica para los agentes de IA y cómo añadir un plazo de disputa.",
+    "keywords": "reembolso x402, escrow x402, disputa x402, contracargo x402, reembolso de pagos x402"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Reembolsos en x402",
+      "href": "/for/ai-agents/x402-refunds"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "Reembolsos en x402: no existen, y cuándo importa",
+  "lead": "El protocolo no puede reembolsar un pago x402. El pago se liquida en la blockchain como parte de la solicitud, y x402 no define ningún paso de retención, reembolso o disputa. Ese es el diseño correcto para pagos diminutos entre máquinas. Para un pago más grande que un agente hace por una persona, usa un pago que espera: Stabledrop mantiene los fondos retenidos en un contrato hasta una fecha de cobro y permite que la persona abra una disputa antes de esa fecha.",
+  "sections": [
+    {
+      "id": "why-no-refund",
+      "heading": "Por qué x402 no tiene reembolso",
+      "body": "x402 recupera el código de estado HTTP 402, Payment Required. Un servidor responde a una solicitud con un precio. El cliente adjunta un pago firmado en stablecoins y vuelve a pedir. El pago se liquida en la blockchain y el servidor devuelve lo que se compró.\n\nEl protocolo cubre ese intercambio y nada de lo que viene después. Una vez que la transferencia se liquida, el dinero es del vendedor. Recuperarlo significa que el vendedor decida enviarlo, exactamente igual que con cualquier transferencia de stablecoins. Algunos proyectos construyen funciones de reembolso o de retención sobre x402, pero son independientes del protocolo y cada una funciona a su manera."
+    },
+    {
+      "id": "when-it-matters",
+      "heading": "Cuándo importa que no haya reembolso",
+      "body": "Depende de qué se compra y para quién.",
+      "table": {
+        "head": [
+          "Tipo de pago",
+          "Monto típico",
+          "¿Es aceptable un pago definitivo?"
+        ],
+        "rows": [
+          [
+            "Un agente que paga por llamada a una API o por página",
+            "Fracciones de centavo",
+            "Sí. La pérdida por una mala llamada es insignificante y lo que importa es la velocidad."
+          ],
+          [
+            "Un agente que compra un conjunto de datos o un informe",
+            "Unos pocos dólares",
+            "Por lo general. Una mala compra es una molestia."
+          ],
+          [
+            "Un agente que paga una factura, a un freelancer o una reserva por una persona",
+            "De decenas a miles de dólares",
+            "No. Alguien va a querer revisarlo, y un error sale caro."
+          ],
+          [
+            "Una compra a un vendedor con el que nadie ha tratado antes",
+            "Cualquier monto real",
+            "No. La entrega no ha ocurrido cuando se hace el pago."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a-payment-that-waits",
+      "heading": "La alternativa: un pago que espera",
+      "body": "Quienes buscan escrow para x402 quieren lo mismo que el escrow le da a una persona: el vendedor puede ver el dinero, y el comprador puede detenerlo si la mercancía nunca llega. Stabledrop hace eso con un contrato en lugar de una empresa que tiene los fondos en su poder.\n\n- El agente paga a un contrato de pago en Base. El vendedor puede ver que los fondos están comprometidos.\n- El contrato libera los fondos al vendedor en la fecha de cobro que acordaron las dos partes.\n- Hasta entonces el comprador designado puede abrir una disputa, lo que congela los fondos.\n- Un pago congelado se libera cuando dos de los tres, el comprador, el vendedor y el Tercer Votante, ingresan el mismo reparto.\n\nStabledrop nunca tiene el dinero, y el contrato solo puede pagarle al comprador o al vendedor. La comisión es de 1%, con un mínimo de $0.30."
+    },
+    {
+      "id": "before-an-agent-pays",
+      "heading": "Preguntas que resolver antes de que pague un agente",
+      "body": "Sea cual sea la forma en que paga tu agente, cuatro preguntas deciden si un pago definitivo es aceptable.\n\n- **¿Podrías dejar pasar la pérdida?** Si un pago equivocado no valdría cinco minutos de tu tiempo, paga al instante.\n- **¿La entrega ya ocurrió?** Pagar por una respuesta que acabas de recibir es distinto de pagar por mercancía que llegará la semana que viene.\n- **¿Conoces al vendedor?** Una primera compra a un desconocido es donde ocurre la mayor parte del fraude en pagos, tanto para personas como para agentes.\n- **¿Una persona va a leer el informe?** Si alguien va a revisar lo que compró el agente, dale un plazo en el que revisar todavía pueda cambiar algo.\n\nCuando las respuestas apuntan a la cautela, el costo de esperar es pequeño. Un pago protegido igual compromete el dinero de inmediato, así que el vendedor puede empezar a trabajar o enviar. Solo se retrasa la liberación."
+    },
+    {
+      "id": "use-both",
+      "heading": "Usa cada uno donde encaja",
+      "body": "No son rivales. Un agente puede pagar por solicitud con x402 todo el día y aun así usar un pago protegido para la única compra que importa. Stabledrop deliberadamente no está hecho para micropagos: un plazo de disputa en un pago de un centavo sería absurdo.\n\nLos dos incluso comparten un mecanismo. Ambos pueden financiarse con una autorización de token que firma el pagador y que envía otra persona, así que el pagador no necesita gas. La diferencia es adónde va el dinero: directo al vendedor, o a un contrato que espera."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-you-refund-an-x402-payment",
+      "q": "¿Se puede reembolsar un pago x402?",
+      "a": "Solo si el vendedor devuelve el dinero. El protocolo no tiene un paso de reembolso, y el pagador no puede revertir una transferencia de stablecoins ya liquidada."
+    },
+    {
+      "id": "does-x402-have-escrow",
+      "q": "¿x402 tiene escrow incorporado?",
+      "a": "No. x402 le paga directamente al vendedor. Retener los fondos hasta la entrega requiere algo encima o al lado, como un contrato de pago con una fecha de cobro."
+    },
+    {
+      "id": "is-stabledrop-an-x402-facilitator",
+      "q": "¿Stabledrop es compatible con x402?",
+      "a": "No, y no pretende serlo. Stabledrop es para pagos que vale la pena revisar, hechos en nombre de personas. Liquida en el formato de recibo de AP2 y se usa a través de un servidor MCP o por HTTP simple."
+    },
+    {
+      "id": "how-long-is-the-dispute-window",
+      "q": "¿Cuánto tiempo tiene el comprador para disputar?",
+      "a": "Hasta la fecha de cobro de los términos del pago. La elige quien prepara el pago, y puede ser cero, lo que significa ningún recurso. La solicitud tiene que indicarla; no hay valor por defecto."
+    },
+    {
+      "id": "who-decides-a-dispute",
+      "q": "¿Quién decide una disputa?",
+      "a": "Los fondos se mueven cuando dos de los tres, el comprador, el vendedor y el Tercer Votante, acuerdan el mismo reparto. Consulta las [reglas de disputa](/dispute-policy)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Mira cómo pagan los agentes con Stabledrop",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "x402 frente a AP2",
+      "href": "/for/ai-agents/x402-vs-ap2"
+    }
+  ],
+  "related": [
+    "/for/ai-agents/x402-vs-ap2",
+    "/for/ai-agents/mcp-payments",
+    "/for/ai-agents"
+  ],
+  "updated": "2026-12-14"
+}

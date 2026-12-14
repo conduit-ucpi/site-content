@@ -1,0 +1,106 @@
+{
+  "search": "glosario de pagos con stablecoins",
+  "seo": {
+    "title": "Glosario de términos de pagos protegidos | Stabledrop",
+    "description": "Definiciones breves de los términos de un pago con stablecoins retenido hasta una fecha: plazo de disputa, Tercer Votante, sin custodia, sin gas, contracargo y más.",
+    "keywords": "glosario de pagos con stablecoins, términos de pagos cripto, glosario de protección de pagos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Glosario",
+      "href": "/guides/glossary"
+    }
+  ],
+  "eyebrow": "Glosario",
+  "heading": "Glosario: los términos que se usan en los pagos protegidos",
+  "lead": "Este glosario define las palabras que aparecen cuando un pago queda retenido hasta una fecha en lugar de enviarse directo al vendedor. Cada entrada da una definición de una oración, y luego la explicación suficiente para usar el término correctamente.",
+  "sections": [
+    {
+      "id": "the-terms",
+      "heading": "Los términos",
+      "body": "Siete términos cubren casi todo lo que hay en este sitio. Aparecen en el orden alfabético de sus nombres en inglés. Si el tema es nuevo para ti, lee primero plazo de disputa, Tercer Votante y pago sin custodia: entre los tres describen cómo un pago puede quedar retenido sin que nadie lo tenga, y qué pasa cuando comprador y vendedor no están de acuerdo. Los otros cuatro explican palabras que encontrarás en el camino.",
+      "table": {
+        "head": [
+          "Término",
+          "En una línea"
+        ],
+        "rows": [
+          [
+            "[Contracargo](/guides/glossary/chargeback)",
+            "Un pago con tarjeta revertido por el banco del titular de la tarjeta"
+          ],
+          [
+            "[Plazo de disputa](/guides/glossary/dispute-window)",
+            "El tiempo en que un comprador puede objetar antes de que el vendedor cobre"
+          ],
+          [
+            "[Pago sin gas](/guides/glossary/gasless-payment)",
+            "Un pago en blockchain cuya comisión de red la paga otro"
+          ],
+          [
+            "[Pago sin custodia](/guides/glossary/non-custodial-payment)",
+            "Un pago que ninguna empresa retiene nunca"
+          ],
+          [
+            "[Solicitud de pago](/guides/glossary/payment-request)",
+            "La invitación a pagar de un vendedor, con las condiciones incluidas"
+          ],
+          [
+            "[Escrow con contrato inteligente](/guides/glossary/smart-contract-escrow)",
+            "Código, no una empresa, que retiene fondos hasta que se cumple una condición"
+          ],
+          [
+            "[Tercer Votante](/guides/glossary/third-voter)",
+            "La parte cuyo voto puede resolver una disputa junto con uno de los dos lados"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "two-words-we-use-carefully",
+      "heading": "Dos palabras que usamos con cuidado",
+      "body": "**Escrow** es una actividad regulada en muchos lugares: una empresa con licencia que retiene dinero para dos partes. Stabledrop no es eso, así que describimos lo que ofrecemos como un pago protegido y usamos \"escrow\" solo al comparar.\n\n**Fecha de cobro** es el término para la fecha en que el contrato le paga al vendedor. En otros lugares puedes ver \"vencimiento\" o \"fecha de liberación\" para lo mismo.\n\n**Tercer Votante** se escribe siempre así. Es un rol con un único poder acotado, el de estar de acuerdo con una de las dos partes, y palabras como juez o réferi sugerirían más de lo que puede hacer."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-a-protected-payment",
+      "q": "¿Qué es un pago protegido?",
+      "a": "Un pago con stablecoins enviado a un contrato que le paga al vendedor en una fecha acordada, y que el comprador puede disputar antes de esa fecha. Nadie retiene los fondos mientras tanto."
+    },
+    {
+      "id": "what-is-a-payout-date",
+      "q": "¿Qué es una fecha de cobro?",
+      "a": "La fecha escrita en un pago protegido en la que el vendedor cobra automáticamente, salvo que una disputa haya congelado los fondos."
+    },
+    {
+      "id": "where-are-the-rules",
+      "q": "¿Dónde están las reglas completas?",
+      "a": "En las [reglas de disputa](/dispute-policy) y en los [términos del servicio](/terms-of-service)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    },
+    {
+      "label": "Cómo funciona",
+      "href": "/how-it-works"
+    }
+  ],
+  "related": [
+    "/guides",
+    "/how-it-works/dispute-resolution",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

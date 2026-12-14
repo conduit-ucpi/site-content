@@ -1,0 +1,119 @@
+{
+  "search": "pasarela de pago sin contracargos",
+  "seo": {
+    "title": "Una pasarela de pago sin contracargos | Stabledrop",
+    "description": "En tarjetas los contracargos no se evitan, solo se pelean. Un pago con stablecoins no tiene: el comprador disputa antes de la fecha de cobro, nunca después. 1%.",
+    "keywords": "pasarela de pago sin contracargos, procesador de pagos sin contracargos, evitar contracargos, pagos sin contracargos, fraude amistoso"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Sin contracargos",
+      "href": "/for/merchants/stop-chargebacks"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Una pasarela de pago sin contracargos, y a qué renuncias a cambio",
+  "lead": "Ninguna pasarela de tarjetas puede prometer que no habrá contracargos, porque el derecho a revertir un pago con tarjeta pertenece al banco del titular. La única forma de no tener ninguno es cobrar por un método que no tenga un banco en el medio. Un pago con stablecoins a través de Stabledrop es uno de ellos: un comprador puede abrir una disputa antes de la fecha de cobro, lo que congela los fondos, y después de esa fecha el pago es definitivo. El costo es que los clientes pagan en stablecoins.",
+  "sections": [
+    {
+      "id": "why-cards-always-have-them",
+      "heading": "Por qué los pagos con tarjeta siempre tendrán contracargos",
+      "body": "Un contracargo es una regla de las redes de tarjetas. El titular le pide a su banco que revierta un cargo, el banco le quita el dinero al comercio, y el comercio puede entonces discutirlo. Las herramientas que se venden para \"detener\" los contracargos hacen una de tres cosas: bloquear los pedidos riesgosos antes de que ocurran, avisarte para que puedas reembolsar primero, o ayudarte a reunir evidencia después. Ninguna elimina el derecho del titular.\n\nEl tipo más difícil de prevenir es el fraude amistoso, en el que un cliente real que recibió la mercancía disputa de todos modos. El comercio tiene las pruebas y aun así pierde a menudo, y paga la comisión en cualquier caso."
+    },
+    {
+      "id": "what-a-chargeback-costs",
+      "heading": "Lo que realmente cuesta un contracargo",
+      "body": "La venta perdida es solo el comienzo.",
+      "table": {
+        "head": [
+          "Costo",
+          "Contracargo de tarjeta",
+          "Disputa en un pago protegido"
+        ],
+        "rows": [
+          [
+            "El monto de la venta",
+            "Se retira de inmediato",
+            "Congelado, no retirado"
+          ],
+          [
+            "Una comisión por disputa",
+            "$15–$25, ganes o pierdas",
+            "Ninguna"
+          ],
+          [
+            "La mercancía",
+            "Normalmente perdida",
+            "Parte de lo que tú y el comprador resuelven"
+          ],
+          [
+            "Tu reputación",
+            "Cuenta en contra de tu tasa de contracargos",
+            "No hay nada contra lo que contar"
+          ],
+          [
+            "Cuánto tiempo estás expuesto",
+            "Meses después de la venta",
+            "Hasta la fecha de cobro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-disputes-work-instead",
+      "heading": "Cómo funcionan las disputas cuando no hay contracargos",
+      "body": "Los compradores igual necesitan protección, o no le pagarán a una tienda que no conocen. Aquí la protección llega antes de que el dinero te llegue a ti.\n\nUn comprador que tiene un problema abre una disputa antes de la fecha de cobro y propone un reembolso. Los fondos quedan congelados. Tú respondes con tu propia cifra, y cuando ambos ingresan el mismo reparto el contrato lo paga. Si no logran ponerse de acuerdo, un Tercer Votante lo resuelve con uno de ustedes. [Protección al comprador](/how-it-works/buyer-protection) explica el detalle.\n\nUn comprador que disputa de forma deshonesta no gana nada con eso: no puede obtener el dinero sin tu acuerdo o el de un Tercer Votante."
+    },
+    {
+      "id": "what-you-give-up",
+      "heading": "A qué renuncias",
+      "body": "Mira el intercambio con realismo.\n\n- **Alcance.** Todos los clientes tienen una tarjeta. Menos tienen stablecoins, aunque el checkout los ayuda a comprar algunas.\n- **Cobro instantáneo.** Cobras en la fecha de cobro, no el día de la venta.\n- **Cobros recurrentes.** Cada pago es uno que el cliente hace por sí mismo.\n\nPara un comercio que pierde un pequeño porcentaje de sus ingresos por contracargos, eso suele ser un buen intercambio para una parte de sus ventas. Para uno con una tasa de contracargos baja y clientes que nunca usaron una stablecoin, no lo es."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-a-gateway-with-no-chargebacks",
+      "q": "¿Existe una pasarela de pago sin contracargos?",
+      "a": "No para tarjetas. Los métodos de pago sin un banco en el medio, como las stablecoins, no tienen mecanismo de contracargo. Stabledrop añade un plazo de disputa antes del cobro para que los compradores sigan protegidos."
+    },
+    {
+      "id": "what-is-friendly-fraud",
+      "q": "¿Qué es el fraude amistoso?",
+      "a": "Un contracargo iniciado por un cliente genuino que recibió lo que compró. Es el tipo que los comercios pierden más a menudo a pesar de tener pruebas."
+    },
+    {
+      "id": "can-a-buyer-dispute-after-payout",
+      "q": "¿Puede un comprador abrir una disputa después de que cobré?",
+      "a": "No. Una vez que pasa la fecha de cobro sin disputa, el pago no se puede reabrir."
+    },
+    {
+      "id": "does-a-dispute-hurt-my-account",
+      "q": "¿Las disputas cuentan en mi contra?",
+      "a": "No. No hay tasa de contracargos, ni umbral, ni cuenta que penalizar."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Agregar un checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Cómo funciona la protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    }
+  ],
+  "related": [
+    "/how-it-works/buyer-protection",
+    "/for/merchants/no-account-freezes",
+    "/for/merchants"
+  ],
+  "updated": "2026-12-14"
+}

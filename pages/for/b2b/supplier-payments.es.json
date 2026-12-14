@@ -1,0 +1,102 @@
+{
+  "search": "pagar a proveedores en china",
+  "seo": {
+    "title": "Paga a proveedores en el extranjero con retención | Stabledrop",
+    "description": "¿Pagas un anticipo a un proveedor extranjero antes de producir? Que quede retenido en un contrato hasta una fecha acordada: él ve los fondos y tú puedes disputar.",
+    "keywords": "pagar a proveedores en china, pagar a proveedores en el extranjero, protección del anticipo a proveedores, pagar a un fabricante de forma segura, pagar a proveedores con usdt"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para empresas",
+      "href": "/for/b2b"
+    },
+    {
+      "label": "Pagos a proveedores",
+      "href": "/for/b2b/supplier-payments"
+    }
+  ],
+  "eyebrow": "Para empresas",
+  "heading": "Paga a proveedores en el extranjero sin enviar el anticipo a ciegas",
+  "lead": "Los importadores suelen pagarle al proveedor un anticipo por transferencia bancaria antes de la producción y el saldo antes del envío. Cada transferencia es definitiva, tarda días y cuesta comisiones en ambos extremos. Si tu proveedor acepta stablecoins, como hacen ahora muchos exportadores, hay otra forma. Pagas el anticipo a un contrato. El proveedor puede ver que está comprometido y empieza la producción, y el contrato lo libera en una fecha que acordaron, salvo que abras una disputa antes.",
+  "sections": [
+    {
+      "id": "the-usual-terms",
+      "heading": "Las condiciones habituales, y dónde está el riesgo",
+      "body": "Un pedido típico se paga 30% al hacer el pedido y 70% antes de que salga la mercancía. El comprador queda expuesto dos veces: el anticipo se paga antes de que se fabrique nada, y el saldo antes de que se haya recibido nada.\n\nLas plataformas de comercio y las cartas de crédito existen para gestionar esto, y se adaptan a pedidos grandes o recurrentes. Para un primer pedido de unos pocos miles de dólares a una fábrica encontrada en internet, a menudo no están disponibles o cuestan demasiado, y el comprador transfiere el anticipo y espera."
+    },
+    {
+      "id": "structuring-the-payments",
+      "heading": "Cómo estructurar los dos pagos",
+      "body": "Usa un pago protegido para cada etapa, con una fecha de cobro ligada a algo que puedas comprobar.",
+      "table": {
+        "head": [
+          "Pago",
+          "Monto",
+          "Fecha de cobro",
+          "Qué compruebas antes de esa fecha"
+        ],
+        "rows": [
+          [
+            "Anticipo",
+            "30%",
+            "Después de la fecha acordada para las muestras o fotografías de producción",
+            "Que la producción realmente empezó"
+          ],
+          [
+            "Saldo",
+            "70%",
+            "Después de la fecha en que la mercancía debería haberse enviado, con un margen",
+            "Los documentos de envío y el seguimiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-it-does-and-does-not-cover",
+      "heading": "Qué cubre y qué no",
+      "body": "La fecha de cobro te da un plazo para objetar antes de que se libere cada pago. Si la fábrica deja de responder después del anticipo, abres una disputa y el anticipo queda congelado. Si los documentos de envío no aparecen, lo mismo aplica al saldo.\n\nNo inspecciona la mercancía. Un contrato no puede saber si 2,000 unidades coinciden con la muestra. Para la calidad, usa una empresa de inspección antes de la fecha de cobro del saldo, y abre una disputa si el informe es malo. Tampoco puede ayudar después de la liberación: una vez que pasó una fecha de cobro sin disputa, el pago es definitivo."
+    },
+    {
+      "id": "practicalities",
+      "heading": "Aspectos prácticos",
+      "body": "- **Pregúntale primero al proveedor.** Muchos exportadores aceptan USDT; menos conocen USDC. Cualquiera de las dos funciona aquí, y ambas deben estar en Base.\n- **Pon las condiciones en la descripción:** el número de pedido, qué se está fabricando y las fechas.\n- **Acuerda la vía de disputa en tu orden de compra,** incluido a quién aceptarían ambos como Tercer Votante si no logran resolverlo entre ustedes.\n- **Cuida tus propias reglas.** Pagar importaciones en stablecoins tiene consecuencias fiscales y de declaración que varían según el país. Pregúntale a tu contador."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-the-safest-way-to-pay-a-supplier",
+      "q": "¿Cuál es la forma más segura de pagarle a un proveedor en el extranjero?",
+      "a": "Una en la que cada pago se libera solo después de que tienes evidencia de la etapa que paga. Las plataformas de comercio, las cartas de crédito y los pagos con fecha de cobro hacen esto de distintas maneras."
+    },
+    {
+      "id": "will-my-supplier-accept-it",
+      "q": "¿Mi proveedor aceptará esto?",
+      "a": "Solo necesita una dirección de correo electrónico para cobrar. Que esté dispuesto es una cuestión comercial: los proveedores que ya aceptan stablecoins normalmente lo están, porque pueden ver los fondos antes de empezar."
+    },
+    {
+      "id": "what-does-it-cost-compared-with-a-wire",
+      "q": "¿Cómo se compara el costo con el de una transferencia bancaria?",
+      "a": "1% del monto. En pedidos pequeños eso suele ser menos que los cargos de transferencia y de conversión; en los grandes una transferencia puede ser más barata, aunque más lenta y sin retención."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Para empresas",
+      "href": "/for/b2b"
+    }
+  ],
+  "related": [
+    "/for/b2b",
+    "/compare/usdt-escrow",
+    "/how-it-works/dispute-resolution"
+  ],
+  "updated": "2026-12-14"
+}

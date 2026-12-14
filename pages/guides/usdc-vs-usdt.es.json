@@ -1,0 +1,119 @@
+{
+  "search": "usdc o usdt",
+  "seo": {
+    "title": "USDC o USDT para pagos: cuál usar | Stabledrop",
+    "description": "USDC y USDT buscan valer un dólar. Para hacer o recibir un pago, las diferencias prácticas son quién tiene cuál, la red y cómo convertirlas en dinero bancario.",
+    "keywords": "usdc o usdt, usdc vs usdt, es usdc más segura que usdt, usdc o usdt para pagos, diferencia entre usdc y usdt"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Guías",
+      "href": "/guides"
+    },
+    {
+      "label": "USDC frente a USDT",
+      "href": "/guides/usdc-vs-usdt"
+    }
+  ],
+  "eyebrow": "Guía",
+  "heading": "USDC frente a USDT para pagos: ¿cuál deberías usar?",
+  "lead": "Para un pago, USDC y USDT hacen el mismo trabajo: cada una es una moneda digital pensada para valer un dólar estadounidense. La elección normalmente se reduce a cosas prácticas. Usa la que la otra parte ya tiene, comprueba que ambos se refieren a la misma red y piensa en cómo vas a convertirla de nuevo en dinero bancario. Esta guía cubre eso, y no intenta decirte cuál es la mejor inversión, porque ninguna es una inversión.",
+  "sections": [
+    {
+      "id": "what-they-have-in-common",
+      "heading": "Lo que tienen en común",
+      "body": "Ambas las emite una empresa que mantiene reservas y promete canjear una moneda por un dólar. Ambas existen en muchas redes blockchain. Ambas se mueven en segundos por una pequeña comisión de red, y ninguna te paga por tenerla.\n\nPara la persona que hace un solo pago, se comportan de manera idéntica. Las diferencias están en los detalles."
+    },
+    {
+      "id": "the-practical-differences",
+      "heading": "Las diferencias prácticas",
+      "body": "Estas son características generales, no una clasificación.",
+      "table": {
+        "head": [
+          "",
+          "USDC",
+          "USDT"
+        ],
+        "rows": [
+          [
+            "Emisor",
+            "Circle",
+            "Tether"
+          ],
+          [
+            "Dónde se usa más",
+            "Norteamérica y Europa, y entre empresas",
+            "En todo el mundo, sobre todo en Asia, América Latina y en el trading"
+          ],
+          [
+            "Cantidad en circulación",
+            "Menor",
+            "Mayor"
+          ],
+          [
+            "Convertirla en dinero bancario",
+            "A menudo más barato, en particular en Estados Unidos",
+            "Ampliamente admitida; es común una pequeña comisión del exchange"
+          ],
+          [
+            "Quién suele pedirla",
+            "Las empresas y sus contadores",
+            "Los traders y los proveedores en el extranjero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "is-one-safer",
+      "heading": "¿Es una más segura que la otra?",
+      "body": "La gente pregunta esto porque ambas dependen de que su emisor mantenga reservas suficientes. Cada una tuvo momentos en los que su precio se alejó de un dólar por poco tiempo, y cada una se recuperó. Los emisores publican información sobre sus reservas, con distinto grado de detalle, y los reguladores de distintos países las tratan de manera diferente.\n\nNosotros no las calificamos. Para un pago que se hace y se recibe en cuestión de días, el riesgo que importa es con mucha más frecuencia la otra parte, o un error con una dirección o una red, que la moneda. Si planeas mantener un saldo grande durante mucho tiempo, lee la información que publica cada emisor y busca asesoría."
+    },
+    {
+      "id": "the-network-matters-more",
+      "heading": "La red importa más que la moneda",
+      "body": "La forma más común de perder dinero con cualquiera de las dos monedas es enviarla por una red en la que el destinatario no puede recibir. \"USDT\" en una red y \"USDT\" en otra son cosas separadas, y un pago enviado a la equivocada normalmente se pierde.\n\nAcuerda siempre la red además de la moneda. Un pago protegido de Stabledrop usa Base tanto para USDC como para USDT."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-usdc-safer-than-usdt",
+      "q": "¿Es USDC más segura que USDT?",
+      "a": "Ambas buscan mantener el valor de un dólar y ambas dependen de las reservas de su emisor. No las clasificamos. Para un pago de corta duración, los riesgos prácticos están en otra parte."
+    },
+    {
+      "id": "which-is-better-for-business",
+      "q": "¿Cuál es mejor para pagos entre empresas?",
+      "a": "La que use tu contraparte. Las empresas de Estados Unidos y Europa prefieren USDC con más frecuencia; muchos proveedores en el extranjero prefieren USDT."
+    },
+    {
+      "id": "can-i-swap-between-them",
+      "q": "¿Puedo cambiar una por la otra?",
+      "a": "Sí, en la mayoría de los exchanges, por una pequeña comisión."
+    },
+    {
+      "id": "does-the-fee-differ",
+      "q": "¿Stabledrop cobra distinto por cada una?",
+      "a": "No. La comisión es de 1% con un mínimo de $0.30 para cualquiera de las dos."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Todas las guías",
+      "href": "/guides"
+    }
+  ],
+  "related": [
+    "/compare/usdc-escrow",
+    "/compare/usdt-escrow",
+    "/guides/how-to-send-usdc"
+  ],
+  "updated": "2026-12-14"
+}

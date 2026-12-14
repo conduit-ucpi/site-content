@@ -80,7 +80,7 @@
     {
       "id": "platform-rules",
       "heading": "Platform rules",
-      "body": "Most social networks say in their terms that accounts may not be sold or transferred, and an account that changes hands can be restricted or removed if the platform notices. Buyer and seller take that risk on themselves, and should agree who bears it if it happens during the window.\n\nStabledrop holds the payment. It has no part in the transfer of the account and no relationship with any platform."
+      "body": "Most social networks say in their terms that accounts may not be sold or transferred, and an account that changes hands can be restricted or removed if the platform notices. Buyer and seller take that risk on themselves, and should agree who bears it if it happens during the window.\n\nThe payment is held in a vault Stabledrop cannot access. Stabledrop has no part in the transfer of the account and no relationship with any platform."
     }
   ],
   "faq": [
@@ -120,5 +120,5 @@
     "/for/p2p/domains-and-websites",
     "/for/p2p"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-14"
 }

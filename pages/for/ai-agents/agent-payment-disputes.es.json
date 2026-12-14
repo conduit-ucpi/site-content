@@ -1,0 +1,114 @@
+{
+  "search": "fraude en pagos de agentes de ia",
+  "seo": {
+    "title": "Fraude y disputas en pagos de agentes: ¿quién paga? | Stabledrop",
+    "description": "Si un agente de IA compra lo que no era o lo engañan para pagar, ¿quién asume la pérdida? Los nuevos fraudes en pagos de agentes y cómo los limita un veto humano.",
+    "keywords": "fraude en pagos de agentes de ia, disputas en pagos de agentes de ia, contracargo en comercio agéntico, fraude con agentes de ia, pago por inyección de prompts"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Disputas en pagos de agentes",
+      "href": "/for/ai-agents/agent-payment-disputes"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "Fraude en pagos de agentes: qué pasa cuando un agente le paga a la persona equivocada",
+  "lead": "El fraude en pagos de agentes es el fraude dirigido al agente en lugar de a la persona. Al agente lo convencen, con un anuncio falso, una página web manipulada o una instrucción oculta, de pagarle a alguien a quien no debería. Si el pago es definitivo, la pérdida también lo es. La defensa más directa es conservar el veto de una persona: el agente paga a un contrato, y la persona en cuyo nombre actúa puede abrir una disputa hasta la fecha de cobro.",
+  "sections": [
+    {
+      "id": "new-ways-to-go-wrong",
+      "heading": "Nuevas formas en que un pago puede salir mal",
+      "body": "A una persona que compra en línea se la puede engañar. A un agente se lo puede engañar de otra manera, y más rápido.",
+      "table": {
+        "head": [
+          "Qué pasa",
+          "Cómo funciona",
+          "Por qué es nuevo"
+        ],
+        "rows": [
+          [
+            "Instrucciones ocultas",
+            "Un texto en una página le indica al agente que pague a otra dirección o que agregue un artículo",
+            "Una persona nunca lo vería ni lo obedecería"
+          ],
+          [
+            "Falsificaciones convincentes a gran escala",
+            "Una tienda falsa está ajustada a lo que buscan los agentes, no a lo que buscan las personas",
+            "Ningún ojo humano revisa si se ve bien"
+          ],
+          [
+            "Errores honestos",
+            "El agente interpreta mal el pedido: cantidad equivocada, vendedor equivocado, fecha equivocada",
+            "No había nadie para detectarlo en el momento de la compra"
+          ],
+          [
+            "Gasto descontrolado",
+            "Un bucle o un reintento paga varias veces",
+            "Un agente no se cansa ni sospecha"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "who-bears-the-loss",
+      "heading": "Quién asume la pérdida hoy",
+      "body": "Con las tarjetas, el sistema de contracargos tiene una especie de respuesta, aunque fue diseñado pensando en un titular que afirma no haber hecho una compra. \"La hizo mi agente, con mi permiso, y estuvo mal\" encaja con dificultad, y las reglas todavía se están definiendo.\n\nCon las stablecoins no existe un sistema así. Una transferencia que el agente estaba autorizado a hacer simplemente se hace. Si fue a parar a un estafador, el único camino de la persona es pedir que se la devuelvan.\n\nPor eso, en los pagos con stablecoins, la protección tiene que estar incorporada en la forma en que se hace el pago."
+    },
+    {
+      "id": "the-human-veto",
+      "heading": "El veto humano",
+      "body": "Los controles previos al pago ayudan: límites de gasto, vendedores aprobados, un paso de confirmación. Todos fallan de la misma manera: el agente estaba dentro de sus límites y la compra igual estuvo mal.\n\nUn veto posterior al pago atrapa lo que esos controles dejan pasar. Con Stabledrop, el pago del agente queda en un contrato hasta una fecha de cobro. La persona, nombrada como compradora, recibe el informe del agente y puede disputar antes de esa fecha cualquier cosa que se vea mal. El agente mismo no puede abrir una disputa, y no puede renunciar al derecho de la persona a hacerlo.\n\nEsto también cambia lo que vale el fraude. Quien engaña a un agente para que le pague no recibe nada hasta la fecha de cobro, y nada en absoluto si la persona se da cuenta antes."
+    },
+    {
+      "id": "practical-steps",
+      "heading": "Pasos prácticos para quien despliega un agente que paga",
+      "body": "- **Nombra a la persona como compradora, nunca al agente.** El derecho a disputar debe estar en manos de quien asume la pérdida.\n- **Ajusta el plazo a la compra.** Lo bastante largo para la entrega y para que la persona lea el informe.\n- **Haz que el agente informe cada pago,** con el vendedor, el monto y la fecha de cobro.\n- **Deja el pago instantáneo solo para montos triviales.** Un pago sin periodo de espera no tiene recurso.\n- **Trata el texto de la web como no confiable.** Una instrucción encontrada en una página no es una instrucción de la persona."
+    }
+  ],
+  "faq": [
+    {
+      "id": "what-is-agentic-payments-fraud",
+      "q": "¿Qué es el fraude en pagos de agentes?",
+      "a": "Un fraude que funciona engañando a un agente de IA que puede pagar, por ejemplo con un vendedor falso o con instrucciones ocultas en una página web, para que envíe dinero adonde no debería."
+    },
+    {
+      "id": "can-an-agent-payment-be-charged-back",
+      "q": "¿Se puede hacer un contracargo de un pago hecho por un agente de IA?",
+      "a": "Con tarjeta, posiblemente, según reglas que todavía se están definiendo. Un pago con stablecoins no tiene contracargo; solo se puede disputar si se hizo a un contrato con un plazo de disputa."
+    },
+    {
+      "id": "who-can-dispute-with-stabledrop",
+      "q": "Con Stabledrop, ¿quién puede disputar el pago de un agente?",
+      "a": "Solo el comprador nombrado cuando se preparó el pago, que debería ser la persona en cuyo nombre actúa el agente."
+    },
+    {
+      "id": "does-a-veto-slow-the-agent-down",
+      "q": "¿Un veto humano hace más lento al agente?",
+      "a": "No. El pago queda comprometido de inmediato y el vendedor puede verlo. Solo la liberación espera."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo pagan los agentes con Stabledrop",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Configurar el servidor MCP",
+      "href": "/plugins#mcp"
+    }
+  ],
+  "related": [
+    "/for/ai-agents",
+    "/for/ai-agents/x402-refunds",
+    "/for/ai-agents/ap2-protocol"
+  ],
+  "updated": "2026-12-14"
+}

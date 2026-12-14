@@ -1,0 +1,133 @@
+{
+  "search": "pagos por mcp",
+  "seo": {
+    "title": "Pagos por MCP: servidor de pagos para agentes de IA | Stabledrop",
+    "description": "Un servidor MCP con el que Claude, ChatGPT o cualquier cliente MCP hace pagos con stablecoins que una persona puede disputar. Una sola dirección, comisión del 1%.",
+    "keywords": "pagos mcp, pasarela de pagos mcp, servidor mcp de pagos, servidor mcp stablecoins, pagos con claude mcp"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para agentes de IA",
+      "href": "/for/ai-agents"
+    },
+    {
+      "label": "Pagos por MCP",
+      "href": "/for/ai-agents/mcp-payments"
+    }
+  ],
+  "eyebrow": "Para agentes de IA",
+  "heading": "Pagos por MCP: dale a tu agente una herramienta de pago con veto humano",
+  "lead": "Stabledrop es un servidor MCP para pagos. Conecta una sola dirección a Claude, ChatGPT, Cursor o cualquier cliente MCP y tu agente podrá preparar un pago con stablecoins, liquidarlo y demostrar lo que ocurrió. El dinero espera en un contrato de pago hasta la fecha de cobro, así que la persona en cuyo nombre actúa el agente todavía puede objetar.",
+  "sections": [
+    {
+      "id": "what-mcp-payments-are",
+      "heading": "Qué son los pagos por MCP",
+      "body": "El Model Context Protocol (MCP) es el estándar que permite a un agente de IA usar herramientas externas. Un servidor de pagos MCP le da al agente herramientas para pagar: le pregunta al servidor qué implica un pago, lo hace y revisa el resultado, todo dentro de la conversación.\n\nLa mayoría de los servidores de pagos se queda ahí, y el pago es definitivo. Stabledrop agrega un período de espera. El agente paga a un contrato, el vendedor puede ver que el dinero está comprometido, y una persona designada tiene hasta la fecha de cobro para abrir una disputa."
+    },
+    {
+      "id": "the-tools",
+      "heading": "Las herramientas que recibe tu agente",
+      "body": "El servidor ofrece un conjunto pequeño de herramientas. Un agente normalmente las llama en este orden.",
+      "table": {
+        "head": [
+          "Herramienta",
+          "Qué hace"
+        ],
+        "rows": [
+          [
+            "`prepare_escrow_payment`",
+            "Responde a dónde debe ir el dinero y qué recibirá el vendedor, antes de que nadie firme o envíe nada."
+          ],
+          [
+            "`settle_escrow_payment`",
+            "Liquida el pago, con fondos enviados a la dirección o con la autorización firmada del pagador, y devuelve un recibo firmado."
+          ],
+          [
+            "`check_escrow_payment`",
+            "Informa el estado de un pago: con fondos, en disputa, pagado al vendedor."
+          ],
+          [
+            "`verify_escrow_receipt`",
+            "Comprueba que un recibo es auténtico y dice qué acredita."
+          ],
+          [
+            "`payment_qr`",
+            "Genera un código QR que una persona puede escanear para poner los fondos del pago desde su propia billetera."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-makes-it-safe",
+      "heading": "Por qué es seguro dárselo a un agente",
+      "body": "- **El servidor no tiene ninguna clave.** No puede firmar ni mover dinero. Recibe una firma, o los fondos llegan directamente a la dirección.\n- **Las condiciones son la dirección.** La dirección de pago se calcula a partir de las propias condiciones: token, comprador, vendedor, monto, fecha de cobro y Tercer Votante. Una solicitud cuyas condiciones lleven a cualquier otro lugar se rechaza, así que no se puede engañar a un agente para que pague a una dirección distinta por el mismo trato.\n- **Solo el comprador designado puede disputar.** No el agente que pagó ni quien tenga el recibo.\n- **Cada pago deja un recibo.** Está firmado, en formato AP2, e indica el pago al vendedor y la comisión."
+    },
+    {
+      "id": "connect",
+      "heading": "Conéctalo",
+      "body": "El servidor habla streamable HTTP en `https://api.stabledrop.me/api/ap2/mcp`. Agrega esa dirección a tu cliente como servidor MCP remoto o conector personalizado. [Configuración de MCP](/plugins#mcp) tiene la configuración exacta para Claude Code, Cursor, Claude.ai y ChatGPT.\n\nLa primera vez que tu agente llama a una herramienta, el servidor le indica cómo su persona obtiene un código de acceso gratuito, lo que toma cerca de un minuto. Usar el servidor implica aceptar los [términos del servicio](/terms-of-service).\n\nLos agentes que no usan MCP pueden llamar a las mismas operaciones por HTTP simple: consulta la [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc)."
+    },
+    {
+      "id": "an-example",
+      "heading": "Un pago de principio a fin",
+      "body": "Supón que le pides a tu agente que le pague $800 a un diseñador por un logo, y quieres dos semanas para revisar el trabajo.\n\n1. **Tú lo pides.** \"Págale $800 a sam@example.com por el logo, y dame 14 días para objetar.\"\n2. **El agente prepara el pago.** Llama a la herramienta de preparación con el monto, el correo del diseñador como vendedor, tu correo como comprador y una fecha de cobro a 14 días. El servidor responde con la dirección de pago, la comisión ($8) y lo que recibirá el diseñador ($792).\n3. **Tú pones los fondos.** El agente te muestra un código QR o un enlace, y tú apruebas el pago desde tu propia billetera. Tu agente nunca tuvo tu dinero.\n4. **El agente liquida e informa.** Recibe un recibo firmado y te dice que el pago está hecho. El diseñador puede ver que hay $792 comprometidos a su favor.\n5. **Pasan dos semanas.** Si el logo está bien, no haces nada y el diseñador cobra en la fecha. Si nunca llega, abres una disputa desde tu panel y el dinero queda congelado.\n\nEl agente hizo la parte tediosa. La decisión que importa, si el trabajo se entregó, siguió en tus manos."
+    },
+    {
+      "id": "when-to-use",
+      "heading": "Cuándo es la herramienta de pago adecuada",
+      "body": "Úsala cuando un agente paga en nombre de una persona real y el monto es lo bastante grande como para que alguien quiera revisarlo: la factura de un proveedor, un freelancer, una reserva, una compra a un vendedor con el que la persona nunca ha tratado.\n\nEs la herramienta equivocada para fracciones de centavo pagadas por solicitud entre máquinas. Esos pagos deben ser instantáneos, y un período de espera solo estorbaría. [Reembolsos en x402](/for/ai-agents/x402-refunds) explica la diferencia."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-there-an-mcp-server-for-crypto-payments",
+      "q": "¿Existe un servidor MCP para pagos en cripto?",
+      "a": "Sí. Stabledrop es uno: un servidor MCP remoto para pagos con stablecoins en Base, con un período de espera en el que el comprador puede disputar. Figura en el registro oficial de MCP y [en Glama](https://glama.ai/mcp/connectors/me.stabledrop/escrow-payments), donde puedes explorar sus herramientas."
+    },
+    {
+      "id": "which-clients",
+      "q": "¿Con qué clientes MCP funciona?",
+      "a": "Con cualquier cliente que admita servidores MCP remotos por streamable HTTP, entre ellos Claude, Claude Code, ChatGPT y Cursor."
+    },
+    {
+      "id": "does-my-agent-need-a-wallet",
+      "q": "¿Mi agente necesita su propia billetera?",
+      "a": "No. El pago puede recibir los fondos desde la billetera de la persona, con una autorización firmada o escaneando un código QR. Un agente que sí tiene fondos puede enviarlos directamente a la dirección de pago."
+    },
+    {
+      "id": "who-pays-gas",
+      "q": "¿Quién paga la comisión de red?",
+      "a": "Nosotros. Cuando el pagador firma una autorización, Stabledrop la transmite, así que el pagador no necesita ETH."
+    },
+    {
+      "id": "cost",
+      "q": "¿Cuánto cuesta un pago por MCP?",
+      "a": "El 1% del monto, con un mínimo de $0.30. Conectar el servidor y llamar a sus herramientas es gratis. Consulta los [precios](/pricing)."
+    },
+    {
+      "id": "can-i-pay-an-email-address",
+      "q": "¿Mi agente puede pagarle a alguien con su dirección de correo?",
+      "a": "Sí. Donde una herramienta pide el vendedor o el comprador, una dirección de correo sirve en lugar de una billetera. El mismo correo siempre lleva a la misma billetera, y la persona cobra el dinero al iniciar sesión con ese correo."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Configuración de MCP",
+      "href": "/plugins#mcp"
+    },
+    {
+      "label": "Todas las páginas para agentes de IA",
+      "href": "/for/ai-agents"
+    }
+  ],
+  "related": [
+    "/for/ai-agents",
+    "/for/ai-agents/x402-vs-ap2",
+    "/pricing"
+  ],
+  "updated": "2026-12-14"
+}

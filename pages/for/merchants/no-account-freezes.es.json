@@ -1,0 +1,85 @@
+{
+  "search": "stripe retiene mis fondos",
+  "seo": {
+    "title": "¿Stripe retiene tus fondos? Causas y un respaldo | Stabledrop",
+    "description": "Por qué un procesador de pagos retiene tus fondos, qué hacer cuando pasa y cómo seguir cobrando por un canal donde nadie puede retener tu dinero.",
+    "keywords": "stripe retiene mis fondos, stripe retiene mi dinero, procesador de pagos retiene fondos, cuenta de comercio congelada, paypal retiene fondos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Sin cuentas congeladas",
+      "href": "/for/merchants/no-account-freezes"
+    }
+  ],
+  "eyebrow": "Para comercios",
+  "heading": "Stripe retiene fondos: por qué pasa y cómo seguir vendiendo",
+  "lead": "Un procesador como Stripe retiene los fondos de un comercio cuando cree que quizá tenga que cubrir reembolsos o contracargos que el comercio no pueda cubrir. Tiene permitido hacerlo, porque tiene la custodia del dinero y tú aceptaste sus términos. No puedes impedir que un procesador haga esto, pero sí puedes asegurarte de que nunca sea tu única forma de cobrar. Un pago de Stabledrop no puede ser retenido por nosotros, porque nunca lo tenemos.",
+  "sections": [
+    {
+      "id": "why-it-happens",
+      "heading": "Por qué los procesadores retienen fondos",
+      "body": "Desde el lado del procesador, una retención es un seguro. Si tus clientes revierten sus pagos después de que te pagaron a ti, el procesador se queda con la pérdida. Estos son los detonantes habituales.\n\n- **Un salto repentino en las ventas.** Una buena semana se ve, para un sistema de riesgo, como el comienzo de un fraude.\n- **Un aumento de disputas o reembolsos.** Incluso unos pocos pueden cruzar un umbral.\n- **Un producto que el procesador restringe.** A menudo se descubre en una revisión mucho después del registro.\n- **Tiempos de entrega largos.** Las preventas y los productos hechos por encargo significan que el procesador está expuesto por más tiempo.\n- **Información faltante.** Una solicitud de documentos que queda sin respuesta se convierte en una pausa.\n\nLas retenciones suelen medirse en meses, porque ese es el tiempo durante el que pueden seguir llegando disputas de tarjeta."
+    },
+    {
+      "id": "what-to-do-now",
+      "heading": "Qué hacer si te están reteniendo los fondos",
+      "body": "Stabledrop no puede liberar dinero que otra empresa está reteniendo, pero estos pasos ayudan.\n\n1. **Lee el aviso con cuidado.** Normalmente dice qué se activó y qué te están pidiendo.\n2. **Envía todo lo que te piden, de una vez.** Las facturas de proveedores, los números de seguimiento y las pruebas de entrega responden la mayoría de las revisiones.\n3. **Sigue cumpliendo con los pedidos.** Los pedidos sin entregar se convierten en disputas, y las disputas alargan la retención.\n4. **Pide un calendario de liberación.** Una reserva suele liberarse por etapas si lo pides.\n5. **No abras una segunda cuenta** con el mismo procesador para esquivarlo. Eso suele terminar con las dos.\n6. **Configura otra forma de cobrar,** para que las ventas nuevas no queden atrapadas también."
+    },
+    {
+      "id": "why-we-cannot-hold",
+      "heading": "Por qué Stabledrop no puede retener tus fondos",
+      "body": "Un procesador puede retener dinero porque el dinero pasa por sus manos. Por las nuestras nunca pasa.\n\nCuando un cliente paga, los fondos entran en un contrato creado para esa venta. El contrato los libera a tu billetera en la fecha de cobro. No hay ningún saldo guardado con nosotros, ningún calendario de pagos que controlemos ni ninguna cuenta cuyo estado podamos cambiar. Lo único que retrasa un pago es una disputa abierta por el comprador de ese pedido, y eso afecta solo a ese pedido."
+    },
+    {
+      "id": "as-a-backup",
+      "heading": "Cómo usarlo como canal de respaldo",
+      "body": "Pocos comercios deberían abandonar las tarjetas. Lo sensato es tener las dos cosas.\n\n- Agrega la opción de stablecoins a tu checkout ahora, mientras todo va bien. No cuesta nada hasta que alguien la usa.\n- Ofrécela primero a compradores mayoristas y a clientes recurrentes, que son los más fáciles de cambiar.\n- Si tu procesador alguna vez te pone en pausa, tu tienda sigue teniendo un botón de pago que funciona.\n\n[Checkout con USDC](/for/merchants/usdc-checkout) explica la configuración, que toma unos diez minutos."
+    }
+  ],
+  "faq": [
+    {
+      "id": "why-is-stripe-holding-my-money",
+      "q": "¿Por qué Stripe retiene mi dinero?",
+      "a": "Normalmente porque su revisión de riesgo cree que los reembolsos o contracargos podrían superar lo que tú podrías devolver: después de un pico de ventas, un aumento de disputas o por un producto que restringe. El aviso que te envió dice cuál."
+    },
+    {
+      "id": "how-long-can-funds-be-held",
+      "q": "¿Cuánto tiempo puede un procesador retener fondos?",
+      "a": "Depende del procesador y de sus términos. Las retenciones de varios meses son comunes, porque las disputas de tarjeta pueden llegar mucho después de una venta."
+    },
+    {
+      "id": "can-stabledrop-freeze-my-account",
+      "q": "¿Stabledrop puede congelar mi cuenta?",
+      "a": "No. No hay ninguna cuenta que tenga dinero. Podemos negar el servicio según nuestros términos, por ejemplo a partes sancionadas, pero nunca retenemos el saldo de un comercio."
+    },
+    {
+      "id": "is-a-hold-legal",
+      "q": "¿Es legal que un procesador retenga mis fondos?",
+      "a": "En general sí, cuando sus términos lo permiten, y normalmente lo permiten. Si crees que una retención incumple esos términos, pide asesoría a un abogado."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Configura un checkout de respaldo",
+      "href": "/for/merchants/usdc-checkout"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    }
+  ],
+  "related": [
+    "/for/merchants/stop-chargebacks",
+    "/for/merchants/high-risk-payments",
+    "/security"
+  ],
+  "updated": "2026-12-14"
+}

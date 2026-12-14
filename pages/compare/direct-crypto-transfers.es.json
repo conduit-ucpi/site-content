@@ -1,0 +1,117 @@
+{
+  "search": "es seguro enviar dinero a una dirección cripto",
+  "seo": {
+    "title": "¿Es seguro enviar dinero a una dirección cripto? | Stabledrop",
+    "description": "Enviar cripto directo a una dirección es definitivo: sin banco ni reversión. Cuándo está bien, cuándo no, y en qué se diferencia un pago con fecha de cobro.",
+    "keywords": "es seguro enviar dinero a una dirección cripto, enviar cripto a un desconocido, estafa con transferencia cripto, se puede revertir una transferencia cripto"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Comparar",
+      "href": "/compare"
+    },
+    {
+      "label": "Transferencias cripto directas",
+      "href": "/compare/direct-crypto-transfers"
+    }
+  ],
+  "eyebrow": "Comparar",
+  "heading": "¿Es seguro enviar dinero a una dirección cripto? Solo si ya confías en la persona",
+  "lead": "Enviar cripto a una dirección es seguro en el sentido de que va a llegar, e inseguro en el sentido de que nunca se puede hacer volver. La red hace exactamente lo que le indicaste. Por eso una transferencia directa está bien cuando conoces a quien es dueño de la dirección y confías en esa persona, y es riesgosa cuando le pagas a un desconocido por algo que todavía no se entregó. Para ese segundo caso, paga de una forma que espere.",
+  "sections": [
+    {
+      "id": "what-final-means",
+      "heading": "Qué significa \"definitivo\"",
+      "body": "Una transferencia bancaria o un pago con tarjeta pasa por instituciones que, en ciertas circunstancias, pueden revertirlo. Una transferencia cripto no pasa por ninguna. Una vez confirmada, las monedas pertenecen a quien controla la dirección que las recibe, y ninguna empresa, ni siquiera la que hizo tu billetera, puede deshacerla.\n\nDe ahí se siguen tres cosas. Una dirección mal escrita o de la red equivocada puede hacerte perder el dinero. Un pago a un estafador está perdido. Y cualquiera que te contacte después prometiendo recuperarlo, a cambio de una comisión, está montando una segunda estafa."
+    },
+    {
+      "id": "when-direct-is-fine",
+      "heading": "Cuándo una transferencia directa está bien y cuándo no",
+      "body": "La pregunta es si perderías algo en caso de que la otra persona no hiciera nada más.",
+      "table": {
+        "head": [
+          "Situación",
+          "¿Enviar directamente?"
+        ],
+        "rows": [
+          [
+            "Mover fondos entre tus propias billeteras",
+            "Sí. Envía primero un monto pequeño de prueba"
+          ],
+          [
+            "Pagarle a alguien que conoces y en quien confías",
+            "Sí"
+          ],
+          [
+            "Pagar algo que ya recibiste",
+            "Sí"
+          ],
+          [
+            "Pagarle a un negocio que ya has usado antes",
+            "Por lo general"
+          ],
+          [
+            "Pagarle a un desconocido por bienes que todavía no se entregaron",
+            "No. Usa un pago que espere"
+          ],
+          [
+            "Enviar fondos para \"verificar\" o \"desbloquear\" algo",
+            "Nunca. Esto siempre es una estafa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a-payment-that-waits",
+      "heading": "La alternativa: un pago que espera",
+      "body": "Un pago protegido envía stablecoins a un contrato en lugar de a la persona. El contrato le paga en una fecha de cobro acordada. Hasta entonces puedes abrir una disputa, lo que congela los fondos, y solo se liberan cuando dos de entre tú, el vendedor y un Tercer Votante acuerdan cómo repartirlos.\n\nLa otra persona no pierde nada con esto si es honesta: puede ver que el dinero está comprometido y cobra en la fecha. Quien rechaza cualquier acuerdo que no sea \"envíalo a mi dirección ahora\" te está diciendo algo."
+    },
+    {
+      "id": "if-you-do-send-directly",
+      "heading": "Si de todos modos envías directamente",
+      "body": "- **Copia y pega la dirección,** y luego revisa los primeros y los últimos caracteres. Nunca la escribas a mano.\n- **Revisa la red.** La misma moneda existe en varias, y los fondos enviados por la equivocada suelen perderse.\n- **Envía primero un monto pequeño** y confirma que llegó antes de enviar el resto.\n- **Desconfía de una dirección que llega por mensaje o por correo.** Confírmala por un segundo canal.\n- **Nunca compartas una frase de recuperación ni una clave privada.** Nadie las necesita para recibir un pago tuyo."
+    }
+  ],
+  "faq": [
+    {
+      "id": "can-a-crypto-transfer-be-reversed",
+      "q": "¿Se puede revertir una transferencia cripto?",
+      "a": "No. Solo quien la recibió puede devolverla."
+    },
+    {
+      "id": "can-someone-steal-from-my-address",
+      "q": "¿Es seguro darle a alguien mi dirección cripto?",
+      "a": "Sí. Una dirección solo puede recibir. Lo que debe mantenerse en secreto es la frase de recuperación o la clave privada."
+    },
+    {
+      "id": "what-if-i-sent-to-a-scammer",
+      "q": "Le envié cripto a un estafador. ¿Qué puedo hacer?",
+      "a": "Denúncialo a la policía y al exchange donde compraste, por si los fondos se pueden rastrear. No le pagues a nadie que ofrezca recuperarlos."
+    },
+    {
+      "id": "how-is-a-protected-payment-different",
+      "q": "¿En qué se diferencia un pago protegido de enviar directamente?",
+      "a": "Los fondos van a un contrato y le llegan a la otra persona en una fecha de cobro, y puedes abrir una disputa antes de esa fecha. Consulta la [protección al comprador](/how-it-works/buyer-protection)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Cómo funciona la protección al comprador",
+      "href": "/how-it-works/buyer-protection"
+    },
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    }
+  ],
+  "related": [
+    "/how-it-works/buyer-protection",
+    "/security",
+    "/compare/crypto-escrow"
+  ],
+  "updated": "2026-12-14"
+}

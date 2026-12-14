@@ -1,0 +1,85 @@
+{
+  "search": "escrow en telegram",
+  "seo": {
+    "title": "Alternativa al escrow en Telegram, sin intermediario | Stabledrop",
+    "description": "El escrow en Telegram depende de un intermediario, y los falsos son la estafa más común. Usa un contrato para las stablecoins de un trato OTC: 1%, nadie las retiene.",
+    "keywords": "escrow en telegram, intermediario de telegram, intermediario cripto, escrow cripto otc, bot de escrow en telegram, servicio de escrow en telegram"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Tratos OTC y por Telegram",
+      "href": "/for/p2p/otc-and-telegram-deals"
+    }
+  ],
+  "eyebrow": "Para tratos privados",
+  "heading": "Una alternativa al escrow en Telegram: haz el trato sin intermediario",
+  "lead": "El escrow en Telegram significa enviar tus monedas a un intermediario, al administrador de un grupo o a un bot, y confiar en que las entregue. Suplantar a ese intermediario es la estafa más común en el comercio por grupos de chat. Un pago protegido de Stabledrop reemplaza al intermediario por un contrato: las stablecoins entran en él, el contrato le paga a la otra parte en una fecha acordada, y quien envía puede abrir una disputa antes de esa fecha. Nadie en el chat retiene los fondos en ningún momento.",
+  "sections": [
+    {
+      "id": "how-middleman-scams-work",
+      "heading": "Cómo funcionan las estafas de intermediarios",
+      "body": "Las estafas varían en los detalles y comparten un paso: envías fondos a alguien que no es quien crees.\n\n- **El administrador clonado.** Llega un mensaje de una cuenta con el nombre y la foto del administrador del grupo, y un nombre de usuario con un carácter distinto.\n- **El desconocido servicial.** Tu contraparte sugiere \"un intermediario en el que los dos confiamos\", que es su cómplice.\n- **El bot falso.** Un bot de escrow con un nombre convincente, que es simplemente una billetera que alguien controla.\n- **El grupo falso.** Un canal entero de recomendaciones y capturas de pantalla inventadas, armado para que un intermediario parezca establecido.\n\nEn todos los casos la protección era una persona, y una persona se puede falsificar."
+    },
+    {
+      "id": "which-side-pays-in",
+      "heading": "Cómo usar un pago protegido en un trato OTC",
+      "body": "Un pago protegido cubre el lado en stablecoins de una operación. La parte que envía stablecoins las paga al contrato, nombrando a la otra parte como quien va a cobrar.\n\nToma una operación de 5,000 USDT a cambio de una transferencia bancaria.\n\n1. La persona que vende el USDT financia un pago de 5,000 USDT, con el comprador como destinatario y una fecha de cobro a dos días.\n2. El comprador puede ver que el USDT está retenido para él, así que envía la transferencia bancaria.\n3. Cuando llega la transferencia bancaria, el vendedor del USDT deja pasar la fecha de cobro, y el contrato libera el USDT.\n4. Si no llega ninguna transferencia bancaria, el vendedor del USDT abre una disputa antes de la fecha de cobro y el USDT queda congelado, y luego se le devuelve una vez resuelta la disputa.\n\nLa comisión sobre 5,000 USDT es de 50 USDT."
+    },
+    {
+      "id": "what-the-contract-cannot-see",
+      "heading": "Lo que el contrato no puede ver",
+      "body": "Ten claro el límite. El contrato sabe de las stablecoins que retiene y de nada más. No puede ver una transferencia bancaria, ni monedas en otra red, ni si un artículo se entregó. La fecha de cobro y el derecho a disputar son lo que cubre la otra parte de la operación.\n\nAsí que fija la fecha de cobro con cuidado. Debe dejar tiempo suficiente para que el otro pago llegue y se compruebe, y no debería ser tan lejana que la parte que recibe se quede esperando sin motivo. Para una transferencia bancaria, ten en cuenta los fines de semana y los bancos que retienen los pagos hechos por primera vez."
+    },
+    {
+      "id": "checking-the-link",
+      "heading": "Revisa el enlace, todas las veces",
+      "body": "Reemplazar al intermediario traslada el objetivo del estafador al enlace. Una página de pago falsa es el siguiente truco obvio.\n\n- Abre el enlace y lee la barra de direcciones. Debe estar en `stabledrop.me`.\n- Lee las condiciones en la página: el monto, quién cobra y la fecha de cobro.\n- Nunca escribas una frase de recuperación ni una clave privada en ningún lado. Un pago no la necesita.\n\n[Seguridad](/security#check-a-payment-link) tiene la lista de verificación completa."
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-telegram-escrow-safe",
+      "q": "¿Es seguro el escrow en Telegram?",
+      "a": "Solo tan seguro como la persona o el bot que retiene los fondos, y la suplantación es fácil. Un arreglo en el que nadie en el chat retiene nada es más seguro."
+    },
+    {
+      "id": "is-stabledrop-a-telegram-bot",
+      "q": "¿Stabledrop es un bot de Telegram?",
+      "a": "No. Es un sitio web. Si una cuenta en un chat dice ser Stabledrop y te pide que le envíes fondos, es una estafa."
+    },
+    {
+      "id": "can-it-hold-bitcoin",
+      "q": "¿Puede retener Bitcoin o monedas en otras redes?",
+      "a": "No. Retiene stablecoins en Base, como USDT y USDC."
+    },
+    {
+      "id": "who-settles-a-dispute",
+      "q": "¿Quién resuelve una disputa en un trato OTC?",
+      "a": "Los fondos se mueven cuando dos cualesquiera entre los dos operadores y el Tercer Votante ingresan el mismo reparto. Guarda una prueba del otro pago, como una confirmación bancaria."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Solicitar un pago",
+      "href": "/create"
+    },
+    {
+      "label": "Cómo revisar un enlace de pago",
+      "href": "/security"
+    }
+  ],
+  "related": [
+    "/compare/usdt-escrow",
+    "/security",
+    "/for/p2p"
+  ],
+  "updated": "2026-12-14"
+}

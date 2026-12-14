@@ -1,0 +1,89 @@
+{
+  "search": "procesador de pagos para péptidos",
+  "seo": {
+    "title": "Alternativa a un procesador de pagos para péptidos | Stabledrop",
+    "description": "Los vendedores de péptidos de investigación pierden sus cuentas de tarjetas casi sin aviso. Cobra con stablecoins sin solicitud y sin reserva, por 1% por pedido.",
+    "keywords": "procesador de pagos para péptidos, procesador de pagos de alto riesgo para péptidos, procesador de pagos péptidos ruo, pasarela de pagos para péptidos, pagos de péptidos de investigación"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para comercios",
+      "href": "/for/merchants"
+    },
+    {
+      "label": "Pagos de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    },
+    {
+      "label": "Péptidos",
+      "href": "/for/merchants/high-risk-payments/peptides"
+    }
+  ],
+  "eyebrow": "Pagos de alto riesgo",
+  "heading": "Una alternativa a un procesador de pagos para péptidos que no puede darte de baja",
+  "lead": "Los vendedores de péptidos solo para uso en investigación suelen encontrar un procesador de pagos, operar unas semanas y luego perder la cuenta junto con lo que esta tuviera retenido. Stabledrop le da a una tienda de péptidos un canal de pago sin solicitud y sin una cuenta que se pueda cerrar. Los clientes pagan USDC o USDT a un contrato, y tú cobras en la fecha de cobro por 1%.",
+  "sections": [
+    {
+      "id": "why-peptide-stores-lose-accounts",
+      "heading": "Por qué las tiendas de péptidos siguen perdiendo cuentas",
+      "body": "El patrón es conocido para cualquiera del rubro. Un procesador de uso general aprueba la tienda automáticamente, una revisión posterior nota lo que se vende, y la cuenta se cierra. Los procesadores de tarjetas y las billeteras convencionales suelen incluir los químicos de investigación entre las cosas que no manejan.\n\nEl cierre rara vez es lo peor. Las ventas ya cobradas pueden quedar retenidas durante meses, y a los proveedores hay que seguir pagándoles. Las tiendas terminan combinando transferencias bancarias, aplicaciones de pago que prohíben el uso comercial y procesadores especializados que cobran mucho y mantienen una reserva.\n\nNada de esto depende del cuidado con que se maneje una tienda. Es consecuencia de la categoría."
+    },
+    {
+      "id": "what-an-order-looks-like",
+      "heading": "Cómo es un pedido de péptidos a través de Stabledrop",
+      "body": "Un laboratorio pide tres viales por $240.\n\n1. En el checkout el comprador elige pagar en stablecoins, inicia sesión con una dirección de correo y confirma $240.\n2. El pago queda en un contrato. Puedes ver que tiene fondos, así que empacas y envías, con cadena de frío si el producto lo necesita.\n3. Fijas la fecha de cobro para cubrir la entrega más unos días. Diez días es lo habitual para envíos nacionales.\n4. En la fecha de cobro recibes $237.60. La comisión fue de $2.40.\n\nLos compradores recurrentes, que son buena parte de este rubro, solo pasan por el inicio de sesión una vez."
+    },
+    {
+      "id": "disputes-about-quality",
+      "heading": "Cuando un comprador disputa la pureza o un envío dañado",
+      "body": "Las disputas que ven los vendedores de péptidos son por paquetes perdidos, envíos que llegaron calientes y resultados de análisis. Un comprador puede abrir una antes de la fecha de cobro, y los fondos se congelan hasta que se resuelva.\n\nEstás en una posición mucho mejor que con una disputa de tarjeta. No se te quita nada, no hay comisión, y la decisión no es de un banco. Tú y el comprador acuerdan un reparto, como un reembolso total por un paquete que nunca llegó o un reembolso parcial por un vial dañado. Si no logran ponerse de acuerdo, un Tercer Votante la resuelve junto con uno de ustedes.\n\nGuarda lo que la resolvería rápido: el seguimiento, una fotografía del pedido empacado y el certificado de análisis del lote."
+    },
+    {
+      "id": "what-you-must-still-do",
+      "heading": "Lo que igual debes hacer tú",
+      "body": "Esto es un canal de pago, no una cobertura para el negocio.\n\n- **Vende solo donde sea legal,** tanto para el comprador como para ti. Las normas sobre compuestos de investigación difieren según el país y cambian. Esta página no es asesoría legal.\n- **Mantente en el uso exclusivo para investigación.** Cómo se describen y se etiquetan los productos es tu responsabilidad, igual que con cualquier procesador.\n- **Cuenta con que algunos clientes necesitarán ayuda** la primera vez que paguen en una stablecoin. Una nota breve junto al botón de pago hace la mayor parte del trabajo."
+    }
+  ],
+  "faq": [
+    {
+      "id": "will-you-close-a-peptide-store",
+      "q": "¿Van a cerrar mi cuenta por vender péptidos?",
+      "a": "No hay una cuenta que cerrar y no evaluamos a los comercios por categoría. Los términos prohíben los bienes que son ilegales donde se encuentra cualquiera de las partes."
+    },
+    {
+      "id": "do-peptide-buyers-pay-in-crypto",
+      "q": "¿Mis clientes pagarán en stablecoins?",
+      "a": "Muchos compradores de péptidos ya pagan por transferencia bancaria o con cripto porque muy a menudo las tarjetas no están disponibles. Para ellos un pago con stablecoins con un plazo de disputa es una mejora, no un obstáculo."
+    },
+    {
+      "id": "can-i-keep-my-card-processor",
+      "q": "¿Puedo usar esto junto con un procesador de tarjetas?",
+      "a": "Sí, y la mayoría de las tiendas debería hacerlo. Es el canal que sigue funcionando si el otro se detiene."
+    },
+    {
+      "id": "how-soon-can-i-start",
+      "q": "¿Qué tan pronto puedo empezar?",
+      "a": "En unos diez minutos. Consulta [Checkout con USDC](/for/merchants/usdc-checkout) para ver los pasos."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Agregar un checkout",
+      "href": "/plugins"
+    },
+    {
+      "label": "Todos los rubros de alto riesgo",
+      "href": "/for/merchants/high-risk-payments"
+    }
+  ],
+  "related": [
+    "/for/merchants/high-risk-payments",
+    "/for/merchants/high-risk-payments/nootropics",
+    "/for/merchants/no-account-freezes"
+  ],
+  "updated": "2026-12-14"
+}
