@@ -83,7 +83,7 @@
     {
       "id": "is-there-a-sandbox",
       "q": "Is there a sandbox?",
-      "a": "You can test on the live system with a $0.001 payment, which carries no fee and behaves exactly as a larger one does."
+      "a": "You can test on the live system with a $0.001 payment. It is free: neither the 1% fee nor the $0.30 minimum applies to it, and it behaves exactly as a larger payment does."
     },
     {
       "id": "do-i-need-an-api-key",
@@ -116,5 +116,5 @@
     "/for/developers/marketplace-payments",
     "/for/ai-agents/mcp-payments"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-16"
 }

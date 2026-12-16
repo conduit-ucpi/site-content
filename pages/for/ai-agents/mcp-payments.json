@@ -31,7 +31,7 @@
     {
       "id": "the-tools",
       "heading": "The tools your agent gets",
-      "body": "The server offers a small set of tools. An agent normally calls them in this order.",
+      "body": "The server offers seven tools. An agent normally calls the first two in this order, and the rest when it needs them.",
       "table": {
         "head": [
           "Tool",
@@ -48,7 +48,7 @@
           ],
           [
             "`check_escrow_payment`",
-            "Reports the state of a payment: funded, disputed, paid out."
+            "Reports the state of a payment: funded, disputed, paid out. In delivery mode it also says when the seller marked it as delivered and when the buyer's window closes."
           ],
           [
             "`verify_escrow_receipt`",
@@ -57,6 +57,14 @@
           [
             "`payment_qr`",
             "Makes a QR code a person can scan to fund the payment from their own wallet."
+          ],
+          [
+            "`mark_escrow_delivered`",
+            "Tells the agent where the seller goes to mark a delivery-mode payment as delivered. It marks nothing itself: only the seller can, by signing on the site."
+          ],
+          [
+            "`read_published_page`",
+            "Reads a published page (how it works, the FAQ, the dispute policy, the terms), so the agent can answer questions without guessing."
           ]
         ]
       }
@@ -64,17 +72,32 @@
     {
       "id": "what-makes-it-safe",
       "heading": "Why it is safe to hand to an agent",
-      "body": "- **The server holds no key.** It cannot sign or move money. It is handed a signature, or the funds arrive at the address directly.\n- **The terms are the address.** The payment address is worked out from the terms themselves: token, buyer, seller, amount, payout date and Third Voter. A request whose terms lead anywhere else is refused, so an agent cannot be tricked into paying a different address for the same deal.\n- **Only the named buyer can dispute.** Not the agent that paid and not whoever holds the receipt.\n- **Every payment leaves a receipt.** It is signed, in the AP2 format, and states the payout and the fee."
+      "body": "- **The server holds no key.** It cannot sign or move money. It is handed a signature, or the funds arrive at the address directly.\n- **The terms are the address.** The payment address is worked out from the terms themselves: token, buyer, seller, amount, payout date and Third Voter. A request whose terms lead anywhere else is refused, so an agent cannot be tricked into paying a different address for the same deal. The Third Voter is the third party to a dispute: a disputed payment moves when two of the buyer, the seller and the Third Voter agree. The [dispute policy](/dispute-policy) explains how that works.\n- **Only the named buyer can dispute.** Not the agent that paid and not whoever holds the receipt.\n- **Every payment leaves a receipt.** It is signed, in the AP2 format, and states the payout and the fee."
+    },
+    {
+      "id": "parties-by-email",
+      "heading": "Name people by email address",
+      "body": "Wherever a tool asks for the seller or the buyer, your agent can pass a wallet address or an email address. An email is converted to the wallet that person owns, created for them if they have never signed in, and the same email always converts to the same wallet. So your agent does not need to know anyone's wallet to pay them, or to name who may dispute. The tools return the wallets they resolved under `parties`.\n\nThe buyer, `nominal_buyer` in the tools, is the person who may dispute and who receives a refund. When an agent pays for a person, name the person, not the agent."
+    },
+    {
+      "id": "delivery-mode",
+      "heading": "Delivery mode: hold the money until the seller has delivered",
+      "body": "By default a payment has a fixed payout date, `expiry_timestamp` in the tools: the seller is paid then unless the buyer disputes first.\n\nFor goods or work whose delivery date is not known, pass `delivery_dispute_window`, a number of seconds above 0, to both `prepare_escrow_payment` and `settle_escrow_payment`. The payment is then held until that many seconds after the seller marks it as delivered, and the buyer can dispute at any time from the start until then. The seller marks it on the site, signed in with their own wallet; `mark_escrow_delivered` tells the agent where to send them. The buyer is emailed when it is marked.\n\nIn delivery mode, `expiry_timestamp` becomes the backstop: the day the seller is paid if delivery is never marked. Pass it to `prepare_escrow_payment` as 0 and it is set for you, to the payment contract's minimum from now. Leave the window out, or pass 0, for a payment that is not in delivery mode. The payment contract sets the shortest window and how far away the backstop must be; terms it refuses come back as `settlement_refused` with its reason."
     },
     {
       "id": "connect",
       "heading": "Connect it",
-      "body": "The server speaks streamable HTTP at `https://api.stabledrop.me/api/ap2/mcp`. Add that address to your client as a remote MCP server or custom connector. [MCP setup](/plugins#mcp) has the exact configuration for Claude Code, Cursor, Claude.ai and ChatGPT.\n\nThe first time your agent calls a tool, the server tells it how its person gets a free access code, which takes about a minute. Using the server means accepting the [terms of service](/terms-of-service).\n\nAgents that do not use MCP can call the same operations over plain HTTP: see the [API reference](https://api.stabledrop.me/api/ap2/settle/doc)."
+      "body": "The server speaks streamable HTTP at `https://api.stabledrop.me/api/ap2/mcp`. Every call needs the free access code of the person your agent acts for. They get it on the [access code page](/myAPIAccessCode) in about a minute. Using the server means accepting the [terms of service](/terms-of-service).\n\nPass the code in one of two ways:\n\n- **As a header**, in clients that let you set one: `Authorization: Bearer sd_access_…`\n- **On the end of the address**, in clients that take only an address: `https://api.stabledrop.me/api/ap2/mcp?code=sd_access_…`\n\nSetup for the common clients:\n\n- **Claude Code.** Run `claude mcp add --transport http stabledrop https://api.stabledrop.me/api/ap2/mcp --header \"Authorization: Bearer sd_access_…\"`\n- **Cursor, Windsurf and other clients with a JSON config.** Add a server named `stabledrop` with `\"url\": \"https://api.stabledrop.me/api/ap2/mcp\"` and `\"headers\": { \"Authorization\": \"Bearer sd_access_…\" }`.\n- **Claude.ai and ChatGPT.** Add a custom connector whose address is `https://api.stabledrop.me/api/ap2/mcp?code=sd_access_…`.\n\nIf a tool answers `api_access_required`, the code is missing, wrong or out of date: pass the `next_step` it gives on to the person as it is.\n\nAgents that do not use MCP can call the same operations over plain HTTP: see the [API reference](https://api.stabledrop.me/api/ap2/settle/doc), or its [OpenAPI document](https://api.stabledrop.me/api/ap2/openapi.json)."
     },
     {
       "id": "an-example",
       "heading": "A payment from start to finish",
       "body": "Suppose you ask your agent to pay a designer $800 for a logo, and you want two weeks to check the work.\n\n1. **You ask.** \"Pay sam@example.com $800 for the logo, and give me 14 days to object.\"\n2. **The agent prepares the payment.** It calls the prepare tool with the amount, the designer's email as the seller, your email as the buyer and a payout date 14 days away. The server answers with the payment address, the fee ($8) and what the designer will receive ($792).\n3. **You fund it.** The agent shows you a QR code or a link, and you approve the payment from your own wallet. Your agent never held your money.\n4. **The agent settles and reports.** It gets a signed receipt and tells you the payment is in place. The designer can see that $792 is committed to them.\n5. **Two weeks pass.** If the logo is fine, you do nothing and the designer is paid on the date. If it never arrives, you raise a dispute from your dashboard and the money is frozen.\n\nThe agent did the tedious part. The decision that matters, whether the work was delivered, stayed with you."
+    },
+    {
+      "id": "failure-cases",
+      "heading": "When something goes wrong",
+      "body": "- **The payer never funds it.** Nothing happens and nothing is lost. `prepare_escrow_payment` moves no money, so there is nothing to cancel.\n- **Settle is called before the money arrives.** It is refused with what the address holds against what it needs, and nothing is spent. Call it again once the money lands.\n- **Settle is called twice, or its answer was lost.** Calling it again with the same terms is safe. If the payment contract already exists, it describes what is there; nothing is sent or created twice.\n- **Nobody calls settle.** A funded payment that was prepared is activated by itself within about 30 minutes. Calling settle is how the agent gets the receipt straight away.\n- **`service_unavailable` with `retryable: true`.** A check could not be done just then. Try again shortly.\n- **`sanctioned_party`.** A party failed the sanctions check. This is final: do not retry and do not offer to pay again.\n\nAlways pass back the `external_id` that `prepare_escrow_payment` returned, and the terms exactly as prepared. A different id or a changed figure leads to a different address, while the money sits at the first."
     },
     {
       "id": "when-to-use",
@@ -129,5 +152,5 @@
     "/for/ai-agents/x402-vs-ap2",
     "/pricing"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-16"
 }

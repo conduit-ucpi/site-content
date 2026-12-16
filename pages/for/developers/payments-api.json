@@ -31,12 +31,46 @@
     {
       "id": "the-shape-of-an-integration",
       "heading": "The shape of an integration",
-      "body": "1. **Get an API key** on the [API keys](/api-keys) page. A key belongs to your account: payments requested with it are paid into your wallet. Keep it on your server, because anyone holding it can create payment requests in your name.\n2. **Request a payment link.** Your server sends the amount, a description and the time the dispute window closes. The answer contains a link to pay.\n3. **Send your customer the link.** They sign in, see the terms and pay.\n4. **Confirm before you act.** Ask the public results endpoint what was really paid, and to whom, before you ship anything.\n5. **Do nothing at the end of the window.** The contract pays you itself.\n\nThe API keys page shows a working request you can copy once you have a key. To set up a payment between two other parties, use the settlement API: its [reference](https://api.stabledrop.me/api/ap2/settle/doc) describes each call."
+      "body": "1. **Get an API key** on the [API keys](/api-keys) page. A key belongs to your account: payments requested with it are paid into your wallet. Keep it on your server, because anyone holding it can create payment requests in your name.\n2. **Request a payment link.** Your server calls `POST https://api.stabledrop.me/api/ap2/request` with the header `Authorization: Bearer sd_live_…` and a JSON body: `amount` in the token's base units (20000000 = 20 USDC), `expiry_timestamp` (the payout date) and `description`. The answer contains `pay_link`, the link to pay.\n3. **Send your customer the link.** They sign in, see the terms and pay.\n4. **Confirm before you act.** Ask `POST https://api.stabledrop.me/api/results` with `{\"contractid\": \"<record_id>\"}` what was really paid, and to whom, before you ship anything.\n5. **Do nothing at the end of the window.** The contract pays you itself.\n\nThe API keys page shows a working request you can copy once you have a key. To set up a payment between two other parties, use the settlement API: its [reference](https://api.stabledrop.me/api/ap2/settle/doc) describes each call."
+    },
+    {
+      "id": "the-calls",
+      "heading": "The calls, and what each needs",
+      "body": "Send credentials as `Authorization: Bearer …`. A first request, which runs once `STABLEDROP_API_KEY` holds your key:\n\n`curl -X POST https://api.stabledrop.me/api/ap2/request -H \"Authorization: Bearer $STABLEDROP_API_KEY\" -H \"Content-Type: application/json\" -d '{\"amount\": 20000000, \"expiry_timestamp\": 0, \"description\": \"Order #123\"}'`\n\nAn `expiry_timestamp` of 0 pays out at once, with no time to dispute; set a future Unix time to give the payer one. The [integration guide](/integrate) shows the `prepare` request and the `/api/results` answer in full, and the [API reference](https://api.stabledrop.me/api/ap2/settle/doc) has every field and response. Its [OpenAPI document](https://api.stabledrop.me/api/ap2/openapi.json) is plain JSON for tools that read one.",
+      "table": {
+        "head": [
+          "Call",
+          "Credential",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "`POST /api/ap2/request`",
+            "API key (`sd_live_…`, from [API keys](/api-keys))",
+            "Makes a payment link that pays you. Whoever opens it and pays first is the buyer."
+          ],
+          [
+            "`POST /api/ap2/prepare`",
+            "Access code (`sd_access_…`, from [your access code](/myAPIAccessCode)) or API key",
+            "Says where the money for a payment between named parties must go, and what the seller will receive. Moves no money."
+          ],
+          [
+            "`POST /api/ap2/settle`",
+            "Access code or API key",
+            "Creates the payment contract around the money and returns a signed receipt."
+          ],
+          [
+            "`POST /api/results`",
+            "None",
+            "Says what a payment holds, who it pays and its state, by `contractid`."
+          ]
+        ]
+      }
     },
     {
       "id": "how-release-works",
       "heading": "How release works, and what it does not do",
-      "body": "Release is by date. When the payout date arrives and there is no open dispute, the seller is paid. There is no call to make and no approval to give.\n\nThat is a deliberate difference from an escrow API with a \"release\" endpoint. Your server cannot release funds early and cannot be made to. If your product needs release to depend on an event, such as a delivery confirmation, model it with the date and the dispute: set the payout date after the event should have happened, and have the payer dispute if it has not."
+      "body": "Release is by date. When the payout date arrives and there is no open dispute, the seller is paid. There is no call to make and no approval to give.\n\nThe payout date is the `expiry_timestamp` field, in Unix seconds. Where the API reference says the dispute window closes, it means this same moment.\n\nThat is a deliberate difference from an escrow API with a \"release\" endpoint. Your server cannot release funds early and cannot be made to. If your product needs release to depend on an event, such as a delivery confirmation, model it with the date and the dispute: set the payout date after the event should have happened, and have the payer dispute if it has not."
     },
     {
       "id": "pricing-and-limits",
@@ -58,7 +92,7 @@
     {
       "id": "where-is-the-reference",
       "q": "Where is the API reference?",
-      "a": "The [API keys](/api-keys) page shows a working example, and the [settlement API reference](https://api.stabledrop.me/api/ap2/settle/doc) describes every call."
+      "a": "The [API reference](https://api.stabledrop.me/api/ap2/settle/doc) describes every call, and its [OpenAPI document](https://api.stabledrop.me/api/ap2/openapi.json) is the same as plain JSON. The [integration guide](/integrate) has worked examples, and the [API keys](/api-keys) page shows a request you can copy once you have a key."
     },
     {
       "id": "is-there-a-per-call-charge",
@@ -81,5 +115,5 @@
     "/for/developers/marketplace-payments",
     "/how-it-works/dispute-resolution"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-16"
 }

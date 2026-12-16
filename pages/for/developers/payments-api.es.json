@@ -31,12 +31,46 @@
     {
       "id": "the-shape-of-an-integration",
       "heading": "Cómo es una integración",
-      "body": "1. **Obtén una clave de API** en la página de [claves de API](/api-keys). Una clave pertenece a tu cuenta: los pagos solicitados con ella se pagan a tu billetera. Guárdala en tu servidor, porque quien la tenga puede crear solicitudes de pago en tu nombre.\n2. **Solicita un enlace de pago.** Tu servidor envía el monto, una descripción y el momento en que cierra el plazo de disputa. La respuesta contiene un enlace para pagar.\n3. **Envíale el enlace a tu cliente.** Inicia sesión, ve las condiciones y paga.\n4. **Confirma antes de actuar.** Pregunta al endpoint público de resultados qué se pagó realmente, y a quién, antes de enviar nada.\n5. **No hagas nada al final del plazo.** El contrato te paga por sí solo.\n\nLa página de claves de API muestra una solicitud funcional que puedes copiar una vez que tengas una clave. Para configurar un pago entre otras dos partes, usa la API de liquidación: su [referencia](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada."
+      "body": "1. **Obtén una clave de API** en la página de [claves de API](/api-keys). Una clave pertenece a tu cuenta: los pagos solicitados con ella se pagan a tu billetera. Guárdala en tu servidor, porque quien la tenga puede crear solicitudes de pago en tu nombre.\n2. **Solicita un enlace de pago.** Tu servidor llama a `POST https://api.stabledrop.me/api/ap2/request` con el encabezado `Authorization: Bearer sd_live_…` y un cuerpo JSON: `amount` en unidades base del token (20000000 = 20 USDC), `expiry_timestamp` (la fecha de cobro) y `description`. La respuesta contiene `pay_link`, el enlace para pagar.\n3. **Envíale el enlace a tu cliente.** Inicia sesión, ve las condiciones y paga.\n4. **Confirma antes de actuar.** Pregunta a `POST https://api.stabledrop.me/api/results` con `{\"contractid\": \"<record_id>\"}` qué se pagó realmente, y a quién, antes de enviar nada.\n5. **No hagas nada al final del plazo.** El contrato te paga por sí solo.\n\nLa página de claves de API muestra una solicitud funcional que puedes copiar una vez que tengas una clave. Para configurar un pago entre otras dos partes, usa la API de liquidación: su [referencia](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada."
+    },
+    {
+      "id": "the-calls",
+      "heading": "Las llamadas, y qué necesita cada una",
+      "body": "Envía las credenciales como `Authorization: Bearer …`. Una primera solicitud, que funciona en cuanto `STABLEDROP_API_KEY` tiene tu clave:\n\n`curl -X POST https://api.stabledrop.me/api/ap2/request -H \"Authorization: Bearer $STABLEDROP_API_KEY\" -H \"Content-Type: application/json\" -d '{\"amount\": 20000000, \"expiry_timestamp\": 0, \"description\": \"Pedido #123\"}'`\n\nUn `expiry_timestamp` de 0 paga al instante, sin tiempo para disputar; pon una hora Unix futura para darle un plazo al pagador. La [guía de integración](/integrate) muestra completas la solicitud `prepare` y la respuesta de `/api/results`, y la [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc) tiene cada campo y respuesta. Su [documento OpenAPI](https://api.stabledrop.me/api/ap2/openapi.json) es JSON simple para herramientas que lo lean.",
+      "table": {
+        "head": [
+          "Llamada",
+          "Credencial",
+          "Qué hace"
+        ],
+        "rows": [
+          [
+            "`POST /api/ap2/request`",
+            "Clave de API (`sd_live_…`, de [claves de API](/api-keys))",
+            "Crea un enlace de pago que te paga a ti. Quien lo abre y paga primero es el comprador."
+          ],
+          [
+            "`POST /api/ap2/prepare`",
+            "Código de acceso (`sd_access_…`, de [tu código de acceso](/myAPIAccessCode)) o clave de API",
+            "Dice a dónde debe ir el dinero de un pago entre partes nombradas, y qué recibirá el vendedor. No mueve dinero."
+          ],
+          [
+            "`POST /api/ap2/settle`",
+            "Código de acceso o clave de API",
+            "Crea el contrato de pago alrededor del dinero y devuelve un recibo firmado."
+          ],
+          [
+            "`POST /api/results`",
+            "Ninguna",
+            "Dice qué tiene un pago, a quién paga y su estado, por `contractid`."
+          ]
+        ]
+      }
     },
     {
       "id": "how-release-works",
       "heading": "Cómo funciona la liberación, y qué no hace",
-      "body": "La liberación es por fecha. Cuando llega la fecha de cobro y no hay ninguna disputa abierta, el vendedor cobra. No hay ninguna llamada que hacer ni aprobación que dar.\n\nEs una diferencia deliberada frente a una API de escrow con un endpoint de \"liberación\". Tu servidor no puede liberar fondos antes de tiempo y nadie puede obligarlo a hacerlo. Si tu producto necesita que la liberación dependa de un evento, como una confirmación de entrega, modélalo con la fecha y la disputa: fija la fecha de cobro después del momento en que el evento debería haber ocurrido, y haz que el pagador abra una disputa si no ocurrió."
+      "body": "La liberación es por fecha. Cuando llega la fecha de cobro y no hay ninguna disputa abierta, el vendedor cobra. No hay ninguna llamada que hacer ni aprobación que dar.\n\nLa fecha de cobro es el campo `expiry_timestamp`, en segundos Unix. Cuando la referencia de la API dice que se cierra el plazo de disputa, se refiere a ese mismo momento.\n\nEs una diferencia deliberada frente a una API de escrow con un endpoint de \"liberación\". Tu servidor no puede liberar fondos antes de tiempo y nadie puede obligarlo a hacerlo. Si tu producto necesita que la liberación dependa de un evento, como una confirmación de entrega, modélalo con la fecha y la disputa: fija la fecha de cobro después del momento en que el evento debería haber ocurrido, y haz que el pagador abra una disputa si no ocurrió."
     },
     {
       "id": "pricing-and-limits",
@@ -58,7 +92,7 @@
     {
       "id": "where-is-the-reference",
       "q": "¿Dónde está la referencia de la API?",
-      "a": "La página de [claves de API](/api-keys) muestra un ejemplo funcional, y la [referencia de la API de liquidación](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada."
+      "a": "La [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc) describe cada llamada, y su [documento OpenAPI](https://api.stabledrop.me/api/ap2/openapi.json) es lo mismo en JSON simple. La [guía de integración](/integrate) tiene ejemplos completos, y la página de [claves de API](/api-keys) muestra una solicitud que puedes copiar cuando tengas una clave."
     },
     {
       "id": "is-there-a-per-call-charge",
@@ -81,5 +115,5 @@
     "/for/developers/marketplace-payments",
     "/how-it-works/dispute-resolution"
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }

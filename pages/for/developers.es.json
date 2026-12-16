@@ -83,7 +83,7 @@
     {
       "id": "is-there-a-sandbox",
       "q": "¿Hay un sandbox?",
-      "a": "Puedes probar en el sistema real con un pago de $0.001, que no tiene comisión y se comporta exactamente igual que uno más grande."
+      "a": "Puedes probar en el sistema real con un pago de $0.001. Es gratis: no se le aplica ni la comisión del 1% ni el mínimo de $0.30, y se comporta exactamente como un pago mayor."
     },
     {
       "id": "do-i-need-an-api-key",
@@ -116,5 +116,5 @@
     "/for/developers/marketplace-payments",
     "/for/ai-agents/mcp-payments"
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }

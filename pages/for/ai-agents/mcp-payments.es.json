@@ -31,7 +31,7 @@
     {
       "id": "the-tools",
       "heading": "Las herramientas que recibe tu agente",
-      "body": "El servidor ofrece un conjunto pequeño de herramientas. Un agente normalmente las llama en este orden.",
+      "body": "El servidor ofrece siete herramientas. Un agente normalmente llama a las dos primeras en este orden, y a las demás cuando las necesita.",
       "table": {
         "head": [
           "Herramienta",
@@ -48,7 +48,7 @@
           ],
           [
             "`check_escrow_payment`",
-            "Informa el estado de un pago: con fondos, en disputa, pagado al vendedor."
+            "Informa el estado de un pago: con fondos, en disputa, pagado al vendedor. En modo entrega también dice cuándo el vendedor lo marcó como entregado y cuándo se cierra el plazo del comprador."
           ],
           [
             "`verify_escrow_receipt`",
@@ -57,6 +57,14 @@
           [
             "`payment_qr`",
             "Genera un código QR que una persona puede escanear para poner los fondos del pago desde su propia billetera."
+          ],
+          [
+            "`mark_escrow_delivered`",
+            "Le dice al agente adónde va el vendedor para marcar como entregado un pago en modo entrega. No marca nada por sí misma: solo el vendedor puede hacerlo, firmando en el sitio."
+          ],
+          [
+            "`read_published_page`",
+            "Lee una página publicada (cómo funciona, las preguntas frecuentes, la política de disputas, los términos), para que el agente responda sin adivinar."
           ]
         ]
       }
@@ -64,17 +72,32 @@
     {
       "id": "what-makes-it-safe",
       "heading": "Por qué es seguro dárselo a un agente",
-      "body": "- **El servidor no tiene ninguna clave.** No puede firmar ni mover dinero. Recibe una firma, o los fondos llegan directamente a la dirección.\n- **Las condiciones son la dirección.** La dirección de pago se calcula a partir de las propias condiciones: token, comprador, vendedor, monto, fecha de cobro y Tercer Votante. Una solicitud cuyas condiciones lleven a cualquier otro lugar se rechaza, así que no se puede engañar a un agente para que pague a una dirección distinta por el mismo trato.\n- **Solo el comprador designado puede disputar.** No el agente que pagó ni quien tenga el recibo.\n- **Cada pago deja un recibo.** Está firmado, en formato AP2, e indica el pago al vendedor y la comisión."
+      "body": "- **El servidor no tiene ninguna clave.** No puede firmar ni mover dinero. Recibe una firma, o los fondos llegan directamente a la dirección.\n- **Las condiciones son la dirección.** La dirección de pago se calcula a partir de las propias condiciones: token, comprador, vendedor, monto, fecha de cobro y Tercer Votante. Una solicitud cuyas condiciones lleven a cualquier otro lugar se rechaza, así que no se puede engañar a un agente para que pague a una dirección distinta por el mismo trato. El Tercer Votante es la tercera parte de una disputa: un pago en disputa se mueve cuando dos de los tres, comprador, vendedor y Tercer Votante, están de acuerdo. La [política de disputas](/dispute-policy) explica cómo funciona.\n- **Solo el comprador designado puede disputar.** No el agente que pagó ni quien tenga el recibo.\n- **Cada pago deja un recibo.** Está firmado, en formato AP2, e indica el pago al vendedor y la comisión."
+    },
+    {
+      "id": "parties-by-email",
+      "heading": "Nombra a las personas por su correo",
+      "body": "Dondequiera que una herramienta pida el vendedor o el comprador, tu agente puede pasar una dirección de billetera o una dirección de correo. Un correo se convierte en la billetera de esa persona, creada para ella si nunca ha iniciado sesión, y el mismo correo siempre lleva a la misma billetera. Así tu agente no necesita conocer la billetera de nadie para pagarle, ni para nombrar quién puede disputar. Las herramientas devuelven las billeteras que resolvieron en `parties`.\n\nEl comprador, `nominal_buyer` en las herramientas, es la persona que puede disputar y que recibe un reembolso. Cuando un agente paga por una persona, nombra a la persona, no al agente."
+    },
+    {
+      "id": "delivery-mode",
+      "heading": "Modo entrega: retener el dinero hasta que el vendedor entregue",
+      "body": "Por defecto un pago tiene una fecha de cobro fija, `expiry_timestamp` en las herramientas: el vendedor cobra ese día salvo que el comprador dispute antes.\n\nPara bienes o trabajos sin fecha de entrega conocida, pasa `delivery_dispute_window`, un número de segundos mayor que 0, tanto a `prepare_escrow_payment` como a `settle_escrow_payment`. El pago queda retenido hasta esa cantidad de segundos después de que el vendedor lo marque como entregado, y el comprador puede disputar en cualquier momento desde el inicio hasta entonces. El vendedor lo marca en el sitio, con la sesión iniciada con su propia billetera; `mark_escrow_delivered` le dice al agente adónde enviarlo. Al comprador se le avisa por correo cuando se marca.\n\nEn modo entrega, `expiry_timestamp` pasa a ser el respaldo: el día en que el vendedor cobra si nunca se marca la entrega. Pásalo a `prepare_escrow_payment` como 0 y se fija por ti, al mínimo del contrato de pago a partir de ahora. Omite el plazo, o pasa 0, para un pago que no está en modo entrega. El contrato de pago fija el plazo más corto y qué tan lejos debe estar el respaldo; las condiciones que rechaza vuelven como `settlement_refused` con su motivo."
     },
     {
       "id": "connect",
       "heading": "Conéctalo",
-      "body": "El servidor habla streamable HTTP en `https://api.stabledrop.me/api/ap2/mcp`. Agrega esa dirección a tu cliente como servidor MCP remoto o conector personalizado. [Configuración de MCP](/plugins#mcp) tiene la configuración exacta para Claude Code, Cursor, Claude.ai y ChatGPT.\n\nLa primera vez que tu agente llama a una herramienta, el servidor le indica cómo su persona obtiene un código de acceso gratuito, lo que toma cerca de un minuto. Usar el servidor implica aceptar los [términos del servicio](/terms-of-service).\n\nLos agentes que no usan MCP pueden llamar a las mismas operaciones por HTTP simple: consulta la [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc)."
+      "body": "El servidor habla streamable HTTP en `https://api.stabledrop.me/api/ap2/mcp`. Cada llamada necesita el código de acceso gratuito de la persona para la que actúa tu agente. Lo obtiene en la [página del código de acceso](/myAPIAccessCode) en cerca de un minuto. Usar el servidor implica aceptar los [términos del servicio](/terms-of-service).\n\nPasa el código de una de estas dos formas:\n\n- **Como encabezado**, en clientes que te dejan definir uno: `Authorization: Bearer sd_access_…`\n- **Al final de la dirección**, en clientes que solo aceptan una dirección: `https://api.stabledrop.me/api/ap2/mcp?code=sd_access_…`\n\nConfiguración para los clientes más comunes:\n\n- **Claude Code.** Ejecuta `claude mcp add --transport http stabledrop https://api.stabledrop.me/api/ap2/mcp --header \"Authorization: Bearer sd_access_…\"`\n- **Cursor, Windsurf y otros clientes con configuración JSON.** Agrega un servidor llamado `stabledrop` con `\"url\": \"https://api.stabledrop.me/api/ap2/mcp\"` y `\"headers\": { \"Authorization\": \"Bearer sd_access_…\" }`.\n- **Claude.ai y ChatGPT.** Agrega un conector personalizado cuya dirección sea `https://api.stabledrop.me/api/ap2/mcp?code=sd_access_…`.\n\nSi una herramienta responde `api_access_required`, el código falta, es incorrecto o venció: pásale a la persona el `next_step` que indica, tal cual.\n\nLos agentes que no usan MCP pueden llamar a las mismas operaciones por HTTP simple: consulta la [referencia de la API](https://api.stabledrop.me/api/ap2/settle/doc), o su [documento OpenAPI](https://api.stabledrop.me/api/ap2/openapi.json)."
     },
     {
       "id": "an-example",
       "heading": "Un pago de principio a fin",
       "body": "Supón que le pides a tu agente que le pague $800 a un diseñador por un logo, y quieres dos semanas para revisar el trabajo.\n\n1. **Tú lo pides.** \"Págale $800 a sam@example.com por el logo, y dame 14 días para objetar.\"\n2. **El agente prepara el pago.** Llama a la herramienta de preparación con el monto, el correo del diseñador como vendedor, tu correo como comprador y una fecha de cobro a 14 días. El servidor responde con la dirección de pago, la comisión ($8) y lo que recibirá el diseñador ($792).\n3. **Tú pones los fondos.** El agente te muestra un código QR o un enlace, y tú apruebas el pago desde tu propia billetera. Tu agente nunca tuvo tu dinero.\n4. **El agente liquida e informa.** Recibe un recibo firmado y te dice que el pago está hecho. El diseñador puede ver que hay $792 comprometidos a su favor.\n5. **Pasan dos semanas.** Si el logo está bien, no haces nada y el diseñador cobra en la fecha. Si nunca llega, abres una disputa desde tu panel y el dinero queda congelado.\n\nEl agente hizo la parte tediosa. La decisión que importa, si el trabajo se entregó, siguió en tus manos."
+    },
+    {
+      "id": "failure-cases",
+      "heading": "Cuando algo sale mal",
+      "body": "- **El pagador nunca pone los fondos.** No pasa nada y no se pierde nada. `prepare_escrow_payment` no mueve dinero, así que no hay nada que cancelar.\n- **Se llama a settle antes de que llegue el dinero.** Se rechaza indicando lo que tiene la dirección frente a lo que necesita, y no se gasta nada. Vuelve a llamarlo cuando llegue el dinero.\n- **Se llama a settle dos veces, o se perdió su respuesta.** Volver a llamarlo con las mismas condiciones es seguro. Si el contrato de pago ya existe, describe lo que hay; nada se envía ni se crea dos veces.\n- **Nadie llama a settle.** Un pago preparado que tiene fondos se activa solo en unos 30 minutos. Llamar a settle es cómo el agente obtiene el recibo enseguida.\n- **`service_unavailable` con `retryable: true`.** Una comprobación no se pudo hacer en ese momento. Inténtalo de nuevo en breve.\n- **`sanctioned_party`.** Una de las partes no pasó la comprobación de sanciones. Es definitivo: no reintentes ni ofrezcas pagar de nuevo.\n\nDevuelve siempre el `external_id` que dio `prepare_escrow_payment`, y las condiciones exactamente como se prepararon. Otro id o una cifra cambiada llevan a otra dirección, mientras el dinero está en la primera."
     },
     {
       "id": "when-to-use",
@@ -129,5 +152,5 @@
     "/for/ai-agents/x402-vs-ap2",
     "/pricing"
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }
