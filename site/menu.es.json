@@ -147,6 +147,10 @@
             {
               "label": "Dominios y sitios web",
               "href": "/for/p2p/domains-and-websites"
+            },
+            {
+              "label": "Stabledrop para comunidades",
+              "href": "/communities"
             }
           ]
         },

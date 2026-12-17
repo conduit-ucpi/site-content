@@ -1,0 +1,105 @@
+{
+  "search": "comercio seguro en grupos de telegram",
+  "seo": {
+    "title": "Stabledrop para comunidades: tratos seguros sin intermediario",
+    "description": "Dale a tu grupo de Telegram o Discord una forma segura de comerciar. Nadie retiene el dinero de los miembros ni puede suplantarte, y tu grupo puede ganar.",
+    "keywords": "comercio seguro en grupos de telegram, intermediario de grupo de telegram, intermediario de comercio en discord, grupo otc de telegram, alternativa a un intermediario cripto, alternativa al escrow para grupos"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Para tratos privados",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Stabledrop para comunidades",
+      "href": "/communities"
+    }
+  ],
+  "eyebrow": "Para comunidades",
+  "heading": "Una forma segura de comerciar en tu grupo. Sin intermediario.",
+  "lead": "Los miembros se pagan entre sí con un pago protegido. El dinero queda en un contrato, un programa en la blockchain que sigue reglas fijas, y solo puede pagarle al comprador o al vendedor. Tú nunca lo retienes, así que nadie puede hacerse pasar por ti y llevárselo.\n\n1% por trato · Los miembros inician sesión con una billetera, un correo o una cuenta social · Solo el comprador y el vendedor manejan los fondos",
+  "sections": [
+    {
+      "id": "being-the-middleman",
+      "heading": "Ser el intermediario de confianza es el punto débil",
+      "body": "Cuando un grupo comercia a través de un intermediario, todos los estafadores tienen el mismo plan: parecerse al intermediario. Copian tu nombre y tu foto, cambian un carácter del nombre de usuario y les escriben primero a tus miembros. Tú no hiciste nada mal, y aun así tu grupo se lleva la culpa.\n\n- **Cuentas de administrador clonadas.** Tu nombre, tu foto, una letra distinta.\n- **Bots de ayuda falsos.** Un nombre convincente sobre una billetera que alguien controla.\n- **Tu responsabilidad.** Si tú retienes el dinero, cada trato fallido es tu problema.\n\nLa solución es asegurarte de que nadie en el chat retenga nada."
+    },
+    {
+      "id": "how-a-deal-works",
+      "heading": "Cómo funciona un trato en tu grupo",
+      "body": "1. **Dos miembros acuerdan un trato en el chat.** El precio, lo que se entrega y una fecha de cobro.\n2. **Uno de ellos abre el enlace de tu grupo** y crea un pago protegido.\n3. **El comprador paga en USDC o USDT.** El vendedor puede ver que el dinero está comprometido con él.\n4. **El vendedor entrega.** El comprador tiene hasta la fecha de cobro para revisar.\n5. **En la fecha de cobro se le paga al vendedor.** Si algo está mal, el comprador abre una disputa antes y el dinero queda congelado.\n\n**Ejemplo.** Un miembro vende un dominio por 5,000 USDT con una fecha de cobro a tres días. La comisión es de 50 USDT."
+    },
+    {
+      "id": "what-changes-for-you",
+      "heading": "Qué cambia para ti",
+      "body": "- **No retienes nada.** Los fondos van del comprador a un contrato y al vendedor. No hay ninguna billetera tuya que falsificar.\n- **Quedas fuera de las disputas.** El comprador y el vendedor pueden acordar un reparto entre ellos. Si no pueden, el dinero se mueve cuando dos cualesquiera entre el comprador, el vendedor y el Tercer Votante están de acuerdo. Nunca te piden que juzgues.\n- **Tu grupo puede ganar.** Los grupos que hacen sus tratos con Stabledrop pueden ganar una parte de las comisiones. Cuéntanos sobre tu grupo y podemos hablar de las condiciones.\n- **Una regla para fijar.** \"Todos los tratos de este grupo pasan por este enlace. Aquí nadie retiene tu dinero. Cualquiera que te pida enviar fondos a una persona o a un bot es un estafador.\""
+    },
+    {
+      "id": "group-earnings",
+      "heading": "Tu grupo puede ganar con sus tratos",
+      "body": "Cada trato creado con el enlace de tu grupo queda etiquetado con tu grupo, así que sus tratos se pueden contar. Una parte de las comisiones está abierta a los grupos, en condiciones que acordamos con cada uno. No hay nada que instalar ni un volumen mínimo.\n\nLos miembros pagan el mismo 1% usen o no tu enlace."
+    },
+    {
+      "id": "set-it-up",
+      "heading": "Configúralo",
+      "body": "1. **Llena [el formulario](/communities/join).**\n2. **Copia tu enlace y el mensaje para fijar** del correo que te llega.\n3. **Fíjalo en tu grupo.**"
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-this-a-bot",
+      "q": "¿Es un bot que agrego a mi grupo?",
+      "a": "No. Es un enlace a una página en stabledrop.me. Cualquier cuenta en un chat que diga ser Stabledrop y pida fondos es una estafa."
+    },
+    {
+      "id": "do-i-hold-members-money",
+      "q": "¿Alguna vez retengo el dinero de los miembros?",
+      "a": "No. El contrato solo puede pagarle al comprador o al vendedor. Ni tú ni Stabledrop pueden moverlo a ningún otro lugar."
+    },
+    {
+      "id": "what-if-members-fall-out",
+      "q": "¿Qué pasa si dos miembros discuten por un trato?",
+      "a": "Pueden acordar un reparto entre ellos. Si no pueden, se paga el reparto por el que voten dos cualesquiera entre el comprador, el vendedor y el Tercer Votante. Tú no participas."
+    },
+    {
+      "id": "what-does-it-cost-members",
+      "q": "¿Cuánto les cuesta a mis miembros?",
+      "a": "1% por trato, con un mínimo de $0.30. No hay comisiones de red que pagar ni comisión por una disputa."
+    },
+    {
+      "id": "what-can-members-trade",
+      "q": "¿Qué pueden intercambiar los miembros?",
+      "a": "Lo mismo que intercambiarían hoy a través de un intermediario. El contrato solo ve el lado de las stablecoins, así que la fecha de cobro y el derecho a disputar son lo que cubre el otro lado del trato."
+    },
+    {
+      "id": "which-coins",
+      "q": "¿Qué monedas?",
+      "a": "USDC y USDT en Base."
+    },
+    {
+      "id": "how-do-members-know-a-link-is-real",
+      "q": "¿Cómo saben los miembros que un enlace es real?",
+      "a": "Siempre está en stabledrop.me. La página muestra el monto, a quién se le paga y la fecha de cobro. Nunca pide una frase de recuperación. Mira [cómo revisar un enlace de pago](/security#check-a-payment-link)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Obtén el enlace de tu grupo",
+      "href": "/communities/join"
+    },
+    {
+      "label": "Mira un trato de principio a fin",
+      "href": "/demos"
+    }
+  ],
+  "related": [
+    "/for/p2p/otc-and-telegram-deals",
+    "/how-it-works/dispute-resolution",
+    "/security"
+  ],
+  "updated": "2026-12-17"
+}
