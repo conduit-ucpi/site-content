@@ -51,7 +51,7 @@
     {
       "id": "what-is-included",
       "heading": "Qué incluye el 1%",
-      "body": "- **El contrato de pago.** Los fondos esperan en Base hasta la fecha de cobro, y el comprador puede abrir una disputa antes.\n- **Comisiones de red.** Nosotros pagamos el gas de crear, fondear y liberar el pago.\n- **Billeteras.** Cualquiera que inicie sesión con correo o con Google obtiene una billetera que le pertenece, y puede exportar su clave.\n- **Disputas.** Abrir una no cuesta nada, y no hay comisión por contracargo.\n- **El checkout, las solicitudes de pago, la API y el servidor MCP.** Todas las formas de cobrar o de hacer un pago cuestan el mismo 1%.\n\nUn pago real de $0.001 es gratis, así que puedes probar todo el flujo antes de usarlo para algo importante."
+      "body": "- **El contrato de pago.** Los fondos esperan en Base hasta la fecha de cobro, y el comprador puede abrir una disputa antes.\n- **Comisiones de red.** Nosotros pagamos el gas de crear, fondear y liberar el pago.\n- **Inicio de sesión.** Inicia sesión con correo o con Google. Tu cuenta la crea Privy, un proveedor de inicio de sesión independiente, no Stabledrop. Solo tú la controlas, y puedes exportar su clave.\n- **Disputas.** Abrir una no cuesta nada, y no hay comisión por contracargo.\n- **El checkout, las solicitudes de pago, la API y el servidor MCP.** Todas las formas de cobrar o de hacer un pago cuestan el mismo 1%.\n\nUn pago real de $0.001 es gratis, así que puedes probar todo el flujo antes de usarlo para algo importante."
     },
     {
       "id": "compared-with-cards",
