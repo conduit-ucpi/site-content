@@ -1,0 +1,105 @@
+{
+  "search": "safe trading in telegram groups",
+  "seo": {
+    "title": "Stabledrop for Communities: Safe Group Deals, No Middleman",
+    "description": "Give your Telegram or Discord group one safe way to trade. Nobody holds members' money, nobody can impersonate you to steal it, and your group can earn from deals.",
+    "keywords": "safe trading in telegram groups, telegram group middleman, discord trading middleman, telegram otc group, crypto middleman alternative, escrow alternative for groups"
+  },
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "For private deals",
+      "href": "/for/p2p"
+    },
+    {
+      "label": "Stabledrop for Communities",
+      "href": "/communities"
+    }
+  ],
+  "eyebrow": "For communities",
+  "heading": "One safe way to trade in your group. No middleman needed.",
+  "lead": "Members pay each other through a protected payment. The money sits in a contract, a program on the blockchain that follows fixed rules, and it can only pay the buyer or the seller. You never hold it, so nobody can pretend to be you and walk off with it.\n\n1% per deal · Members sign in with a wallet, email or social account · Only the buyer and seller ever handle the funds",
+  "sections": [
+    {
+      "id": "being-the-middleman",
+      "heading": "Being the trusted middleman is the weak point",
+      "body": "When a group trades through a middleman, every scammer has the same plan: look like the middleman. They copy your name and photo, change one character in the username, and message your members first. You did nothing wrong, and your group still takes the blame.\n\n- **Cloned admin accounts.** Your name, your photo, one letter different.\n- **Fake helper bots.** A convincing name on a wallet someone controls.\n- **Your liability.** If you hold the money, every failed deal is your problem.\n\nThe fix is to make sure nobody in the chat holds anything."
+    },
+    {
+      "id": "how-a-deal-works",
+      "heading": "How a deal works in your group",
+      "body": "1. **Two members agree a deal in chat.** Price, what is being handed over, and a payout date.\n2. **One of them opens your group's link** and creates a protected payment.\n3. **The buyer pays in USDC or USDT.** The seller can see the money is committed to them.\n4. **The seller delivers.** The buyer has until the payout date to check.\n5. **On the payout date the seller is paid.** If something is wrong, the buyer disputes before then and the money is frozen.\n\n**Worked example.** A member sells a domain for 5,000 USDT with a payout date three days out. The fee is 50 USDT."
+    },
+    {
+      "id": "what-changes-for-you",
+      "heading": "What changes for you",
+      "body": "- **You hold nothing.** Funds go from the buyer to a contract to the seller. There is no wallet of yours to fake.\n- **You are out of disputes.** Buyer and seller can agree a split between themselves. If they cannot, the money moves when any two of the buyer, the seller and the Third Voter agree. You are never asked to judge.\n- **Your group can earn.** Groups that run their deals through Stabledrop can earn a share of the fees. Tell us about your group and we can talk terms.\n- **One rule to pin.** \"All deals in this group go through this link. Nobody here holds your money. Anyone asking you to send funds to a person or a bot is a scammer.\""
+    },
+    {
+      "id": "group-earnings",
+      "heading": "Your group can earn from its deals",
+      "body": "Every deal created through your group's link is tagged to your group, so its deals can be counted. A share of the fees is open to groups, on terms we agree with each one. There is nothing to install and no minimum volume.\n\nMembers pay the same 1% whether or not they use your link."
+    },
+    {
+      "id": "set-it-up",
+      "heading": "Set it up",
+      "body": "1. **Fill in [the form](/communities/join).**\n2. **Copy your link and the pinned message** from the email that arrives.\n3. **Pin it in your group.**"
+    }
+  ],
+  "faq": [
+    {
+      "id": "is-this-a-bot",
+      "q": "Is this a bot I add to my group?",
+      "a": "No. It is a link to a page on stabledrop.me. Any account in a chat that claims to be Stabledrop and asks for funds is a scam."
+    },
+    {
+      "id": "do-i-hold-members-money",
+      "q": "Do I ever hold members' money?",
+      "a": "No. The contract can only pay the buyer or the seller. Neither you nor Stabledrop can move it anywhere else."
+    },
+    {
+      "id": "what-if-members-fall-out",
+      "q": "What if two members fall out over a deal?",
+      "a": "They can agree a split between themselves. If they cannot, the split that any two of the buyer, the seller and the Third Voter vote for is paid out. You are not involved."
+    },
+    {
+      "id": "what-does-it-cost-members",
+      "q": "What does it cost my members?",
+      "a": "1% per deal, with a $0.30 minimum. There are no network fees to pay and no fee for a dispute."
+    },
+    {
+      "id": "what-can-members-trade",
+      "q": "What can members trade?",
+      "a": "Anything they could trade through a middleman today. The contract only sees the stablecoin side, so the payout date and the right to dispute are what cover the other side of the deal."
+    },
+    {
+      "id": "which-coins",
+      "q": "Which coins?",
+      "a": "USDC and USDT on Base."
+    },
+    {
+      "id": "how-do-members-know-a-link-is-real",
+      "q": "How do members know a link is real?",
+      "a": "It is always on stabledrop.me. The page shows the amount, who is paid and the payout date. It never asks for a recovery phrase. See [how to check a payment link](/security#check-a-payment-link)."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Get your group's link",
+      "href": "/communities/join"
+    },
+    {
+      "label": "See a deal from start to finish",
+      "href": "/demos"
+    }
+  ],
+  "related": [
+    "/for/p2p/otc-and-telegram-deals",
+    "/how-it-works/dispute-resolution",
+    "/security"
+  ],
+  "updated": "2026-12-17"
+}
